@@ -1,5 +1,5 @@
-/* Общий скрипт всех страниц: шапка, языки, слайдер, лента товаров, поиск, анимации.
-   Тексты не меняет: счётчик цифр в конце возвращает исходную строку как есть. */
+/* Общий скрипт всех страниц: шапка, языки, слайдер, лента товаров, поиск.
+   Без «всплывающих» блоков и бегущих цифр: страница видна сразу целиком. */
 (function(){
   var yr = document.getElementById('yr');
   if (yr) yr.textContent = new Date().getFullYear();
@@ -12,11 +12,25 @@
       var open = nav.classList.toggle('open');
       burger.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
-    nav.querySelectorAll('.nav-links a').forEach(function(a){
+    nav.querySelectorAll('.nav-links a:not(.dir-toggle), .strip a').forEach(function(a){
       a.addEventListener('click', function(){
         nav.classList.remove('open'); burger.setAttribute('aria-expanded', 'false');
       });
     });
+  }
+  // «Направления»: по нажатию открывается строка с пятью направлениями и 3D-шоурумом
+  var dt = document.getElementById('dirToggle'), ds = document.getElementById('dirStrip');
+  if (dt && ds && nav){
+    var setDirs = function(open){
+      nav.classList.toggle('dirs-open', open);
+      dt.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    dt.addEventListener('click', function(e){
+      e.preventDefault(); e.stopPropagation();
+      setDirs(!nav.classList.contains('dirs-open'));
+    });
+    document.addEventListener('click', function(e){ if (!nav.contains(e.target)) setDirs(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') setDirs(false); });
   }
   // активный пункт полосы направлений — в зоне видимости (на телефоне полоса прокручивается)
   var on = document.querySelector('.strip-dirs a.on');
@@ -61,6 +75,9 @@
     };
     var play = function(){ if (!RM){ clearInterval(timer); timer = setInterval(function(){ go(cur + 1); }, 6000); } };
     dots.forEach(function(d, i){ d.addEventListener('click', function(){ go(i); play(); }); });
+    var prev = document.getElementById('slidePrev'), next = document.getElementById('slideNext');
+    if (prev) prev.addEventListener('click', function(){ go(cur - 1); play(); });
+    if (next) next.addEventListener('click', function(){ go(cur + 1); play(); });
     play();
   }
 
@@ -112,33 +129,4 @@
     });
   }
 
-  // ================= анимации =================
-  if (RM || !('IntersectionObserver' in window)) return;
-
-  // «4 500+», «20+», «5»: считает до числа и возвращает исходный текст
-  function countUp(el){
-    var t = el.textContent, m = t.match(/^(\D*?)(\d[\d\s ]*\d|\d)(\D*)$/);
-    if (!m) return;
-    var target = parseInt(m[2].replace(/\D/g, ''), 10), sp = m[2].match(/[\s ]/), sep = sp ? sp[0] : '';
-    var fmt = function(n){ return sep ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, sep) : String(n); };
-    var t0 = performance.now(), dur = 1600;
-    (function f(now){
-      var k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 4);
-      el.textContent = k < 1 ? m[1] + fmt(Math.round(target * e)) + m[3] : t;
-      if (k < 1) requestAnimationFrame(f);
-    })(t0);
-  }
-
-  document.querySelectorAll('.tile,.feat,.stat,.brand-link,.brand-card,.contact-card,.form-card,.head,.gallery .ph,.mosaic>div,.split-txt').forEach(function(el){
-    el.classList.add('rise');
-  });
-  var io = new IntersectionObserver(function(es){
-    es.forEach(function(e){
-      if (!e.isIntersecting) return;
-      e.target.classList.add('in');
-      if (e.target.tagName === 'B') countUp(e.target);
-      io.unobserve(e.target);
-    });
-  }, {threshold:0.1, rootMargin:'0px 0px -5% 0px'});
-  document.querySelectorAll('.rise,.stat b,.facts b').forEach(function(el){ io.observe(el); });
 })();

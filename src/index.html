@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{meta.title}}</title>
 <meta name="description" content="{{meta.desc}}">
-<meta name="theme-color" content="#161616">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="{{meta.og_title}}">
 <meta property="og:description" content="{{meta.og_desc}}">
 <meta property="og:type" content="website">
@@ -15,7 +15,7 @@
 <link rel="canonical" href="{{canonical}}">
 {{alternates}}
 <link rel="stylesheet" href="/css/home.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23161616'/><text y='72' x='50' text-anchor='middle' font-size='66' font-family='Georgia,serif' fill='%23b8976e'>G</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23222222'/><text y='71' x='50' text-anchor='middle' font-size='64' font-weight='700' font-family='Arial,sans-serif' fill='%23ffffff'>G</text></svg>">
 </head>
 <body class="home">
 <script>document.documentElement.classList.add('js')</script>
@@ -24,7 +24,7 @@
 
 <main id="main">
 
-<!-- 1. ГЕРОЙ: три фото на всю ширину сменяют друг друга (ФОТО 1–3) -->
+<!-- 1. ГЕРОЙ: фото на весь экран сменяют друг друга (ФОТО 1–3), текст по центру, стрелки по бокам -->
 <section class="hero" id="top">
   <div class="hero-slides" id="slides">
     <div class="slide on">{{ph.1}}</div>
@@ -32,17 +32,18 @@
     <div class="slide">{{ph.3}}</div>
   </div>
   <div class="wrap hero-in">
-    <p class="eyebrow eyebrow-light">{{hero.eyebrow}}</p>
+    <p class="eyebrow">{{hero.eyebrow}}</p>
     <h1>{{!hero.h1}}</h1>
     <p class="lead">{{hero.lead}}</p>
     <div class="hero-btns">
       <a href="#catalog" class="btn btn-light">{{hero.btn_catalog}}</a>
     </div>
   </div>
-  <div class="wrap hero-foot">
-    <div class="dots" id="dots"><button class="on" aria-label="1"></button><button aria-label="2"></button><button aria-label="3"></button></div>
-    <a href="#catalog" class="scroll-hint" aria-label="{{hero.scroll_aria}}">↓</a>
-  </div>
+  <!-- стрелки дублируют точки, поэтому скрыты от экранного диктора -->
+  <button class="hero-arr hero-prev" id="slidePrev" aria-hidden="true" tabindex="-1"></button>
+  <button class="hero-arr hero-next" id="slideNext" aria-hidden="true" tabindex="-1"></button>
+  <div class="dots" id="dots"><button class="on" aria-label="1"></button><button aria-label="2"></button><button aria-label="3"></button></div>
+  <a href="#catalog" class="scroll-hint" aria-label="{{hero.scroll_aria}}"></a>
 </section>
 
 <!-- 2. ЦИФРЫ -->
@@ -54,7 +55,7 @@
   </div>
 </section>
 
-<!-- 3. ПЯТЬ НАПРАВЛЕНИЙ: плитки с фото (ФОТО 4–8) -->
+<!-- 3. ПЯТЬ НАПРАВЛЕНИЙ: ряд фото с названием под каждым (ФОТО 4–8), ниже поиск -->
 <section class="section" id="catalog">
   <div class="wrap">
     <div class="head head-c">
@@ -109,7 +110,7 @@
   </div>
 </section>
 
-<!-- 6. УСЛУГИ -->
+<!-- 6. УСЛУГИ: заголовок слева, список справа -->
 <section class="section" id="services">
   <div class="wrap">
     <div class="head head-c">
@@ -117,11 +118,11 @@
       <h2>{{!srv.h2}}</h2>
     </div>
     <div class="feats">
-      <div class="feat"><span class="feat-n">01</span><h3>{{srv.f1_t}}</h3><p>{{srv.f1_d}}</p></div>
-      <div class="feat"><span class="feat-n">02</span><h3>{{srv.f3_t}}</h3><p>{{srv.f3_d}}</p></div>
-      <div class="feat"><span class="feat-n">03</span><h3>{{srv.f4_t}}</h3><p>{{srv.f4_d}}</p></div>
-      <div class="feat"><span class="feat-n">04</span><h3>{{srv.f5_t}}</h3><p>{{srv.f5_d}}</p></div>
-      <div class="feat"><span class="feat-n">05</span><h3>{{srv.f6_t}}</h3><p>{{srv.f6_d}}</p></div>
+      <div class="feat"><h3>{{srv.f1_t}}</h3><p>{{srv.f1_d}}</p></div>
+      <div class="feat"><h3>{{srv.f3_t}}</h3><p>{{srv.f3_d}}</p></div>
+      <div class="feat"><h3>{{srv.f4_t}}</h3><p>{{srv.f4_d}}</p></div>
+      <div class="feat"><h3>{{srv.f5_t}}</h3><p>{{srv.f5_d}}</p></div>
+      <div class="feat"><h3>{{srv.f6_t}}</h3><p>{{srv.f6_d}}</p></div>
     </div>
   </div>
 </section>

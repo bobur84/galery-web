@@ -6,11 +6,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{page.title}}</title>
 <meta name="description" content="{{page.desc}}">
-<meta name="theme-color" content="#161616">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="{{canonical}}">
 {{alternates}}
 <link rel="stylesheet" href="/css/home.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23161616'/><text y='72' x='50' text-anchor='middle' font-size='66' font-family='Georgia,serif' fill='%23b8976e'>G</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23222222'/><text y='71' x='50' text-anchor='middle' font-size='64' font-weight='700' font-family='Arial,sans-serif' fill='%23ffffff'>G</text></svg>">
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
@@ -18,15 +18,14 @@
 {{site_header}}
 
 <main id="main" class="{{dir.cls}}">
-  <!-- шапка направления: фото на всю ширину и текст поверх -->
+  <!-- шапка направления: фото на всю ширину, текст и бренды по центру -->
   <section class="dhero">
     {{dir.photo}}
     <div class="wrap dhero-in">
-      <p class="crumbs crumbs-light"><a href="/{{lang}}/">{{legal.back}}</a><span>/</span><a href="/{{lang}}/#catalog">{{nav.directions}}</a></p>
-      <p class="eyebrow eyebrow-light"><span class="num">{{dir.n}}</span>{{dir.eyebrow}}</p>
+      <p class="crumbs"><a href="/{{lang}}/">{{legal.back}}</a><span>/</span><a href="/{{lang}}/#catalog">{{nav.directions}}</a></p>
       <h1>{{dir.t}}</h1>
       <p class="lead">{{dir.d}}</p>
-      <!-- бренды направления — сразу под описанием, белые плашки -->
+      <!-- бренды направления — сразу под описанием -->
       <div class="dhb" id="dir-brands">
         <p class="dhb-label">{{dir.brands}} <span>— {{dir.brands_sub}}</span></p>
         <div class="dhb-list">
@@ -48,7 +47,7 @@
   <section class="cta-dark">
     <div class="wrap cta-in">
       <div><h2>{{dir.cta_h}}</h2><p>{{dir.cta_d}}</p></div>
-      <a href="/{{lang}}/#contacts" class="btn btn-light">{{nav.cta}}</a>
+      <a href="/{{lang}}/#contacts" class="btn btn-line">{{nav.cta}}</a>
     </div>
   </section>
 

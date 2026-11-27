@@ -36,9 +36,35 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.directory = self.roots[0]
         return super().translate_path(path)
 
+    def do_GET(self):
+        if self._to_ru():
+            return
+        super().do_GET()
+
+    def do_HEAD(self):
+        if self._to_ru():
+            return
+        super().do_HEAD()
+
+    def _to_ru(self):
+        # корень сайта (в т.ч. ссылка туннеля без /ru) — сразу на русскую главную, как на сервере
+        if self.path.split("?")[0] in ("", "/"):
+            self.send_response(302)
+            self.send_header("Location", "/ru/")
+            self.end_headers()
+            return True
+        return False
+
     def end_headers(self):
         self.send_header("Cache-Control", "no-store")  # правки видны сразу после build.py
         super().end_headers()
+
+
+class Server(http.server.ThreadingHTTPServer):
+    # очередь подключений больше стандартных 5: иначе при пачке запросов
+    # (много фото разом, особенно через туннель) Windows отбивает лишние
+    request_queue_size = 128
+    daemon_threads = True
 
 
 def main():
@@ -52,7 +78,7 @@ def main():
     else:
         print(f"каталоги не найдены ({cat}) — /nmc/, /tim/ … дадут 404")
     print(f"http://127.0.0.1:{port}/ru/")
-    srv = http.server.ThreadingHTTPServer(("127.0.0.1", port), lambda *a: Handler(*a, directory=str(SITE)))
+    srv = Server(("127.0.0.1", port), lambda *a: Handler(*a, directory=str(SITE)))
     try:
         srv.serve_forever()
     except KeyboardInterrupt:
