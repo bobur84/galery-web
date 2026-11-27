@@ -4,7 +4,8 @@
  "groups": [
   "Solid colours",
   "Wood look",
-  "Marble look"
+  "Marble look",
+  "Decor"
  ],
  "items": [
   {
@@ -931,6 +932,552 @@
     ]
    ],
    "q": "630 (a-b) marble look "
+  },
+  {
+   "code": "Decor 001",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/001.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel 001. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 001"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "001"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 001 001 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor FG11",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/fg11.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel FG11. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor FG11"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "FG11"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor fg11 fg11 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor FG-38",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/fg-38.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel FG-38. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor FG-38"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "FG-38"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor fg-38 fg-38 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 61F",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/61f.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel 61F. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 61F"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "61F"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 61f 61f decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 701",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/701.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel 701. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 701"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "701"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 701 701 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 630",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/630.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel 630. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 630"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "630"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 630 630 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor FG-17",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/fg-17.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel FG-17. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor FG-17"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "FG-17"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor fg-17 fg-17 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 555",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/555.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel 555. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 555"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "555"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 555 555 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor M18",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/m18.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel M18. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor M18"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "M18"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor m18 m18 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor FG-27",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/fg-27.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel FG-27. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor FG-27"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "FG-27"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor fg-27 fg-27 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 108",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/108.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel 108. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 108"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "108"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 108 108 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 104",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/104.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panels 104, 104 R-L, 104 Herringbone. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 104"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "104, 104 R-L, 104 Herringbone"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 104 104 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 105",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/105.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panels 105, 105 R-L, 105 Herringbone. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 105"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "105, 105 R-L, 105 Herringbone"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 105 105 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 106",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/106.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panels 106, 106 R-L, 106 Herringbone. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 106"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "106, 106 R-L, 106 Herringbone"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 106 106 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 109",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/109.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panels 109, 109 R-L, 109 Herringbone. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 109"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "109, 109 R-L, 109 Herringbone"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 109 109 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 107",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/107.jpg",
+   "fit": true,
+   "draw": "/img/jinhao/dekor/profil.png",
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with lengthwise grooves, in the colour of panel 107 R-L. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 107"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "107 R-L"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 107 107 decor decor dekor декор рейка reyka slat"
   }
- ]
+ ],
+ "n_vars": 30,
+ "n_vars_in": 16
 }

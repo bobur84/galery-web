@@ -238,12 +238,13 @@
   "bc.wassermann_lead": "WASSERMANN pumps and pumping stations — circulation, self-priming and booster pumps, expansion tanks and pressure tanks. In stock at our Tashkent warehouse.",
   "bc.wassermann_desc": "WASSERMANN pumping equipment in stock in Tashkent — Galereya Best. Circulation, self-priming and booster pumps, pumping stations, centrifugal pumps, expansion tanks and pressure tanks.",
   "bc.wassermann_note": "The photo is illustrative for the equipment type (models of one range share a photo). Please confirm the exact specifications, set and price with a manager.",
-  "bc.jinhao_lead": "JINHAO bamboo wall panels — 2900 × 1220 mm sheets, 4.8 mm thick: solid colours, wood look and marble look. Light and flat, installed with adhesive, no wet work.",
-  "bc.jinhao_desc": "JINHAO bamboo wall panels at Galereya Best: 30 decors — solid colours, wood look (herringbone, R-L, straight grain) and marble look. Sheets 2900 × 1220 × 4.8 mm.",
+  "bc.jinhao_lead": "JINHAO bamboo wall panels — 2900 × 1220 mm sheets, 4.8 mm thick: solid colours, wood look and marble look. Solid and wood decors come with decorative slats in the panel colour. Installed with adhesive, no wet work.",
+  "bc.jinhao_desc": "JINHAO bamboo wall panels at Galereya Best: 30 decors — solid colours, wood look (herringbone, R-L, straight grain) and marble look — plus 2900 × 145 × 8 mm decorative slats in the panel colours.",
   "bc.jinhao_note": "Decors are shown as in the manufacturer’s catalogue; on-screen colour may differ slightly from the sample. Please check availability, samples and price with a manager.",
   "bc.s_decors": "decors in the catalogue",
-  "bc.s_dtypes": "decor types",
+  "bc.s_rails": "slats in panel colours",
   "bc.s_thick": "sheet thickness",
   "bc.f_thick": "Thickness",
-  "bc.f_decor": "Decorative slat"
+  "bc.f_decor": "Decorative slat",
+  "bc.f_fits": "Matches panels"
 }

@@ -194,7 +194,7 @@ CATALOGS = [
     # (img/jinhao/catalog.<язык>.json, фото там же). feed — откуда скрипт берёт товары.
     {"slug": "jinhao", "name": "JINHAO Bamboo", "dir": 2, "search": "bc.search_model",
      "feed": "/img/jinhao/catalog.{lang}.json",
-     "stats": [("all", "bc.s_decors"), ("groups", "bc.s_dtypes"), ("=4.8 {{unit.mm}}", "bc.s_thick")]},
+     "stats": [("vars", "bc.s_decors"), ("vars_in", "bc.s_rails"), ("=4.8 {{unit.mm}}", "bc.s_thick")]},
 ]
 CATALOG_SLUGS = {c["slug"] for c in CATALOGS}
 # Подписи интерфейса, которые нужны скрипту каталога: имя в скрипте → ключ словаря.
@@ -208,7 +208,7 @@ CATALOG_LABELS = {
     "f_model": "bc.f_model", "f_brand": "bc.f_brand", "f_series": "bc.f_series",
     "f_sizes_n": "bc.f_sizes_n", "f_group": "bc.f_group",
     "c_size": "bc.c_size", "c_name": "bc.c_name",
-    "f_size": "bk.f_size", "f_thick": "bc.f_thick", "f_decor": "bc.f_decor",
+    "f_size": "bk.f_size", "f_thick": "bc.f_thick", "f_decor": "bc.f_decor", "f_fits": "bc.f_fits",
 }
 TERMS = {}   # i18n/catalog-terms.json: русское название группы → {uz, en}
 

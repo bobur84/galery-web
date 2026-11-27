@@ -238,12 +238,13 @@
   "bc.wassermann_lead": "WASSERMANN nasoslari va nasos stansiyalari — sirkulyatsion, oʻz-oʻzidan soʻruvchi va bosimni oshiruvchi nasoslar, kengaytirish baklari va gidroakkumulyatorlar. Toshkentdagi omborda mavjud.",
   "bc.wassermann_desc": "WASSERMANN nasos uskunalari Toshkentda mavjud — Galereya Best. Sirkulyatsion, oʻz-oʻzidan soʻruvchi va bosimni oshiruvchi nasoslar, nasos stansiyalari, markazdan qochma nasoslar, kengaytirish baklari va gidroakkumulyatorlar.",
   "bc.wassermann_note": "Rasm uskuna turi uchun namuna sifatida (bir qatordagi modellar bitta rasmda). Aniq xarakteristikalar, komplektatsiya va narxni menejerdan soʻrang.",
-  "bc.jinhao_lead": "JINHAO bambuk devor panellari — 2900 × 1220 mm, qalinligi 4,8 mm boʻlgan listlar: bir rangli, yogʻoch va marmar naqshli. Yengil va tekis, hoʻl ishlarsiz yelim bilan oʻrnatiladi.",
-  "bc.jinhao_desc": "Galereya Best’da JINHAO bambuk devor panellari: 30 ta dekor — bir rangli, yogʻoch naqshli (archa, R-L, toʻgʻri naqsh) va marmar naqshli. Listlar 2900 × 1220 × 4,8 mm.",
+  "bc.jinhao_lead": "JINHAO bambuk devor panellari — 2900 × 1220 mm, qalinligi 4,8 mm boʻlgan listlar: bir rangli, yogʻoch va marmar naqshli. Bir rangli va yogʻoch naqshli dekorlarga panel rangidagi dekorativ reykalar bor. Hoʻl ishlarsiz yelim bilan oʻrnatiladi.",
+  "bc.jinhao_desc": "Galereya Best’da JINHAO bambuk devor panellari: 30 ta dekor — bir rangli, yogʻoch naqshli (archa, R-L, toʻgʻri naqsh) va marmar naqshli, hamda panel rangidagi 2900 × 145 × 8 mm dekorativ reykalar.",
   "bc.jinhao_note": "Dekorlar ishlab chiqaruvchi katalogi boʻyicha koʻrsatilgan, ekrandagi rang namunadan biroz farq qilishi mumkin. Mavjudligi, namunalar va narxni menejerdan soʻrang.",
   "bc.s_decors": "katalogdagi dekorlar",
-  "bc.s_dtypes": "dekor turi",
+  "bc.s_rails": "panel rangidagi reyka",
   "bc.s_thick": "list qalinligi",
   "bc.f_thick": "Qalinlik",
-  "bc.f_decor": "Dekorativ reyka"
+  "bc.f_decor": "Dekorativ reyka",
+  "bc.f_fits": "Mos panellar"
 }
