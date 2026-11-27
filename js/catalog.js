@@ -1,0 +1,141 @@
+/* Каталог бренда со склада (src/catalog.html): NMC, PRIME DECOR, MARBET, RVK, TIM, WASSERMANN.
+   Товары — из /<бренд>/catalog.json (его собирает репозиторий galereya-report из базы
+   и обновляет по таймеру), подписи интерфейса — из #bc-data (уже на языке страницы).
+   Вкладки, поиск, «только в наличии» и окно товара — как в каталоге TRIMLINE. */
+(function(){
+  var CFG = JSON.parse(document.getElementById('bc-data').textContent);
+  var L = CFG.labels, TR = CFG.terms || {};
+  var $ = function(id){ return document.getElementById(id); };
+  var G = $('grid'), EMPTY = $('empty');
+  var ITEMS = [], GROUPS = [], cat = 'all';
+
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function tr(s){ return TR[s] || s; }                    // название группы/категории на языке страницы
+  function unit(u){ return u ? ' ' + (L['unit_' + u] || u) : ''; }
+  function stockTxt(v, long){ return v ? (long ? L.st_in : L['in']) : (long ? L.st_out : L.out); }
+  function size(it){ return it.size ? esc(it.size) + esc(unit(it.unit)) : ''; }
+  /* строка под крупной подписью: «29 позиций», «Трубы · 6 типоразм.», группа или имя у производителя */
+  function subTxt(it){
+    if (it.count != null) return L.n_items.replace('{n}', it.count);
+    if (it.vars && it.cat) return tr(it.cat) + ' · ' + L.n_sizes.replace('{n}', it.vars.rows.length);
+    return it.sub === it.cat ? tr(it.cat) : it.sub;
+  }
+  function img(src, alt, cls){
+    return '<figure class="ph has-img' + (cls ? ' ' + cls : '') + '"><img src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy"></figure>';
+  }
+  /* плитка: фото товара; у NMC — чертёж-сечение профиля, как в каталоге самого NMC */
+  function tile(it){
+    if (it.tile_draw && it.draw) return img(it.draw, it.code, 'bc-draw');
+    if (it.photo) return img(it.photo, it.code, 'bc-photo');
+    return '<figure class="ph bc-noimg"><figcaption class="ph-cap"><b>' + esc(tr(it.code)) + '</b></figcaption></figure>';
+  }
+
+  function render(){
+    var q = $('q').value.trim().toLowerCase(), only = $('only').checked;
+    var list = ITEMS.filter(function(it){
+      return (cat === 'all' || it.cat === cat) && (!only || it.stock) &&
+        (!q || (it.q + ' ' + tr(it.cat).toLowerCase() + ' ' + tr(it.code).toLowerCase()).indexOf(q) > -1);
+    });
+    G.innerHTML = list.map(function(it){
+      return '<button class="bk-card" data-i="' + ITEMS.indexOf(it) + '">' +
+        '<div class="pc-img">' + tile(it) +
+          (it.hit ? '<span class="pc-hit">' + esc(L.hit) + '</span>' : '') + '</div>' +
+        '<div class="pc-b"><span class="pc-code">' + esc(tr(it.code)) + '</span>' +
+          '<span class="bc-sub">' + esc(subTxt(it)) + '</span>' +
+          (it.size ? '<span class="pc-size">' + size(it) + '</span>' : '') +
+          '<span class="pc-stock ' + (it.stock ? 'in' : 'out') + '">' + esc(stockTxt(it.stock)) + '</span>' +
+        '</div></button>';
+    }).join('');
+    var c = $('count');
+    c.textContent = c.dataset.of.replace('{n}', list.length).replace('{m}', ITEMS.length);
+    EMPTY.textContent = L.empty;
+    EMPTY.style.display = list.length ? 'none' : 'block';
+  }
+
+  function tabs(){
+    var box = $('tabs');
+    if (GROUPS.length < 2) { box.hidden = true; return; }
+    box.innerHTML = '<button class="bk-tab on" data-cat="all">' + esc(L.all) + '</button>' +
+      GROUPS.map(function(g){ return '<button class="bk-tab" data-cat="' + esc(g) + '">' + esc(tr(g)) + '</button>'; }).join('');
+    box.addEventListener('click', function(e){
+      var b = e.target.closest('.bk-tab'); if (!b) return;
+      [].forEach.call(this.children, function(x){ x.classList.toggle('on', x === b); });
+      cat = b.dataset.cat; render();
+    });
+  }
+
+  function stats(feed){
+    var n = {all: ITEMS.length, 'in': ITEMS.filter(function(x){ return x.stock; }).length,
+             vars: feed.n_vars, vars_in: feed.n_vars_in, groups: GROUPS.length};
+    [].forEach.call(document.querySelectorAll('[data-st]'), function(b){ b.textContent = n[b.dataset.st]; });
+  }
+
+  /* справа в шапке — фото хитов (до четырёх) */
+  function mosaic(){
+    var ph = ITEMS.filter(function(x){ return x.hit && x.photo; });
+    if (ph.length < 4) ph = ph.concat(ITEMS.filter(function(x){ return !x.hit && x.photo; }));
+    ph = ph.slice(0, 4);
+    var m = $('mosaic');
+    if (ph.length < 4) { m.hidden = true; m.parentNode.classList.add('bc-solo'); return; }
+    m.innerHTML = ph.map(function(it){ return '<span><img src="' + esc(it.photo) + '" alt="" loading="lazy"></span>'; }).join('');
+  }
+
+  /* окно товара */
+  var modal = $('modal'), last = null;
+  function showPhoto(src, alt){
+    $('m-photo').innerHTML = (src ? img(src, alt, 'bc-photo') : '') + '<span>' + esc(L.photo) + '</span>';
+  }
+  function open(it){
+    $('m-t').textContent = tr(it.code);
+    $('m-sub').textContent = subTxt(it);
+    $('m-d').textContent = it.desc || '';
+    $('m-d').hidden = !it.desc;
+    showPhoto(it.full || it.photo, it.code);
+    var md = $('m-draw');
+    md.hidden = !it.draw;
+    md.innerHTML = it.draw ? '<img src="' + esc(it.draw) + '" alt=""><span>' + esc(L.draw) + '</span>' : '';
+    $('m-tbl').innerHTML = (it.specs || []).map(function(r){
+      var v = r[0] === 'stock' ? stockTxt(r[1], true)
+            : (typeof r[1] === 'string' && r[1].charAt(0) === '@') ? (L['v_' + r[1].slice(1)] || r[1]) : tr(r[1]) + unit(r[2]);
+      return '<tr><th>' + esc(L['f_' + r[0]] || r[0]) + '</th><td>' + esc(v) + '</td></tr>';
+    }).join('');
+    $('m-tbl').parentNode.hidden = !(it.specs && it.specs.length);
+    var vb = $('m-vars');
+    if (it.vars) {
+      var withPh = it.vars.rows.some(function(r){ return r.ph; });
+      vb.innerHTML = '<table class="bc-vt"><thead><tr><th>' + esc(L['c_' + it.vars.cols[0]]) + '</th><th>' + esc(L.f_stock) + '</th></tr></thead><tbody>' +
+        it.vars.rows.map(function(r){
+          return '<tr' + (r.ph ? ' class="bc-ph" tabindex="0" data-ph="' + esc(r.ph) + '"' : '') + '><td>' + esc(r.t) + esc(unit(r.u)) + '</td>' +
+            '<td class="' + (r['in'] ? 'in' : 'out') + '">' + esc(stockTxt(r['in'])) + '</td></tr>';
+        }).join('') + '</tbody></table>' + (withPh ? '<p class="bk-note">' + esc(L.tap_row) + '</p>' : '');
+    } else vb.innerHTML = '';
+    var u = $('m-url'); u.hidden = !it.url; if (it.url) u.href = it.url;
+    modal.classList.add('open'); document.body.style.overflow = 'hidden'; $('m-x').focus();
+  }
+  function close(){ modal.classList.remove('open'); document.body.style.overflow = ''; if (last) last.focus(); }
+  G.addEventListener('click', function(e){
+    var c = e.target.closest('.bk-card'); if (!c) return; last = c; open(ITEMS[+c.dataset.i]);
+  });
+  $('m-vars').addEventListener('click', function(e){
+    var tr_ = e.target.closest('tr.bc-ph'); if (tr_) showPhoto(tr_.dataset.ph, tr_.cells[0].textContent);
+  });
+  $('m-vars').addEventListener('keydown', function(e){
+    var tr_ = e.target.closest('tr.bc-ph'); if (tr_ && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); showPhoto(tr_.dataset.ph, tr_.cells[0].textContent); }
+  });
+  $('m-x').addEventListener('click', close);
+  modal.addEventListener('click', function(e){ if (e.target === modal) close(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && modal.classList.contains('open')) close(); });
+  $('q').addEventListener('input', render);
+  $('only').addEventListener('change', render);
+  var q0 = new URLSearchParams(location.search).get('q');   // поиск с главной: /ru/nmc/?q=GV
+  if (q0) $('q').value = q0;
+
+  fetch(CFG.feed, {cache: 'no-cache'})
+    .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(feed){
+      ITEMS = feed.items || [];
+      GROUPS = feed.groups || [];
+      tabs(); stats(feed); mosaic(); render();
+    })
+    .catch(function(){ EMPTY.textContent = EMPTY.dataset.err; EMPTY.style.display = 'block'; });
+})();

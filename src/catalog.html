@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- Каталог бренда со склада (NMC, TIM …): оформление как у TRIMLINE (brand.html), товары — из /<бренд>/catalog.json. -->
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{page.title}}</title>
+<meta name="description" content="{{page.desc}}">
+<meta name="theme-color" content="#161616">
+<link rel="canonical" href="{{canonical}}">
+{{alternates}}
+<link rel="stylesheet" href="/css/home.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23161616'/><text y='72' x='50' text-anchor='middle' font-size='66' font-family='Georgia,serif' fill='%23b8976e'>G</text></svg>">
+</head>
+<body class="bk bc">
+<script>document.documentElement.classList.add('js')</script>
+
+{{site_header}}
+
+<main id="main">
+<!-- 1) ШАПКА БРЕНДА: текст слева, справа — фото хитов из каталога -->
+<section class="bk-hero">
+  <div class="bk-hero-txt">
+    <p class="crumbs"><a href="/{{lang}}/">{{legal.back}}</a><span>/</span>{{cb.crumb}}<span>/</span>{{cb.name}}</p>
+    <p class="eyebrow">{{cb.eye}}</p>
+    <h1>{{cb.name}}</h1>
+    <p class="lead">{{cb.lead}}</p>
+    <div class="bk-stats">{{cb.stats}}</div>
+  </div>
+  <div class="bk-hero-img bc-mosaic" id="mosaic" aria-hidden="true"></div>
+</section>
+
+<!-- 2) ФИЛЬТРЫ -->
+<div class="bk-bar">
+  <div class="wrap bk-bar-in">
+    <div class="bk-tabs" id="tabs"></div>
+    <div class="bk-tools">
+      <input class="bk-search" id="q" type="search" placeholder="{{cb.search}}" aria-label="{{cb.search}}">
+      <label class="bk-only"><input type="checkbox" id="only"> {{bk.only}}</label>
+      <span class="bk-count" id="count" data-of="{{bk.of}}"></span>
+    </div>
+  </div>
+</div>
+
+<!-- 3) КАРТОЧКИ ТОВАРОВ (со склада) -->
+<section class="bk-list">
+  <div class="wrap">
+    <div class="bk-grid" id="grid"></div>
+    <p class="bk-empty" id="empty" data-load="{{bc.loading}}" data-err="{{bc.err}}">{{bc.loading}}</p>
+  </div>
+</section>
+</main>
+
+<!-- 4) ОКНО ТОВАРА -->
+<div class="bk-modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-t">
+  <div class="bk-box">
+    <button class="bk-x" id="m-x" aria-label="{{bk.close}}">×</button>
+    <div class="bk-pics">
+      <div class="bk-pic" id="m-photo"></div>
+      <div class="bk-pic bk-pic-draw" id="m-draw"></div>
+    </div>
+    <div class="bk-det">
+      <p class="eyebrow">{{cb.name}}</p>
+      <h2 id="m-t"></h2>
+      <p class="bk-sub" id="m-sub"></p>
+      <p class="d" id="m-d"></p>
+      <table class="bk-tbl"><tbody id="m-tbl"></tbody></table>
+      <div id="m-vars"></div>
+      <div class="bk-acts">
+        <a class="btn btn-dark" href="/{{lang}}/#contacts">{{bk.req}}</a>
+        <a class="btn btn-line" id="m-url" href="#" target="_blank" rel="noopener">{{bc.maker}}</a>
+      </div>
+      <p class="bk-note">{{cb.note}}</p>
+    </div>
+  </div>
+</div>
+
+{{site_footer}}
+
+<script id="bc-data" type="application/json">{{cb.json}}</script>
+<script src="/js/site.js"></script>
+<script src="/js/catalog.js"></script>
+</body>
+</html>

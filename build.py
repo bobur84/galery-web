@@ -161,14 +161,52 @@ def profile_svg(cat):
 # в i18n. Бренд с адресом ведёт на свой каталог; без адреса — просто название.
 DIRECTIONS = [
     {"slug": "plintusy",   "key": "c1", "brands": [
-        ("IDEAL", None), ("NMC", "/nmc/"), ("PRIME DECOR", "/primedecor/"),
-        ("TRIMLINE", "trimline"), ("MARBET", "/marbet/")]},
+        ("IDEAL", None), ("NMC", "nmc"), ("PRIME DECOR", "primedecor"),
+        ("TRIMLINE", "trimline"), ("MARBET", "marbet")]},
     {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", None)]},
     {"slug": "paneli",     "key": "c3", "brands": [("DELUX", None), ("JINHAO Bamboo", None)]},
     {"slug": "santehnika", "key": "c5", "brands": [
-        ("WASSERMANN", "/wassermann/"), ("RVK", "/rvk/"), ("TIM", "/tim/")]},
+        ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim")]},
     {"slug": "dveri",      "key": "c6", "brands": [("RUDA", None)]},
 ]
+
+# Каталоги брендов со склада: /<язык>/<бренд>/. Оформление — как у TRIMLINE
+# (шаблон src/catalog.html, скрипт js/catalog.js), товары страница берёт из
+# /<бренд>/catalog.json — его собирает galereya-report из базы и обновляет по
+# таймеру (web/catalog_feed.py), nginx отдаёт его из /opt/report-web.
+# dir — номер направления в DIRECTIONS (цвет, хлебные крошки, подсветка в меню).
+# stats — три цифры в шапке: (что считать | готовый текст, подпись). Считает скрипт:
+# all — позиций, in — в наличии, vars — типоразмеров, vars_in — типоразмеров в
+# наличии, groups — вкладок.
+# Тексты бренда — ключи bc.<slug>_lead / _desc / _note в i18n.
+CATALOGS = [
+    {"slug": "nmc", "name": "NMC", "dir": 0, "search": "bk.search",
+     "stats": [("all", "bk.s_all"), ("in", "bk.s_in"), ("=2000 {{unit.mm}}", "bk.s_len")]},
+    {"slug": "primedecor", "name": "PRIME DECOR", "dir": 0, "search": "bk.search",
+     "stats": [("all", "bk.s_all"), ("in", "bk.s_in"), ("=2000 {{unit.mm}}", "bc.s_len_plank")]},
+    {"slug": "marbet", "name": "MARBET", "dir": 0, "search": "bk.search",
+     "stats": [("all", "bk.s_all"), ("in", "bk.s_in"), ("=2000 {{unit.mm}}", "bk.s_len")]},
+    {"slug": "wassermann", "name": "WASSERMANN", "dir": 3, "search": "bc.search_model",
+     "stats": [("all", "bc.s_models"), ("in", "bk.s_in"), ("groups", "bc.s_kinds")]},
+    {"slug": "rvk", "name": "RVK", "dir": 3, "search": "bc.search_type",
+     "stats": [("all", "bc.s_types"), ("vars", "bc.s_sizes"), ("=PN20·PN25", "bc.s_pn")]},
+    {"slug": "tim", "name": "TIM", "dir": 3, "search": "bc.search_type",
+     "stats": [("all", "bc.s_cats"), ("vars_in", "bc.s_items_in"), ("=TIM", "bc.s_eng")]},
+]
+CATALOG_SLUGS = {c["slug"] for c in CATALOGS}
+# Подписи интерфейса, которые нужны скрипту каталога: имя в скрипте → ключ словаря.
+CATALOG_LABELS = {
+    "in": "bk.in", "out": "bk.out", "st_in": "bk.st_in", "st_out": "bk.st_out", "hit": "bk.hit",
+    "all": "bk.all", "empty": "bk.empty", "photo": "bk.photo", "draw": "bk.draw",
+    "n_items": "bc.n_items", "n_sizes": "bc.n_sizes", "tap_row": "bc.tap_row",
+    "unit_mm": "unit.mm", "unit_l": "unit.l", "v_xps": "bc.v_xps",
+    "f_code": "bk.f_code", "f_name": "bk.f_name", "f_len": "bk.f_len", "f_stock": "bk.f_stock",
+    "f_type": "bc.f_type", "f_size_hw": "bc.f_size_hw", "f_material": "bc.f_material",
+    "f_model": "bc.f_model", "f_brand": "bc.f_brand", "f_series": "bc.f_series",
+    "f_sizes_n": "bc.f_sizes_n", "f_group": "bc.f_group",
+    "c_size": "bc.c_size", "c_name": "bc.c_name",
+}
+TERMS = {}   # i18n/catalog-terms.json: русское название группы → {uz, en}
 
 PAGES = [
     {"slug": "",        "template": "index.html", "doc": None},
@@ -182,6 +220,9 @@ PAGES = [
     {"slug": "3d",      "template": "showroom.html", "doc": None},
     # Каталог бренда TRIMLINE — образец оформления для всех каталогов брендов.
     {"slug": "trimline", "template": "brand.html", "doc": None},
+] + [
+    {"slug": c["slug"], "template": "catalog.html", "doc": None, "catalog": c}
+    for c in CATALOGS
 ]
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -192,7 +233,8 @@ GENERATED = {"lang", "canonical", "alternates", "lang_switch", "legal_body",
              "dir.n", "dir.cls", "dir.t", "dir.d", "dir.tags", "dir.brand_list",
              "dir.others_list", "dir.extra", "dir.gallery", "dir.photo",
              "site_header", "site_footer", "dir_strip", "foot_dirs", "dir_tiles", "products",
-             "bk_items", "showcase"}
+             "bk_items", "showcase",
+             "cb.name", "cb.crumb", "cb.eye", "cb.lead", "cb.note", "cb.search", "cb.stats", "cb.json"}
 # Заполняются вручную в company.json; пока не заполнены — сборка предупреждает.
 UNSET = "— уточнить —"
 
@@ -365,8 +407,8 @@ def direction_words(i, lang, words):
         if href == "3d":
             href = path(lang, "3d")
             cls = "brand-card brand-in"
-        elif href == "trimline":            # каталог TRIMLINE внутри этого сайта
-            href = path(lang, "trimline")
+        elif href == "trimline" or href in CATALOG_SLUGS:   # каталог бренда на этом сайте
+            href = path(lang, href)
             cls = "brand-card brand-in"
         elif href:
             cls = "brand-card brand-ext"
@@ -394,11 +436,38 @@ def direction_words(i, lang, words):
     return {"cat.%s_t" % k, "cat.%s_d" % k, "dir.3d_t", "dir.3d_d", "dir.3d_btn"}
 
 
+def catalog_words(c, lang, words):
+    """Значения для страницы каталога бренда (шаблон catalog.html)."""
+    d = DIRECTIONS[c["dir"]]
+    slug = c["slug"]
+    words["cb.name"] = html.escape(c["name"])
+    words["cb.crumb"] = '<a href="%s">{{cat.%s_t}}</a>' % (path(lang, d["slug"]), d["key"])
+    words["cb.eye"] = "{{bc.eye}} · {{cat.%s_t}}" % d["key"]
+    words["cb.lead"] = "{{bc.%s_lead}}" % slug
+    words["cb.note"] = "{{bc.%s_note}}" % slug
+    words["cb.search"] = "{{%s}}" % c["search"]
+    stats = []
+    for what, label in c["stats"]:
+        value = what[1:] if what.startswith("=") else "–"
+        attr = "" if what.startswith("=") else ' data-st="%s"' % what
+        stats.append('<div><b%s>%s</b><span>{{%s}}</span></div>' % (attr, value, label))
+    words["cb.stats"] = "".join(stats)
+    data = {"feed": "/%s/catalog.json" % slug,
+            "labels": {k: words[v] for k, v in CATALOG_LABELS.items()},
+            "terms": {} if lang == "ru" else {ru: t[lang] for ru, t in TERMS.items() if t.get(lang)}}
+    # </script> внутри данных закрыл бы тег раньше времени
+    words["cb.json"] = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    words["page.title"] = html.escape("%s — %s — Galereya Best" % (c["name"], words["bk.title"]), quote=True)
+    words["page.desc"] = html.escape(words["bc.%s_desc" % slug], quote=True)
+    return set(CATALOG_LABELS.values()) | {"bk.title", "bc.%s_desc" % slug}
+
+
 def render(page, lang, words, templates):
     slug, doc = page["slug"], page["doc"]
     words = dict(words)
     # какой пункт полосы направлений подсветить: каталог TRIMLINE — это плинтусы
-    active = "plintusy" if slug == "trimline" else slug
+    active = ("plintusy" if slug == "trimline"
+              else DIRECTIONS[page["catalog"]["dir"]]["slug"] if "catalog" in page else slug)
     words.update({
         "lang": lang,
         "canonical": url(lang, slug),
@@ -418,6 +487,8 @@ def render(page, lang, words, templates):
     used = set()
     if "dir" in page:
         used |= direction_words(page["dir"], lang, words)
+    if "catalog" in page:
+        used |= catalog_words(page["catalog"], lang, words)
     if page["template"] == "showroom.html":
         words["page.title"] = html.escape("%s — Galereya Best" % words["dir.3d_t"], quote=True)
         words["page.desc"] = html.escape(words["show.sub"], quote=True)
@@ -472,6 +543,8 @@ def main():
         (HERE / "company.json").read_text(encoding="utf-8")).items()
         if not k.startswith("_")}
 
+    TERMS.update({k: v for k, v in json.loads(
+        (HERE / "i18n" / "catalog-terms.json").read_text(encoding="utf-8")).items() if not k.startswith("_")})
     PHOTOS.update({k: v for k, v in json.loads(
         (HERE / "photos.json").read_text(encoding="utf-8")).items() if not k.startswith("_")})
     missing = [k for k, v in PHOTOS.items() if v.get("file") and
@@ -493,7 +566,7 @@ def main():
             page_dir.mkdir(parents=True, exist_ok=True)
             page_html, used_here = render(page, lang, words, templates)
             # версия файлов в ссылке: браузер не покажет старые стили после правок
-            for asset in ("css/home.css", "css/style.css", "js/site.js"):
+            for asset in ("css/home.css", "css/style.css", "js/site.js", "js/catalog.js"):
                 if (HERE / asset).exists():
                     ver = hashlib.md5((HERE / asset).read_bytes()).hexdigest()[:8]
                     page_html = page_html.replace('/%s"' % asset, '/%s?v=%s"' % (asset, ver))
