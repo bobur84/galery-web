@@ -162,7 +162,7 @@ DIRECTIONS = [
         ("IDEAL", None), ("NMC", "nmc"), ("PRIME DECOR", "primedecor"),
         ("TRIMLINE", "trimline"), ("MARBET", "marbet")]},
     {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", None)]},
-    {"slug": "paneli",     "key": "c3", "brands": [("DELUX", None), ("JINHAO Bamboo", None)]},
+    {"slug": "paneli",     "key": "c3", "brands": [("DELUX", None), ("JINHAO Bamboo", "jinhao")]},
     {"slug": "santehnika", "key": "c5", "brands": [
         ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim")]},
     {"slug": "dveri",      "key": "c6", "brands": [("RUDA", None)]},
@@ -190,6 +190,11 @@ CATALOGS = [
      "stats": [("all", "bc.s_types"), ("vars", "bc.s_sizes"), ("=PN20·PN25", "bc.s_pn")]},
     {"slug": "tim", "name": "TIM", "dir": 3, "search": "bc.search_type",
      "stats": [("all", "bc.s_cats"), ("vars_in", "bc.s_items_in"), ("=TIM", "bc.s_eng")]},
+    # Бамбуковые панели: своего каталога в базе нет — список декоров лежит на сайте
+    # (img/jinhao/catalog.<язык>.json, фото там же). feed — откуда скрипт берёт товары.
+    {"slug": "jinhao", "name": "JINHAO Bamboo", "dir": 2, "search": "bc.search_model",
+     "feed": "/img/jinhao/catalog.{lang}.json",
+     "stats": [("all", "bc.s_decors"), ("groups", "bc.s_dtypes"), ("=4.8 {{unit.mm}}", "bc.s_thick")]},
 ]
 CATALOG_SLUGS = {c["slug"] for c in CATALOGS}
 # Подписи интерфейса, которые нужны скрипту каталога: имя в скрипте → ключ словаря.
@@ -203,6 +208,7 @@ CATALOG_LABELS = {
     "f_model": "bc.f_model", "f_brand": "bc.f_brand", "f_series": "bc.f_series",
     "f_sizes_n": "bc.f_sizes_n", "f_group": "bc.f_group",
     "c_size": "bc.c_size", "c_name": "bc.c_name",
+    "f_size": "bk.f_size", "f_thick": "bc.f_thick", "f_decor": "bc.f_decor",
 }
 TERMS = {}   # i18n/catalog-terms.json: русское название группы → {uz, en}
 
@@ -450,7 +456,8 @@ def catalog_words(c, lang, words):
         attr = "" if what.startswith("=") else ' data-st="%s"' % what
         stats.append('<div><b%s>%s</b><span>{{%s}}</span></div>' % (attr, value, label))
     words["cb.stats"] = "".join(stats)
-    data = {"feed": "/%s/catalog.json" % slug,
+    feed = c["feed"].replace("{lang}", lang) if "feed" in c else "/%s/catalog.json" % slug
+    data = {"feed": feed,
             "labels": {k: words[v] for k, v in CATALOG_LABELS.items()},
             "terms": {} if lang == "ru" else {ru: t[lang] for ru, t in TERMS.items() if t.get(lang)}}
     # </script> внутри данных закрыл бы тег раньше времени

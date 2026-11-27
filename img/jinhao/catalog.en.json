@@ -1,0 +1,936 @@
+{
+ "brand": "JINHAO Bamboo",
+ "mosaic": false,
+ "groups": [
+  "Solid colours",
+  "Wood look",
+  "Marble look"
+ ],
+ "items": [
+  {
+   "code": "001",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/001.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "001"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "001 solid colours "
+  },
+  {
+   "code": "FG11",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/fg11.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "FG11"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "fg11 solid colours "
+  },
+  {
+   "code": "FG-38",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/fg-38.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "FG-38"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "fg-38 solid colours "
+  },
+  {
+   "code": "61F",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/61f.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "61F"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "61f solid colours "
+  },
+  {
+   "code": "701",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/701.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "701"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "701 solid colours "
+  },
+  {
+   "code": "630",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/630.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "630"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "630 solid colours "
+  },
+  {
+   "code": "FG-17",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/fg-17.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "FG-17"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "fg-17 solid colours "
+  },
+  {
+   "code": "555",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/555.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "555"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "555 solid colours "
+  },
+  {
+   "code": "M18",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/m18.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "M18"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "m18 solid colours "
+  },
+  {
+   "code": "FG-27",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/fg-27.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "FG-27"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "fg-27 solid colours "
+  },
+  {
+   "code": "108",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/108.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "108"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "108 solid colours "
+  },
+  {
+   "code": "105 R-L",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/105-r-l.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall.",
+   "specs": [
+    [
+     "model",
+     "105 R-L"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "105 r-l wood look "
+  },
+  {
+   "code": "106 R-L",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/106-r-l.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall.",
+   "specs": [
+    [
+     "model",
+     "106 R-L"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "106 r-l wood look "
+  },
+  {
+   "code": "107 R-L",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/107-r-l.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall.",
+   "specs": [
+    [
+     "model",
+     "107 R-L"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "107 r-l wood look "
+  },
+  {
+   "code": "109 R-L",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/109-r-l.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall.",
+   "specs": [
+    [
+     "model",
+     "109 R-L"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "109 r-l wood look "
+  },
+  {
+   "code": "104 Herringbone",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/104-herringbone.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall.",
+   "specs": [
+    [
+     "model",
+     "104 Herringbone"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "104 herringbone wood look herringbone ёлочка archa"
+  },
+  {
+   "code": "105 Herringbone",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/105-herringbone.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall.",
+   "specs": [
+    [
+     "model",
+     "105 Herringbone"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "105 herringbone wood look herringbone ёлочка archa"
+  },
+  {
+   "code": "106 Herringbone",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/106-herringbone.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall.",
+   "specs": [
+    [
+     "model",
+     "106 Herringbone"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "106 herringbone wood look herringbone ёлочка archa"
+  },
+  {
+   "code": "109 Herringbone",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/109-herringbone.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall.",
+   "specs": [
+    [
+     "model",
+     "109 Herringbone"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "109 herringbone wood look herringbone ёлочка archa"
+  },
+  {
+   "code": "104",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/104.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas.",
+   "specs": [
+    [
+     "model",
+     "104"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "104 wood look "
+  },
+  {
+   "code": "105",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/105.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas.",
+   "specs": [
+    [
+     "model",
+     "105"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "105 wood look "
+  },
+  {
+   "code": "106",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/106.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas.",
+   "specs": [
+    [
+     "model",
+     "106"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "106 wood look "
+  },
+  {
+   "code": "109",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/109.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas.",
+   "specs": [
+    [
+     "model",
+     "109"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "109 wood look "
+  },
+  {
+   "code": "104 R-L",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/104-r-l.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall.",
+   "specs": [
+    [
+     "model",
+     "104 R-L"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "104 r-l wood look "
+  },
+  {
+   "code": "604 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/604-a-b.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "604 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "604 (a-b) marble look "
+  },
+  {
+   "code": "626 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/626-a-b.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "626 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "626 (a-b) marble look "
+  },
+  {
+   "code": "633 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/633-a-b.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "633 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "633 (a-b) marble look "
+  },
+  {
+   "code": "630 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/630-a-b.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "630 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "630 (a-b) marble look "
+  },
+  {
+   "code": "615 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/615-a-b.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "615 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "615 (a-b) marble look "
+  },
+  {
+   "code": "630 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/630-a-b-2.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "630 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "630 (a-b) marble look "
+  }
+ ]
+}

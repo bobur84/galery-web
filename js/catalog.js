@@ -1,4 +1,4 @@
-/* Каталог бренда со склада (src/catalog.html): NMC, PRIME DECOR, MARBET, RVK, TIM, WASSERMANN.
+/* Каталог бренда со склада (src/catalog.html): NMC, PRIME DECOR, MARBET, RVK, TIM, WASSERMANN, JINHAO.
    Товары — из /<бренд>/catalog.json (его собирает репозиторий galereya-report из базы
    и обновляет по таймеру), подписи интерфейса — из #bc-data (уже на языке страницы).
    Вкладки, поиск, «только в наличии» и окно товара — как в каталоге TRIMLINE. */
@@ -26,7 +26,7 @@
   /* плитка: фото товара; у NMC — чертёж-сечение профиля, как в каталоге самого NMC */
   function tile(it){
     if (it.tile_draw && it.draw) return img(it.draw, it.code, 'bc-draw');
-    if (it.photo) return img(it.photo, it.code, 'bc-photo');
+    if (it.photo) return img(it.photo, it.code, it.fit ? 'bc-fit' : 'bc-photo');
     return '<figure class="ph bc-noimg"><figcaption class="ph-cap"><b>' + esc(tr(it.code)) + '</b></figcaption></figure>';
   }
 
@@ -43,7 +43,7 @@
         '<div class="pc-b"><span class="pc-code">' + esc(tr(it.code)) + '</span>' +
           '<span class="bc-sub">' + esc(subTxt(it)) + '</span>' +
           (it.size ? '<span class="pc-size">' + size(it) + '</span>' : '') +
-          '<span class="pc-stock ' + (it.stock ? 'in' : 'out') + '">' + esc(stockTxt(it.stock)) + '</span>' +
+          (it.stock == null ? '' : '<span class="pc-stock ' + (it.stock ? 'in' : 'out') + '">' + esc(stockTxt(it.stock)) + '</span>') +
         '</div></button>';
     }).join('');
     var c = $('count');
@@ -71,7 +71,8 @@
   }
 
   /* справа в шапке — фото хитов (до четырёх) */
-  function mosaic(){
+  function mosaic(feed){
+    if (feed.mosaic === false) { var m0 = $('mosaic'); m0.hidden = true; m0.parentNode.classList.add('bc-solo'); return; }
     var ph = ITEMS.filter(function(x){ return x.hit && x.photo; });
     if (ph.length < 4) ph = ph.concat(ITEMS.filter(function(x){ return !x.hit && x.photo; }));
     ph = ph.slice(0, 4);
@@ -82,15 +83,15 @@
 
   /* окно товара */
   var modal = $('modal'), last = null;
-  function showPhoto(src, alt){
-    $('m-photo').innerHTML = (src ? img(src, alt, 'bc-photo') : '') + '<span>' + esc(L.photo) + '</span>';
+  function showPhoto(src, alt, fit){
+    $('m-photo').innerHTML = (src ? img(src, alt, fit ? 'bc-fit' : 'bc-photo') : '') + '<span>' + esc(L.photo) + '</span>';
   }
   function open(it){
     $('m-t').textContent = tr(it.code);
     $('m-sub').textContent = subTxt(it);
     $('m-d').textContent = it.desc || '';
     $('m-d').hidden = !it.desc;
-    showPhoto(it.full || it.photo, it.code);
+    showPhoto(it.full || it.photo, it.code, it.fit);
     var md = $('m-draw');
     md.hidden = !it.draw;
     md.innerHTML = it.draw ? '<img src="' + esc(it.draw) + '" alt=""><span>' + esc(L.draw) + '</span>' : '';
@@ -135,7 +136,9 @@
     .then(function(feed){
       ITEMS = feed.items || [];
       GROUPS = feed.groups || [];
-      tabs(); stats(feed); mosaic(); render();
+      // у каталога без данных о наличии (JINHAO) галочка «только в наличии» не нужна
+      if (ITEMS.every(function(x){ return x.stock == null; })) $('only').parentNode.hidden = true;
+      tabs(); stats(feed); mosaic(feed); render();
     })
     .catch(function(){ EMPTY.textContent = EMPTY.dataset.err; EMPTY.style.display = 'block'; });
 })();

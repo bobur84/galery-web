@@ -396,6 +396,7 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 .bk-search{padding:9px 0;border:0;border-bottom:1px solid var(--line);font:inherit;font-size:14px;min-width:220px;background:none}
 .bk-search:focus{outline:none;border-color:var(--ink)}
 .bk-only{display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer}
+.bk-only[hidden]{display:none}
 .bk-only input{width:15px;height:15px;accent-color:var(--ink)}
 .bk-count{font-size:12px;letter-spacing:.08em;color:var(--muted)}
 .bk-list{padding:56px 0 100px}
@@ -583,6 +584,9 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 .bc .ph.bc-photo,.bc .ph.bc-draw,.bc .ph.bc-noimg{background:#fff}
 .bc .ph.bc-photo img{object-fit:contain;padding:8%}
 .bc .ph.bc-draw img{object-fit:contain;padding:17%}
+/* JINHAO: готовое фото листа панели на фоне сайта — показываем целиком, без белой плитки */
+.bc .ph.bc-fit,.bc .bk-card .pc-img:has(.bc-fit),.bc .bk-pic:has(.bc-fit){background:#f3ece4}
+.bc .ph.bc-fit img{object-fit:contain;padding:0}
 .bc .bk-card .pc-img{border:1px solid var(--line)}
 .bc .ph.bc-noimg .ph-cap b{white-space:normal;font-size:18px;border:0;background:none}
 .bc-sub{font-size:12.5px;color:var(--muted);line-height:1.4;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
@@ -592,6 +596,7 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 .bc-mosaic span{position:relative;background:#fff;overflow:hidden}
 .bc-mosaic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:12%}
 .bk-hero.bc-solo{grid-template-columns:1fr}
+.bc-mosaic[hidden]{display:none}
 /* окно товара */
 .bc .bk-pic .ph{position:absolute;inset:0}
 /* длинный список позиций (TIM) не растягивает фото: колонка с фото стоит на месте */
