@@ -21,7 +21,7 @@ python3 -m http.server -d dist 8000
 
 На Windows вместо `python3` пишите `python` (или `py`).
 
-Чтобы открывались и каталоги брендов (`/nmc/`, `/tim/` …), вместо `http.server`:
+Чтобы в каталогах брендов (`/ru/nmc/`, `/ru/tim/` …) были товары, вместо `http.server`:
 ```bash
 python3 build.py
 python3 tools/serve.py
@@ -38,10 +38,12 @@ python3 tools/serve.py
 
 ## Что НЕ здесь
 
-- **Каталоги брендов** `/nmc/ /tim/ /rvk/ /marbet/ /primedecor/ /wassermann/` —
-  собираются из базы в репозитории `galereya-report` (`web/<бренд>/`). Ссылки на них
-  с главной менять можно, сами страницы — нет. Но они берут стили из **`/css/style.css`**
-  этого репозитория — меняя общие классы, проверьте и каталоги (например, galery.uz/tim/).
+- **Данные каталогов брендов** NMC, PRIME DECOR, MARBET, WASSERMANN, RVK, TIM.
+  Страницы `/<язык>/nmc/` … собираются здесь (`src/catalog.html`, `js/catalog.js`,
+  список брендов — `CATALOGS` в `build.py`, тексты — ключи `bc.*`, переводы групп —
+  `i18n/catalog-terms.json`). А товары, наличие и фото страница берёт из
+  `/<бренд>/catalog.json` — его собирает из базы репозиторий `galereya-report`
+  (`web/catalog_feed.py`) и обновляет по таймеру. Старые адреса `/nmc/` … ведут на `/ru/nmc/`.
 - **Форма заявки** шлёт POST на `/api/contact` — это портал (galereya-report).
   Поля формы и адрес не менять без согласования.
 - **nginx, выбор языка по стране, сертификат** — `galereya-report/deploy/`.

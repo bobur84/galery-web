@@ -575,3 +575,47 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
   .bk-det{padding:28px 18px}
   .show-note{text-align:left}
 }
+
+/* ---------- каталоги брендов со склада (src/catalog.html, js/catalog.js) ----------
+   Фото товаров у производителей — на белом фоне и разных пропорций: показываем
+   целиком (contain), без обрезки, на белой плитке. */
+.bc .bk-card .pc-img,.bc .bk-pic{background:#fff}
+.bc .ph.bc-photo,.bc .ph.bc-draw,.bc .ph.bc-noimg{background:#fff}
+.bc .ph.bc-photo img{object-fit:contain;padding:8%}
+.bc .ph.bc-draw img{object-fit:contain;padding:17%}
+.bc .bk-card .pc-img{border:1px solid var(--line)}
+.bc .ph.bc-noimg .ph-cap b{white-space:normal;font-size:18px;border:0;background:none}
+.bc-sub{font-size:12.5px;color:var(--muted);line-height:1.4;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.bc .pc-code{font-size:20px;overflow-wrap:anywhere}
+/* шапка: справа четыре фото хитов из каталога */
+.bc-mosaic{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);min-height:100%}
+.bc-mosaic span{position:relative;background:#fff;overflow:hidden}
+.bc-mosaic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:12%}
+.bk-hero.bc-solo{grid-template-columns:1fr}
+/* окно товара */
+.bc .bk-pic .ph{position:absolute;inset:0}
+/* длинный список позиций (TIM) не растягивает фото: колонка с фото стоит на месте */
+.bc .bk-pics{position:sticky;top:0;align-self:start;height:min(92vh,640px)}
+.bc .bk-pic-draw img{max-width:60%;max-height:200px;object-fit:contain}
+.bc .bk-det p.d[hidden],.bc .bk-tbl[hidden],.bc #m-url[hidden]{display:none}
+.bc-vt{width:100%;border-collapse:collapse;font-size:13.5px;margin:-8px 0 22px}
+.bc-vt th{font-weight:400;color:var(--muted);text-align:left;padding:8px 0;border-bottom:1px solid var(--ink);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.bc-vt th:last-child,.bc-vt td:last-child{text-align:right;white-space:nowrap;padding-left:14px}
+.bc-vt td{padding:9px 0;border-bottom:1px solid var(--line);color:var(--ink);vertical-align:top}
+.bc-vt td.in{color:#3d7a57;font-weight:600}
+.bc-vt td.out{color:var(--muted)}
+.bc-vt tr.bc-ph{cursor:pointer}
+.bc-vt tr.bc-ph td:first-child{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.bc-vt tr.bc-ph:hover td{background:var(--soft)}
+.bc-vt+.bk-note{margin:-12px 0 22px}
+@media (max-width:1040px){
+  .bc .bk-pics{position:static;height:auto}
+  .bc .bk-hero{grid-template-columns:minmax(0,1fr)}
+  .bc-mosaic{min-height:0;aspect-ratio:2/1;grid-template-columns:repeat(4,1fr)}
+}
+.bc .bk-det h2{overflow-wrap:anywhere}
+@media (max-width:700px){
+  .bc .bk-stats{flex-wrap:wrap;gap:18px 26px}
+  .bc .bk-stats b{font-size:30px}
+  .bc .bk-det h2{font-size:32px}
+}
