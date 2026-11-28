@@ -27,7 +27,7 @@
     <p class="lead">{{bk.lead}}</p>
     <div class="bk-stats">
       <div><b id="st-all">0</b><span>{{bk.s_all}}</span></div>
-      <div><b id="st-in">0</b><span>{{bk.s_in}}</span></div>
+      <div><b>4</b><span>{{bk.s_series}}</span></div>
       <div><b>2400 {{unit.mm}}</b><span>{{bk.s_len}}</span></div>
     </div>
     <!-- Ссылка на 3D-шоурум — только у брендов, где он есть -->
@@ -47,7 +47,6 @@
     </div>
     <div class="bk-tools">
       <input class="bk-search" id="q" type="search" placeholder="{{bk.search}}" aria-label="{{bk.search}}">
-      <label class="bk-only"><input type="checkbox" id="only"> {{bk.only}}</label>
       <span class="bk-count" id="count" data-of="{{bk.of}}"></span>
     </div>
   </div>
@@ -119,9 +118,9 @@ function photo(it){
 }
 var cat="all";
 function render(){
-  var q=document.getElementById('q').value.trim().toLowerCase(), only=document.getElementById('only').checked;
+  var q=document.getElementById('q').value.trim().toLowerCase();
   var list=ITEMS.filter(function(it){
-    return (cat==="all"||it.cat===cat) && (!only||it.stock==="1") &&
+    return (cat==="all"||it.cat===cat) &&
       (!q || (it.code+" "+it.name+" "+it.size).toLowerCase().indexOf(q)>-1);
   });
   G.innerHTML=list.map(function(it){
@@ -138,13 +137,13 @@ function render(){
   document.getElementById('empty').style.display=list.length?'none':'block';
 }
 document.getElementById('st-all').textContent=ITEMS.length;
-document.getElementById('st-in').textContent=ITEMS.filter(function(x){return x.stock==="1"}).length;
+
 document.getElementById('tabs').addEventListener('click',function(e){
   var b=e.target.closest('.bk-tab'); if(!b) return;
   [].forEach.call(this.children,function(x){x.classList.toggle('on',x===b)}); cat=b.dataset.cat; render();
 });
 document.getElementById('q').addEventListener('input',render);
-document.getElementById('only').addEventListener('change',render);
+
 
 /* окно товара */
 var modal=document.getElementById('modal'), last=null;
