@@ -1,4 +1,4 @@
-/* Каталог бренда со склада (src/catalog.html): NMC, PRIME DECOR, MARBET, RVK, TIM, WASSERMANN, JINHAO.
+/* Каталог бренда со склада (src/catalog.html): NMC, PRIME DECOR, MARBET, RVK, TIM, WASSERMANN, бамбук, DELUX, ART FLOOR, UNICADOORS.
    Товары — из /<бренд>/catalog.json (его собирает репозиторий galereya-report из базы
    и обновляет по таймеру), подписи интерфейса — из #bc-data (уже на языке страницы).
    Вкладки, поиск, «только в наличии» и окно товара — как в каталоге TRIMLINE. */
@@ -20,7 +20,7 @@
     if (it.vars && it.cat) return tr(it.cat) + ' · ' + L.n_sizes.replace('{n}', it.vars.rows.length);
     return it.sub === it.cat ? tr(it.cat) : it.sub;
   }
-  /* fit: true — фото на фоне сайта целиком (JINHAO), "w" — на белом (двери) */
+  /* fit: true — фото на фоне сайта целиком (бамбук), "w" — на белом (двери) */
   function fitCls(f){ return f === 'w' ? 'bc-fit bc-fitw' : f ? 'bc-fit' : 'bc-photo'; }
   function img(src, alt, cls){
     return '<figure class="ph has-img' + (cls ? ' ' + cls : '') + '"><img src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy"></figure>';
@@ -173,7 +173,7 @@
       ITEMS = feed.items || [];
       GROUPS = feed.groups || [];
       KIND = feed.kind || '';   // тип товара рядом с артикулом: «МДФ панель», «Бамбук панель»
-      // у каталога без данных о наличии (JINHAO) галочка «только в наличии» не нужна
+      // у каталога без данных о наличии (бамбук) галочка «только в наличии» не нужна
       if (ITEMS.every(function(x){ return x.stock == null; })) $('only').parentNode.hidden = true;
       tabs(); stats(feed); mosaic(feed); render();
     })

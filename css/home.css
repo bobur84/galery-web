@@ -587,7 +587,7 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 .bc .ph.bc-photo,.bc .ph.bc-draw,.bc .ph.bc-noimg{background:#fff}
 .bc .ph.bc-photo img{object-fit:contain;padding:8%}
 .bc .ph.bc-draw img{object-fit:contain;padding:17%}
-/* JINHAO: готовое фото листа панели на фоне сайта — показываем целиком, без белой плитки */
+/* Бамбук: готовое фото листа панели на фоне сайта — показываем целиком, без белой плитки */
 .bc .ph.bc-fit,.bc .bk-card .pc-img:has(.bc-fit),.bc .bk-pic:has(.bc-fit){background:#f3ece4}
 .bc .ph.bc-fit img{object-fit:contain;padding:0}
 /* двери: фото на белом; варианты — цветные кружки или кнопки «Глухая / Остеклённая» */

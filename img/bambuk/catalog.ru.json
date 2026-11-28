@@ -1,5 +1,5 @@
 {
- "brand": "JINHAO Bamboo",
+ "brand": "Бамбук панели",
  "mosaic": false,
  "groups": [
   "Однотонные",
@@ -11,7 +11,7 @@
    "code": "001",
    "cat": "Однотонные",
    "sub": "Однотонные",
-   "photo": "/img/jinhao/001.jpg",
+   "photo": "/img/bambuk/001.jpg",
    "fit": true,
    "desc": "Однотонная бамбуковая панель с ровной матовой поверхностью — спокойный фон для гостиной, спальни или коридора. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -43,21 +43,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/001.jpg"
+     "ph": "/img/bambuk/001.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/001.jpg"
+     "ph": "/img/bambuk/dekor/001.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/001.jpg"
+   "room": "/img/bambuk/room/001.jpg"
   },
   {
    "code": "FG11",
    "cat": "Однотонные",
    "sub": "Однотонные",
-   "photo": "/img/jinhao/fg11.jpg",
+   "photo": "/img/bambuk/fg11.jpg",
    "fit": true,
    "desc": "Однотонная бамбуковая панель с ровной матовой поверхностью — спокойный фон для гостиной, спальни или коридора. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -89,21 +89,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/fg11.jpg"
+     "ph": "/img/bambuk/fg11.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/fg11.jpg"
+     "ph": "/img/bambuk/dekor/fg11.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/fg11.jpg"
+   "room": "/img/bambuk/room/fg11.jpg"
   },
   {
    "code": "FG-38",
    "cat": "Однотонные",
    "sub": "Однотонные",
-   "photo": "/img/jinhao/fg-38.jpg",
+   "photo": "/img/bambuk/fg-38.jpg",
    "fit": true,
    "desc": "Однотонная бамбуковая панель с ровной матовой поверхностью — спокойный фон для гостиной, спальни или коридора. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -135,21 +135,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/fg-38.jpg"
+     "ph": "/img/bambuk/fg-38.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/fg-38.jpg"
+     "ph": "/img/bambuk/dekor/fg-38.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/fg-38.jpg"
+   "room": "/img/bambuk/room/fg-38.jpg"
   },
   {
    "code": "61F",
    "cat": "Однотонные",
    "sub": "Однотонные",
-   "photo": "/img/jinhao/61f.jpg",
+   "photo": "/img/bambuk/61f.jpg",
    "fit": true,
    "desc": "Однотонная бамбуковая панель с ровной матовой поверхностью — спокойный фон для гостиной, спальни или коридора. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -181,21 +181,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/61f.jpg"
+     "ph": "/img/bambuk/61f.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/61f.jpg"
+     "ph": "/img/bambuk/dekor/61f.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/61f.jpg"
+   "room": "/img/bambuk/room/61f.jpg"
   },
   {
    "code": "701",
    "cat": "Однотонные",
    "sub": "Однотонные",
-   "photo": "/img/jinhao/701.jpg",
+   "photo": "/img/bambuk/701.jpg",
    "fit": true,
    "desc": "Однотонная бамбуковая панель с ровной матовой поверхностью — спокойный фон для гостиной, спальни или коридора. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -227,21 +227,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/701.jpg"
+     "ph": "/img/bambuk/701.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/701.jpg"
+     "ph": "/img/bambuk/dekor/701.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/701.jpg"
+   "room": "/img/bambuk/room/701.jpg"
   },
   {
    "code": "630",
    "cat": "Однотонные",
    "sub": "Однотонные",
-   "photo": "/img/jinhao/630.jpg",
+   "photo": "/img/bambuk/630.jpg",
    "fit": true,
    "desc": "Однотонная бамбуковая панель с ровной матовой поверхностью — спокойный фон для гостиной, спальни или коридора. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -273,21 +273,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/630.jpg"
+     "ph": "/img/bambuk/630.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/630.jpg"
+     "ph": "/img/bambuk/dekor/630.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/630.jpg"
+   "room": "/img/bambuk/room/630.jpg"
   },
   {
    "code": "FG-17",
    "cat": "Однотонные",
    "sub": "Однотонные",
-   "photo": "/img/jinhao/fg-17.jpg",
+   "photo": "/img/bambuk/fg-17.jpg",
    "fit": true,
    "desc": "Однотонная бамбуковая панель с ровной матовой поверхностью — спокойный фон для гостиной, спальни или коридора. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -319,21 +319,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/fg-17.jpg"
+     "ph": "/img/bambuk/fg-17.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/fg-17.jpg"
+     "ph": "/img/bambuk/dekor/fg-17.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/fg-17.jpg"
+   "room": "/img/bambuk/room/fg-17.jpg"
   },
   {
    "code": "555",
    "cat": "Однотонные",
    "sub": "Однотонные",
-   "photo": "/img/jinhao/555.jpg",
+   "photo": "/img/bambuk/555.jpg",
    "fit": true,
    "desc": "Однотонная бамбуковая панель с ровной матовой поверхностью — спокойный фон для гостиной, спальни или коридора. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -365,21 +365,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/555.jpg"
+     "ph": "/img/bambuk/555.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/555.jpg"
+     "ph": "/img/bambuk/dekor/555.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/555.jpg"
+   "room": "/img/bambuk/room/555.jpg"
   },
   {
    "code": "M18",
    "cat": "Однотонные",
    "sub": "Однотонные",
-   "photo": "/img/jinhao/m18.jpg",
+   "photo": "/img/bambuk/m18.jpg",
    "fit": true,
    "desc": "Однотонная бамбуковая панель с ровной матовой поверхностью — спокойный фон для гостиной, спальни или коридора. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -411,21 +411,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/m18.jpg"
+     "ph": "/img/bambuk/m18.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/m18.jpg"
+     "ph": "/img/bambuk/dekor/m18.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/m18.jpg"
+   "room": "/img/bambuk/room/m18.jpg"
   },
   {
    "code": "FG-27",
    "cat": "Однотонные",
    "sub": "Однотонные",
-   "photo": "/img/jinhao/fg-27.jpg",
+   "photo": "/img/bambuk/fg-27.jpg",
    "fit": true,
    "desc": "Однотонная бамбуковая панель с ровной матовой поверхностью — спокойный фон для гостиной, спальни или коридора. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -457,21 +457,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/fg-27.jpg"
+     "ph": "/img/bambuk/fg-27.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/fg-27.jpg"
+     "ph": "/img/bambuk/dekor/fg-27.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/fg-27.jpg"
+   "room": "/img/bambuk/room/fg-27.jpg"
   },
   {
    "code": "108",
    "cat": "Однотонные",
    "sub": "Однотонные",
-   "photo": "/img/jinhao/108.jpg",
+   "photo": "/img/bambuk/108.jpg",
    "fit": true,
    "desc": "Однотонная бамбуковая панель с ровной матовой поверхностью — спокойный фон для гостиной, спальни или коридора. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -503,21 +503,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/108.jpg"
+     "ph": "/img/bambuk/108.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/108.jpg"
+     "ph": "/img/bambuk/dekor/108.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/108.jpg"
+   "room": "/img/bambuk/room/108.jpg"
   },
   {
    "code": "105 R-L",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/105-r-l.jpg",
+   "photo": "/img/bambuk/105-r-l.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с диагональным рисунком волокон. Листы монтируются попеременно «правый — левый» (R-L), и на стене складывается крупная ёлочка. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -549,21 +549,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/105-r-l.jpg"
+     "ph": "/img/bambuk/105-r-l.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/105.jpg"
+     "ph": "/img/bambuk/dekor/105.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/105-r-l.jpg"
+   "room": "/img/bambuk/room/105-r-l.jpg"
   },
   {
    "code": "106 R-L",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/106-r-l.jpg",
+   "photo": "/img/bambuk/106-r-l.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с диагональным рисунком волокон. Листы монтируются попеременно «правый — левый» (R-L), и на стене складывается крупная ёлочка. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -595,21 +595,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/106-r-l.jpg"
+     "ph": "/img/bambuk/106-r-l.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/106.jpg"
+     "ph": "/img/bambuk/dekor/106.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/106-r-l.jpg"
+   "room": "/img/bambuk/room/106-r-l.jpg"
   },
   {
    "code": "107 R-L",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/107-r-l.jpg",
+   "photo": "/img/bambuk/107-r-l.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с диагональным рисунком волокон. Листы монтируются попеременно «правый — левый» (R-L), и на стене складывается крупная ёлочка. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -641,21 +641,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/107-r-l.jpg"
+     "ph": "/img/bambuk/107-r-l.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/107.jpg"
+     "ph": "/img/bambuk/dekor/107.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/107-r-l.jpg"
+   "room": "/img/bambuk/room/107-r-l.jpg"
   },
   {
    "code": "109 R-L",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/109-r-l.jpg",
+   "photo": "/img/bambuk/109-r-l.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с диагональным рисунком волокон. Листы монтируются попеременно «правый — левый» (R-L), и на стене складывается крупная ёлочка. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -687,21 +687,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/109-r-l.jpg"
+     "ph": "/img/bambuk/109-r-l.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/109.jpg"
+     "ph": "/img/bambuk/dekor/109.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/109-r-l.jpg"
+   "room": "/img/bambuk/room/109-r-l.jpg"
   },
   {
    "code": "104 Herringbone",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/104-herringbone.jpg",
+   "photo": "/img/bambuk/104-herringbone.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с рисунком «ёлочка» (herringbone) — классический паркетный узор, перенесённый на стену. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -733,21 +733,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/104-herringbone.jpg"
+     "ph": "/img/bambuk/104-herringbone.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/104.jpg"
+     "ph": "/img/bambuk/dekor/104.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/104-herringbone.jpg"
+   "room": "/img/bambuk/room/104-herringbone.jpg"
   },
   {
    "code": "105 Herringbone",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/105-herringbone.jpg",
+   "photo": "/img/bambuk/105-herringbone.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с рисунком «ёлочка» (herringbone) — классический паркетный узор, перенесённый на стену. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -779,21 +779,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/105-herringbone.jpg"
+     "ph": "/img/bambuk/105-herringbone.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/105.jpg"
+     "ph": "/img/bambuk/dekor/105.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/105-herringbone.jpg"
+   "room": "/img/bambuk/room/105-herringbone.jpg"
   },
   {
    "code": "106 Herringbone",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/106-herringbone.jpg",
+   "photo": "/img/bambuk/106-herringbone.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с рисунком «ёлочка» (herringbone) — классический паркетный узор, перенесённый на стену. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -825,21 +825,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/106-herringbone.jpg"
+     "ph": "/img/bambuk/106-herringbone.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/106.jpg"
+     "ph": "/img/bambuk/dekor/106.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/106-herringbone.jpg"
+   "room": "/img/bambuk/room/106-herringbone.jpg"
   },
   {
    "code": "109 Herringbone",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/109-herringbone.jpg",
+   "photo": "/img/bambuk/109-herringbone.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с рисунком «ёлочка» (herringbone) — классический паркетный узор, перенесённый на стену. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -871,21 +871,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/109-herringbone.jpg"
+     "ph": "/img/bambuk/109-herringbone.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/109.jpg"
+     "ph": "/img/bambuk/dekor/109.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/109-herringbone.jpg"
+   "room": "/img/bambuk/room/109-herringbone.jpg"
   },
   {
    "code": "104",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/104.jpg",
+   "photo": "/img/bambuk/104.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с прямым вертикальным рисунком волокон — спокойная текстура для больших стен, ниш и ТВ-зон. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -917,21 +917,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/104.jpg"
+     "ph": "/img/bambuk/104.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/104.jpg"
+     "ph": "/img/bambuk/dekor/104.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/104.jpg"
+   "room": "/img/bambuk/room/104.jpg"
   },
   {
    "code": "105",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/105.jpg",
+   "photo": "/img/bambuk/105.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с прямым вертикальным рисунком волокон — спокойная текстура для больших стен, ниш и ТВ-зон. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -963,21 +963,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/105.jpg"
+     "ph": "/img/bambuk/105.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/105.jpg"
+     "ph": "/img/bambuk/dekor/105.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/105.jpg"
+   "room": "/img/bambuk/room/105.jpg"
   },
   {
    "code": "106",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/106.jpg",
+   "photo": "/img/bambuk/106.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с прямым вертикальным рисунком волокон — спокойная текстура для больших стен, ниш и ТВ-зон. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -1009,21 +1009,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/106.jpg"
+     "ph": "/img/bambuk/106.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/106.jpg"
+     "ph": "/img/bambuk/dekor/106.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/106.jpg"
+   "room": "/img/bambuk/room/106.jpg"
   },
   {
    "code": "109",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/109.jpg",
+   "photo": "/img/bambuk/109.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с прямым вертикальным рисунком волокон — спокойная текстура для больших стен, ниш и ТВ-зон. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -1055,21 +1055,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/109.jpg"
+     "ph": "/img/bambuk/109.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/109.jpg"
+     "ph": "/img/bambuk/dekor/109.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/109.jpg"
+   "room": "/img/bambuk/room/109.jpg"
   },
   {
    "code": "104 R-L",
    "cat": "Под дерево",
    "sub": "Под дерево",
-   "photo": "/img/jinhao/104-r-l.jpg",
+   "photo": "/img/bambuk/104-r-l.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под дерево с диагональным рисунком волокон. Листы монтируются попеременно «правый — левый» (R-L), и на стене складывается крупная ёлочка. К панели есть декоративная рейка 2900 × 145 × 8 мм в цвет.",
    "specs": [
@@ -1101,21 +1101,21 @@
    "opts": [
     {
      "t": "Панель",
-     "ph": "/img/jinhao/104-r-l.jpg"
+     "ph": "/img/bambuk/104-r-l.jpg"
     },
     {
      "t": "Декор",
-     "ph": "/img/jinhao/dekor/104.jpg"
+     "ph": "/img/bambuk/dekor/104.jpg"
     }
    ],
    "opt_label": "o_view",
-   "room": "/img/jinhao/room/104-r-l.jpg"
+   "room": "/img/bambuk/room/104-r-l.jpg"
   },
   {
    "code": "604 (A-B)",
    "cat": "Под мрамор",
    "sub": "Под мрамор",
-   "photo": "/img/jinhao/604-a-b.jpg",
+   "photo": "/img/bambuk/604-a-b.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под мрамор с раскладкой A-B: два соседних листа продолжают рисунок друг друга, как книжная раскладка натурального камня. Эффектный акцент для ТВ-зоны, холла или ванной — без веса и цены камня.",
    "specs": [
@@ -1139,13 +1139,13 @@
     ]
    ],
    "q": "604 (a-b) под мрамор ",
-   "room": "/img/jinhao/room/604-a-b.jpg"
+   "room": "/img/bambuk/room/604-a-b.jpg"
   },
   {
    "code": "626 (A-B)",
    "cat": "Под мрамор",
    "sub": "Под мрамор",
-   "photo": "/img/jinhao/626-a-b.jpg",
+   "photo": "/img/bambuk/626-a-b.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под мрамор с раскладкой A-B: два соседних листа продолжают рисунок друг друга, как книжная раскладка натурального камня. Эффектный акцент для ТВ-зоны, холла или ванной — без веса и цены камня.",
    "specs": [
@@ -1169,13 +1169,13 @@
     ]
    ],
    "q": "626 (a-b) под мрамор ",
-   "room": "/img/jinhao/room/626-a-b.jpg"
+   "room": "/img/bambuk/room/626-a-b.jpg"
   },
   {
    "code": "633 (A-B)",
    "cat": "Под мрамор",
    "sub": "Под мрамор",
-   "photo": "/img/jinhao/633-a-b.jpg",
+   "photo": "/img/bambuk/633-a-b.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под мрамор с раскладкой A-B: два соседних листа продолжают рисунок друг друга, как книжная раскладка натурального камня. Эффектный акцент для ТВ-зоны, холла или ванной — без веса и цены камня.",
    "specs": [
@@ -1199,13 +1199,13 @@
     ]
    ],
    "q": "633 (a-b) под мрамор ",
-   "room": "/img/jinhao/room/633-a-b.jpg"
+   "room": "/img/bambuk/room/633-a-b.jpg"
   },
   {
    "code": "630 (A-B)",
    "cat": "Под мрамор",
    "sub": "Под мрамор",
-   "photo": "/img/jinhao/630-a-b.jpg",
+   "photo": "/img/bambuk/630-a-b.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под мрамор с раскладкой A-B: два соседних листа продолжают рисунок друг друга, как книжная раскладка натурального камня. Эффектный акцент для ТВ-зоны, холла или ванной — без веса и цены камня.",
    "specs": [
@@ -1229,13 +1229,13 @@
     ]
    ],
    "q": "630 (a-b) под мрамор ",
-   "room": "/img/jinhao/room/630-a-b.jpg"
+   "room": "/img/bambuk/room/630-a-b.jpg"
   },
   {
    "code": "615 (A-B)",
    "cat": "Под мрамор",
    "sub": "Под мрамор",
-   "photo": "/img/jinhao/615-a-b.jpg",
+   "photo": "/img/bambuk/615-a-b.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под мрамор с раскладкой A-B: два соседних листа продолжают рисунок друг друга, как книжная раскладка натурального камня. Эффектный акцент для ТВ-зоны, холла или ванной — без веса и цены камня.",
    "specs": [
@@ -1259,13 +1259,13 @@
     ]
    ],
    "q": "615 (a-b) под мрамор ",
-   "room": "/img/jinhao/room/615-a-b.jpg"
+   "room": "/img/bambuk/room/615-a-b.jpg"
   },
   {
    "code": "630 (A-B)",
    "cat": "Под мрамор",
    "sub": "Под мрамор",
-   "photo": "/img/jinhao/630-a-b-2.jpg",
+   "photo": "/img/bambuk/630-a-b-2.jpg",
    "fit": true,
    "desc": "Бамбуковая панель под мрамор с раскладкой A-B: два соседних листа продолжают рисунок друг друга, как книжная раскладка натурального камня. Эффектный акцент для ТВ-зоны, холла или ванной — без веса и цены камня.",
    "specs": [
@@ -1289,7 +1289,7 @@
     ]
    ],
    "q": "630 (a-b) под мрамор ",
-   "room": "/img/jinhao/room/630-a-b-2.jpg"
+   "room": "/img/bambuk/room/630-a-b-2.jpg"
   }
  ],
  "n_vars": 30,
