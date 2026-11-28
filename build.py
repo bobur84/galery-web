@@ -161,7 +161,7 @@ DIRECTIONS = [
     {"slug": "plintusy",   "key": "c1", "brands": [
         ("IDEAL", None), ("NMC", "nmc"), ("PRIME DECOR", "primedecor"),
         ("TRIMLINE", "trimline"), ("MARBET", "marbet")]},
-    {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", None)]},
+    {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", "artfloor")]},
     {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("JINHAO Bamboo", "jinhao")]},
     {"slug": "santehnika", "key": "c5", "brands": [
         ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim")]},
@@ -195,6 +195,10 @@ CATALOGS = [
     {"slug": "jinhao", "name": "JINHAO Bamboo", "dir": 2, "search": "bc.search_model",
      "feed": "/img/jinhao/catalog.{lang}.json",
      "stats": [("vars", "bc.s_decors"), ("vars_in", "bc.s_rails"), ("=4.8 {{unit.mm}}", "bc.s_thick")]},
+    # Ламинат ART FLOOR «ёлочкой»: список декоров и фото на сайте (img/artfloor/).
+    {"slug": "artfloor", "name": "ART FLOOR", "dir": 1, "search": "bc.search_model",
+     "feed": "/img/artfloor/catalog.{lang}.json",
+     "stats": [("all", "bc.s_decors"), ("=600 × 100 {{unit.mm}}", "bc.s_board"), ("=12 {{unit.mm}}", "bc.s_thick")]},
     # МДФ-панели DELUX: так же, список декоров и фото на сайте (img/delux/).
     {"slug": "delux", "name": "DELUX", "dir": 2, "search": "bc.search_model",
      "feed": "/img/delux/catalog.{lang}.json",
