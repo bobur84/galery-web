@@ -124,7 +124,12 @@ PROFILE = {
 # указано только там, где оно известно; None — пометку не показываем.
 # Описание: своё у части моделей (bk.i*), у остальных — общее для типа (show.d*).
 SIZES = {"M11": "25×12", "M13": "40×18", "M21": "25×14", "P7": "80×15", "P10": "100×16",
-         "C-1": "70×40", "C-2": "71×41", "C-3": "220×92"}
+         "C-1": "70×40", "C-2": "71×41", "C-3": "220×92",
+         # 3D-стеновые панели: ширина × толщина × длина (по образцам на стенде)
+         "W1": "250×12,5", "W2": "250×14,5", "W3": "250×12,5", "W4": "250×12,8",
+         "W5": "250×11", "W6": "250×12,5", "W7": "250×10,5", "W8": "250×10,4",
+         "W9": "250×12,5", "W10": "250×11"}
+LENGTH = {"panel": 3000}   # длина хлыста, мм; у остальных профилей — 2400
 STOCK = {"M21": 1, "M13": 1, "W9": 1, "P7": 1, "P10": 1, "C-3": 1}
 HITS = {"M21", "M13", "W9", "C-3"}
 DESC = {"M21": "bk.i1", "M13": "bk.i2", "M56": "bk.i3", "W9": "bk.i4",
@@ -392,10 +397,10 @@ def bk_items():
     for code, pid, cat, size, stock, hit, desc in PRODUCTS:
         item = PHOTOS[pid]
         src = "/img/photos/" + item["file"] if item.get("file") else ""
-        out.append('<li data-code="%s" data-cat="%s" data-size="%s" data-len="2400 {{unit.mm}}" '
+        out.append('<li data-code="%s" data-cat="%s" data-size="%s" data-len="%d {{unit.mm}}" '
                    'data-stock="%s" data-hit="%d" data-photo="%s" data-crop="%s" data-ph="%s" data-desc="%s">'
                    '<span class="n">TRIMLINE %s · {{bk.n_%s}}</span><span class="d">{{%s}}</span></li>'
-                   % (code, cat, size, "" if stock is None else stock, hit,
+                   % (code, cat, size, LENGTH.get(cat, 2400), "" if stock is None else stock, hit,
                       html.escape(src, quote=True), html.escape(item.get("crop", ""), quote=True),
                       html.escape(item.get("label", pid), quote=True),
                       html.escape(item["desc"], quote=True), code, cat, desc))
