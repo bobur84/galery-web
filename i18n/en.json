@@ -259,5 +259,6 @@
   "bc.f_decor": "Decorative slat",
   "bc.f_fits": "Matches panels",
   "bc.o_color": "Colour",
-  "bc.o_type": "Version"
+  "bc.o_type": "Version",
+  "bc.o_view": "Photo"
 }

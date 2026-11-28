@@ -259,5 +259,6 @@
   "bc.f_decor": "Dekorativ reyka",
   "bc.f_fits": "Mos panellar",
   "bc.o_color": "Rang",
-  "bc.o_type": "Variant"
+  "bc.o_type": "Variant",
+  "bc.o_view": "Foto"
 }
