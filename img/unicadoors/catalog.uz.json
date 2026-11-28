@@ -790,7 +790,7 @@
   {
    "code": "L12",
    "cat": "a-La Doors",
-   "sub": "a-La Doors · 2 ta rang",
+   "sub": "a-La Doors · 1 ta rang",
    "photo": "/img/unicadoors/l12.jpg",
    "fit": "w",
    "opts": [
@@ -802,15 +802,10 @@
      "t": "Oq satin, «romb» qoʻymasi",
      "ph": "/img/unicadoors/l12-satin-belyy-vstavka-romb.jpg",
      "c": "#fbfbf9"
-    },
-    {
-     "t": "Kulrang satin",
-     "ph": "/img/unicadoors/l12-satin-seryy.jpg",
-     "c": "#dfdcd8"
     }
    ],
    "opt_label": "o_color",
-   "desc": "a-La Doors kolleksiyasidan L12 ichki eshigi: zamonaviy ixcham dizayn, tekis chiziqlar va mustahkam qoplama. Katalogda 2 ta rang — pol va devorlarga mos tusni tanlang.",
+   "desc": "a-La Doors kolleksiyasidan L12 ichki eshigi: zamonaviy ixcham dizayn, tekis chiziqlar va mustahkam qoplama. Katalogda 1 ta rang — pol va devorlarga mos tusni tanlang.",
    "specs": [
     [
      "model",
@@ -968,5 +963,5 @@
    "q": "l15 a-la doors ala la doors unicadoors oq satin kulrang satin oq melinga krem tilogʻoch fransuz emani kulrang tilogʻoch kapuchino emani makadamiya yongʻogʻi"
   }
  ],
- "n_vars": 95
+ "n_vars": 94
 }

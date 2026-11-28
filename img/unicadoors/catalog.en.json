@@ -790,7 +790,7 @@
   {
    "code": "L12",
    "cat": "a-La Doors",
-   "sub": "a-La Doors · 2 colours",
+   "sub": "a-La Doors · 1 colour",
    "photo": "/img/unicadoors/l12.jpg",
    "fit": "w",
    "opts": [
@@ -802,15 +802,10 @@
      "t": "White satin, diamond insert",
      "ph": "/img/unicadoors/l12-satin-belyy-vstavka-romb.jpg",
      "c": "#fbfbf9"
-    },
-    {
-     "t": "Grey satin",
-     "ph": "/img/unicadoors/l12-satin-seryy.jpg",
-     "c": "#dfdcd8"
     }
    ],
    "opt_label": "o_color",
-   "desc": "L12 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 2 colours available — pick the shade to match your floor and walls.",
+   "desc": "L12 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 1 colour available — pick the shade to match your floor and walls.",
    "specs": [
     [
      "model",
@@ -968,5 +963,5 @@
    "q": "l15 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
   }
  ],
- "n_vars": 95
+ "n_vars": 94
 }
