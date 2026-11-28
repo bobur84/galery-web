@@ -96,11 +96,17 @@
     showPhoto(it.full || it.photo, it.code, it.fit);
     opts(it);
     var md = $('m-draw');
-    // под фото товара — чертёж (NMC) или фото интерьера с этим декором (room)
-    md.hidden = !(it.draw || it.room);
-    md.classList.toggle('bc-room', !it.draw && !!it.room);
-    md.innerHTML = it.draw ? '<img src="' + esc(it.draw) + '" alt=""><span>' + esc(L.draw) + '</span>'
-                 : it.room ? '<img src="' + esc(it.room) + '" alt="" loading="lazy"><span>' + esc(L.room) + '</span>' : '';
+    md.hidden = !it.draw;
+    md.innerHTML = it.draw ? '<img src="' + esc(it.draw) + '" alt=""><span>' + esc(L.draw) + '</span>' : '';
+    // интерьер — отдельным блоком внизу окна; кнопка-подсказка «листайте вниз»
+    var rs = $('m-room'), rh = $('m-room-hint');
+    rs.hidden = rh.hidden = !it.room;
+    if (it.room) {
+      $('m-room-img').src = it.room; $('m-room-img').alt = tr(it.code) + ' — ' + L.room;
+      $('m-room-t').textContent = L.room + ' · ' + tr(it.code);
+      rh.innerHTML = '<b>↓</b> ' + esc(L.room_hint) + ' <b>↓</b>'; rh.classList.remove('gone');
+    }
+    modal.querySelector('.bk-box').scrollTop = 0;
     $('m-tbl').innerHTML = (it.specs || []).map(function(r){
       var v = r[0] === 'stock' ? stockTxt(r[1], true)
             : (typeof r[1] === 'string' && r[1].charAt(0) === '@') ? (L['v_' + r[1].slice(1)] || r[1]) : tr(r[1]) + unit(r[2]);
@@ -137,6 +143,12 @@
       showPhoto(o.ph, tr(it.code) + ' — ' + o.t, it.fit);
     };
   }
+  $('m-room-hint').addEventListener('click', function(){ $('m-room').scrollIntoView({behavior: 'smooth', block: 'start'}); });
+  // когда блок интерьера уже на экране — подсказку прячем
+  modal.querySelector('.bk-box').addEventListener('scroll', function(){
+    var r = $('m-room').getBoundingClientRect(), b = this.getBoundingClientRect();
+    $('m-room-hint').classList.toggle('gone', r.top < b.bottom - 120);
+  });
   function close(){ modal.classList.remove('open'); document.body.style.overflow = ''; if (last) last.focus(); }
   G.addEventListener('click', function(e){
     var c = e.target.closest('.bk-card'); if (!c) return; last = c; open(ITEMS[+c.dataset.i]);

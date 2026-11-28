@@ -261,5 +261,6 @@
   "bc.o_color": "Colour",
   "bc.o_type": "Version",
   "bc.o_view": "Photo",
-  "bc.room": "In the interior"
+  "bc.room": "In the interior",
+  "bc.room_hint": "Scroll down to see it in the interior"
 }

@@ -261,5 +261,6 @@
   "bc.o_color": "Rang",
   "bc.o_type": "Variant",
   "bc.o_view": "Foto",
-  "bc.room": "Interyerda"
+  "bc.room": "Interyerda",
+  "bc.room_hint": "Pastga suring — interyerdagi foto"
 }
