@@ -587,6 +587,20 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 /* JINHAO: готовое фото листа панели на фоне сайта — показываем целиком, без белой плитки */
 .bc .ph.bc-fit,.bc .bk-card .pc-img:has(.bc-fit),.bc .bk-pic:has(.bc-fit){background:#f3ece4}
 .bc .ph.bc-fit img{object-fit:contain;padding:0}
+/* двери: фото на белом; варианты — цветные кружки или кнопки «Глухая / Остеклённая» */
+.bc .ph.bc-fitw,.bc .bk-card .pc-img:has(.bc-fitw),.bc .bk-pic:has(.bc-fitw){background:#fff}
+.bc .bk-card .pc-img:has(.bc-fitw) img{transition:transform .5s ease}
+.bc .bk-card:hover .pc-img:has(.bc-fitw) img{transform:scale(1.03)}
+.bc-opts{margin:4px 0 22px}
+.bc-opts[hidden]{display:none}
+.bc-opt-h{font-size:13px;letter-spacing:.04em;color:#6b6259;margin:0 0 10px}
+.bc-opt-h b{color:#1a1714;font-weight:500}
+.bc-opt-row{display:flex;flex-wrap:wrap;gap:10px}
+.bc-opt{font:inherit;font-size:13px;letter-spacing:.06em;padding:9px 16px;border:1px solid #d8cfc4;background:#fff;color:#1a1714;cursor:pointer;transition:border-color .2s,background .2s}
+.bc-opt:hover{border-color:#1a1714}
+.bc-opt.on{background:#1a1714;border-color:#1a1714;color:#fff}
+.bc-opt.sw{width:30px;height:30px;padding:0;border-radius:50%;background:var(--c);border:1px solid rgba(0,0,0,.18);box-shadow:inset 0 0 0 2px #fff}
+.bc-opt.sw.on{background:var(--c);box-shadow:inset 0 0 0 2px #fff,0 0 0 2px #1a1714}
 .bc .bk-card .pc-img{border:1px solid var(--line)}
 .bc .ph.bc-noimg .ph-cap b{white-space:normal;font-size:18px;border:0;background:none}
 .bc-sub{font-size:12.5px;color:var(--muted);line-height:1.4;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}

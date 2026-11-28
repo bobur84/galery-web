@@ -165,7 +165,7 @@ DIRECTIONS = [
     {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("JINHAO Bamboo", "jinhao")]},
     {"slug": "santehnika", "key": "c5", "brands": [
         ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim")]},
-    {"slug": "dveri",      "key": "c6", "brands": [("RUDA", None)]},
+    {"slug": "dveri",      "key": "c6", "brands": [("RUDA", None), ("UNICADOORS", "unicadoors")]},
 ]
 
 # Каталоги брендов со склада: /<язык>/<бренд>/. Оформление — как у TRIMLINE
@@ -195,6 +195,10 @@ CATALOGS = [
     {"slug": "jinhao", "name": "JINHAO Bamboo", "dir": 2, "search": "bc.search_model",
      "feed": "/img/jinhao/catalog.{lang}.json",
      "stats": [("vars", "bc.s_decors"), ("vars_in", "bc.s_rails"), ("=4.8 {{unit.mm}}", "bc.s_thick")]},
+    # Межкомнатные двери UNICADOORS: коллекции «Эмаль» и «a-La Doors», фото на сайте (img/unicadoors/).
+    {"slug": "unicadoors", "name": "UNICADOORS", "dir": 4, "search": "bc.search_model",
+     "feed": "/img/unicadoors/catalog.{lang}.json",
+     "stats": [("all", "bc.s_models"), ("groups", "bc.s_colls"), ("vars", "bc.s_vers")]},
     # Ламинат ART FLOOR «ёлочкой»: список декоров и фото на сайте (img/artfloor/).
     {"slug": "artfloor", "name": "ART FLOOR", "dir": 1, "search": "bc.search_model",
      "feed": "/img/artfloor/catalog.{lang}.json",
@@ -216,7 +220,7 @@ CATALOG_LABELS = {
     "f_model": "bc.f_model", "f_brand": "bc.f_brand", "f_series": "bc.f_series",
     "f_sizes_n": "bc.f_sizes_n", "f_group": "bc.f_group",
     "c_size": "bc.c_size", "c_name": "bc.c_name",
-    "f_size": "bk.f_size", "f_thick": "bc.f_thick", "f_decor": "bc.f_decor", "f_fits": "bc.f_fits",
+    "f_size": "bk.f_size", "f_thick": "bc.f_thick", "f_decor": "bc.f_decor", "f_fits": "bc.f_fits", "o_color": "bc.o_color", "o_type": "bc.o_type",
 }
 TERMS = {}   # i18n/catalog-terms.json: русское название группы → {uz, en}
 
