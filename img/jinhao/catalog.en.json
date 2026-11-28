@@ -1263,5 +1263,6 @@
   }
  ],
  "n_vars": 30,
- "n_vars_in": 16
+ "n_vars_in": 16,
+ "kind": "Bamboo panel"
 }

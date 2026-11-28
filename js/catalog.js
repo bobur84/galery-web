@@ -7,7 +7,7 @@
   var L = CFG.labels, TR = CFG.terms || {};
   var $ = function(id){ return document.getElementById(id); };
   var G = $('grid'), EMPTY = $('empty');
-  var ITEMS = [], GROUPS = [], cat = 'all';
+  var KIND = '', ITEMS = [], GROUPS = [], cat = 'all';
 
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function tr(s){ return TR[s] || s; }                    // название группы/категории на языке страницы
@@ -42,7 +42,7 @@
       return '<button class="bk-card" data-i="' + ITEMS.indexOf(it) + '">' +
         '<div class="pc-img">' + tile(it) +
           (it.hit ? '<span class="pc-hit">' + esc(L.hit) + '</span>' : '') + '</div>' +
-        '<div class="pc-b"><span class="pc-code">' + esc(tr(it.code)) + '</span>' +
+        '<div class="pc-b"><span class="pc-code">' + esc(tr(it.code)) + (KIND ? '<i>|</i>' + esc(KIND) : '') + '</span>' +
           '<span class="bc-sub">' + esc(subTxt(it)) + '</span>' +
           (it.size ? '<span class="pc-size">' + size(it) + '</span>' : '') +
           (it.stock == null ? '' : '<span class="pc-stock ' + (it.stock ? 'in' : 'out') + '">' + esc(stockTxt(it.stock)) + '</span>') +
@@ -157,6 +157,7 @@
     .then(function(feed){
       ITEMS = feed.items || [];
       GROUPS = feed.groups || [];
+      KIND = feed.kind || '';   // тип товара рядом с артикулом: «МДФ панель», «Бамбук панель»
       // у каталога без данных о наличии (JINHAO) галочка «только в наличии» не нужна
       if (ITEMS.every(function(x){ return x.stock == null; })) $('only').parentNode.hidden = true;
       tabs(); stats(feed); mosaic(feed); render();
