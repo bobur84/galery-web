@@ -96,8 +96,11 @@
     showPhoto(it.full || it.photo, it.code, it.fit);
     opts(it);
     var md = $('m-draw');
-    md.hidden = !it.draw;
-    md.innerHTML = it.draw ? '<img src="' + esc(it.draw) + '" alt=""><span>' + esc(L.draw) + '</span>' : '';
+    md.hidden = !(it.draw || it.photo2);
+    md.classList.toggle('bc-dek', !!it.photo2);
+    // photo2 — второе фото товара (у панелей — рейка в цвет), подпись из photo2_label
+    md.innerHTML = it.photo2 ? '<img src="' + esc(it.photo2) + '" alt=""><span>' + esc(L[it.photo2_label] || '') + '</span>'
+                 : it.draw ? '<img src="' + esc(it.draw) + '" alt=""><span>' + esc(L.draw) + '</span>' : '';
     $('m-tbl').innerHTML = (it.specs || []).map(function(r){
       var v = r[0] === 'stock' ? stockTxt(r[1], true)
             : (typeof r[1] === 'string' && r[1].charAt(0) === '@') ? (L['v_' + r[1].slice(1)] || r[1]) : tr(r[1]) + unit(r[2]);

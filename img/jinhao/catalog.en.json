@@ -13,7 +13,7 @@
    "sub": "Solid colours",
    "photo": "/img/jinhao/001.jpg",
    "fit": true,
-   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -39,7 +39,9 @@
      "mm"
     ]
    ],
-   "q": "001 solid colours  decor dekor декор рейка"
+   "q": "001 solid colours  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/001.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "FG11",
@@ -47,7 +49,7 @@
    "sub": "Solid colours",
    "photo": "/img/jinhao/fg11.jpg",
    "fit": true,
-   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -73,7 +75,9 @@
      "mm"
     ]
    ],
-   "q": "fg11 solid colours  decor dekor декор рейка"
+   "q": "fg11 solid colours  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/fg11.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "FG-38",
@@ -81,7 +85,7 @@
    "sub": "Solid colours",
    "photo": "/img/jinhao/fg-38.jpg",
    "fit": true,
-   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -107,7 +111,9 @@
      "mm"
     ]
    ],
-   "q": "fg-38 solid colours  decor dekor декор рейка"
+   "q": "fg-38 solid colours  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/fg-38.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "61F",
@@ -115,7 +121,7 @@
    "sub": "Solid colours",
    "photo": "/img/jinhao/61f.jpg",
    "fit": true,
-   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -141,7 +147,9 @@
      "mm"
     ]
    ],
-   "q": "61f solid colours  decor dekor декор рейка"
+   "q": "61f solid colours  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/61f.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "701",
@@ -149,7 +157,7 @@
    "sub": "Solid colours",
    "photo": "/img/jinhao/701.jpg",
    "fit": true,
-   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -175,7 +183,9 @@
      "mm"
     ]
    ],
-   "q": "701 solid colours  decor dekor декор рейка"
+   "q": "701 solid colours  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/701.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "630",
@@ -183,7 +193,7 @@
    "sub": "Solid colours",
    "photo": "/img/jinhao/630.jpg",
    "fit": true,
-   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -209,7 +219,9 @@
      "mm"
     ]
    ],
-   "q": "630 solid colours  decor dekor декор рейка"
+   "q": "630 solid colours  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/630.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "FG-17",
@@ -217,7 +229,7 @@
    "sub": "Solid colours",
    "photo": "/img/jinhao/fg-17.jpg",
    "fit": true,
-   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -243,7 +255,9 @@
      "mm"
     ]
    ],
-   "q": "fg-17 solid colours  decor dekor декор рейка"
+   "q": "fg-17 solid colours  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/fg-17.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "555",
@@ -251,7 +265,7 @@
    "sub": "Solid colours",
    "photo": "/img/jinhao/555.jpg",
    "fit": true,
-   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -277,7 +291,9 @@
      "mm"
     ]
    ],
-   "q": "555 solid colours  decor dekor декор рейка"
+   "q": "555 solid colours  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/555.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "M18",
@@ -285,7 +301,7 @@
    "sub": "Solid colours",
    "photo": "/img/jinhao/m18.jpg",
    "fit": true,
-   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -311,7 +327,9 @@
      "mm"
     ]
    ],
-   "q": "m18 solid colours  decor dekor декор рейка"
+   "q": "m18 solid colours  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/m18.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "FG-27",
@@ -319,7 +337,7 @@
    "sub": "Solid colours",
    "photo": "/img/jinhao/fg-27.jpg",
    "fit": true,
-   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -345,7 +363,9 @@
      "mm"
     ]
    ],
-   "q": "fg-27 solid colours  decor dekor декор рейка"
+   "q": "fg-27 solid colours  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/fg-27.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "108",
@@ -353,7 +373,7 @@
    "sub": "Solid colours",
    "photo": "/img/jinhao/108.jpg",
    "fit": true,
-   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -379,7 +399,9 @@
      "mm"
     ]
    ],
-   "q": "108 solid colours  decor dekor декор рейка"
+   "q": "108 solid colours  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/108.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "105 R-L",
@@ -387,7 +409,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/105-r-l.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -413,7 +435,9 @@
      "mm"
     ]
    ],
-   "q": "105 r-l wood look  decor dekor декор рейка"
+   "q": "105 r-l wood look  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/105.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "106 R-L",
@@ -421,7 +445,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/106-r-l.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -447,7 +471,9 @@
      "mm"
     ]
    ],
-   "q": "106 r-l wood look  decor dekor декор рейка"
+   "q": "106 r-l wood look  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/106.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "107 R-L",
@@ -455,7 +481,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/107-r-l.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -481,7 +507,9 @@
      "mm"
     ]
    ],
-   "q": "107 r-l wood look  decor dekor декор рейка"
+   "q": "107 r-l wood look  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/107.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "109 R-L",
@@ -489,7 +517,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/109-r-l.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -515,7 +543,9 @@
      "mm"
     ]
    ],
-   "q": "109 r-l wood look  decor dekor декор рейка"
+   "q": "109 r-l wood look  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/109.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "104 Herringbone",
@@ -523,7 +553,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/104-herringbone.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -549,7 +579,9 @@
      "mm"
     ]
    ],
-   "q": "104 herringbone wood look herringbone ёлочка archa decor dekor декор рейка"
+   "q": "104 herringbone wood look herringbone ёлочка archa decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/104.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "105 Herringbone",
@@ -557,7 +589,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/105-herringbone.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -583,7 +615,9 @@
      "mm"
     ]
    ],
-   "q": "105 herringbone wood look herringbone ёлочка archa decor dekor декор рейка"
+   "q": "105 herringbone wood look herringbone ёлочка archa decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/105.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "106 Herringbone",
@@ -591,7 +625,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/106-herringbone.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -617,7 +651,9 @@
      "mm"
     ]
    ],
-   "q": "106 herringbone wood look herringbone ёлочка archa decor dekor декор рейка"
+   "q": "106 herringbone wood look herringbone ёлочка archa decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/106.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "109 Herringbone",
@@ -625,7 +661,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/109-herringbone.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -651,7 +687,9 @@
      "mm"
     ]
    ],
-   "q": "109 herringbone wood look herringbone ёлочка archa decor dekor декор рейка"
+   "q": "109 herringbone wood look herringbone ёлочка archa decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/109.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "104",
@@ -659,7 +697,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/104.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -685,7 +723,9 @@
      "mm"
     ]
    ],
-   "q": "104 wood look  decor dekor декор рейка"
+   "q": "104 wood look  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/104.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "105",
@@ -693,7 +733,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/105.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -719,7 +759,9 @@
      "mm"
     ]
    ],
-   "q": "105 wood look  decor dekor декор рейка"
+   "q": "105 wood look  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/105.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "106",
@@ -727,7 +769,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/106.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -753,7 +795,9 @@
      "mm"
     ]
    ],
-   "q": "106 wood look  decor dekor декор рейка"
+   "q": "106 wood look  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/106.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "109",
@@ -761,7 +805,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/109.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -787,7 +831,9 @@
      "mm"
     ]
    ],
-   "q": "109 wood look  decor dekor декор рейка"
+   "q": "109 wood look  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/109.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "104 R-L",
@@ -795,7 +841,7 @@
    "sub": "Wood look",
    "photo": "/img/jinhao/104-r-l.jpg",
    "fit": true,
-   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall. Shown next to it: the matching decorative slat 2900 × 145 × 8 mm.",
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall. Second photo: the matching decorative slat 2900 × 145 × 8 mm.",
    "specs": [
     [
      "model",
@@ -821,7 +867,9 @@
      "mm"
     ]
    ],
-   "q": "104 r-l wood look  decor dekor декор рейка"
+   "q": "104 r-l wood look  decor dekor декор рейка",
+   "photo2": "/img/jinhao/dekor/104.jpg",
+   "photo2_label": "f_decor"
   },
   {
    "code": "604 (A-B)",
