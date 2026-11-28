@@ -162,7 +162,7 @@ DIRECTIONS = [
         ("IDEAL", None), ("NMC", "nmc"), ("PRIME DECOR", "primedecor"),
         ("TRIMLINE", "trimline"), ("MARBET", "marbet")]},
     {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", None)]},
-    {"slug": "paneli",     "key": "c3", "brands": [("DELUX", None), ("JINHAO Bamboo", "jinhao")]},
+    {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("JINHAO Bamboo", "jinhao")]},
     {"slug": "santehnika", "key": "c5", "brands": [
         ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim")]},
     {"slug": "dveri",      "key": "c6", "brands": [("RUDA", None)]},
@@ -195,6 +195,10 @@ CATALOGS = [
     {"slug": "jinhao", "name": "JINHAO Bamboo", "dir": 2, "search": "bc.search_model",
      "feed": "/img/jinhao/catalog.{lang}.json",
      "stats": [("vars", "bc.s_decors"), ("vars_in", "bc.s_rails"), ("=4.8 {{unit.mm}}", "bc.s_thick")]},
+    # МДФ-панели DELUX: так же, список декоров и фото на сайте (img/delux/).
+    {"slug": "delux", "name": "DELUX", "dir": 2, "search": "bc.search_model",
+     "feed": "/img/delux/catalog.{lang}.json",
+     "stats": [("all", "bc.s_decors"), ("=2800 × 690 {{unit.mm}}", "bc.s_sheet"), ("=8 {{unit.mm}}", "bc.s_thick")]},
 ]
 CATALOG_SLUGS = {c["slug"] for c in CATALOGS}
 # Подписи интерфейса, которые нужны скрипту каталога: имя в скрипте → ключ словаря.

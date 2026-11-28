@@ -1,0 +1,851 @@
+{
+ "brand": "DELUX",
+ "mosaic": false,
+ "groups": [
+  "Solid colours",
+  "Wood look"
+ ],
+ "items": [
+  {
+   "code": "002",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/002.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "002"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "002 solid colours mdf мдф delux"
+  },
+  {
+   "code": "003",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/003.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "003"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "003 solid colours mdf мдф delux"
+  },
+  {
+   "code": "012-2",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/012-2.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "012-2"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "012-2 wood look mdf мдф delux"
+  },
+  {
+   "code": "041-6",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/041-6.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "041-6"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "041-6 solid colours mdf мдф delux"
+  },
+  {
+   "code": "083-4",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/083-4.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "083-4"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "083-4 wood look mdf мдф delux"
+  },
+  {
+   "code": "093-2",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/093-2.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "093-2"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "093-2 wood look mdf мдф delux"
+  },
+  {
+   "code": "094-2",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/094-2.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "094-2"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "094-2 wood look mdf мдф delux"
+  },
+  {
+   "code": "164",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/164.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "164"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "164 solid colours mdf мдф delux"
+  },
+  {
+   "code": "214",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/214.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "214"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "214 solid colours mdf мдф delux"
+  },
+  {
+   "code": "297",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/297.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "297"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "297 solid colours mdf мдф delux"
+  },
+  {
+   "code": "298",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/298.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "298"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "298 solid colours mdf мдф delux"
+  },
+  {
+   "code": "305-4",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/305-4.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "305-4"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "305-4 wood look mdf мдф delux"
+  },
+  {
+   "code": "361-3",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/361-3.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "361-3"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "361-3 wood look mdf мдф delux"
+  },
+  {
+   "code": "361-5",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/361-5.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "361-5"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "361-5 wood look mdf мдф delux"
+  },
+  {
+   "code": "364-2",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/364-2.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "364-2"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "364-2 wood look mdf мдф delux"
+  },
+  {
+   "code": "401",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/401.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "401"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "401 solid colours mdf мдф delux"
+  },
+  {
+   "code": "409",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/409.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "409"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "409 wood look mdf мдф delux"
+  },
+  {
+   "code": "463-15",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/463-15.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "463-15"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "463-15 wood look mdf мдф delux"
+  },
+  {
+   "code": "373-6",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/373-6.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "373-6"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "373-6 wood look mdf мдф delux"
+  },
+  {
+   "code": "588",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/588.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "588"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "588 solid colours mdf мдф delux"
+  },
+  {
+   "code": "815",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/815.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "815"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "815 solid colours mdf мдф delux"
+  },
+  {
+   "code": "542",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/542.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "542"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "542 wood look mdf мдф delux"
+  },
+  {
+   "code": "801",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/801.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "801"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "801 wood look mdf мдф delux"
+  },
+  {
+   "code": "811",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/811.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "811"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "811 wood look mdf мдф delux"
+  },
+  {
+   "code": "903",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/903.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "903"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "903 wood look mdf мдф delux"
+  },
+  {
+   "code": "2873",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/2873.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "2873"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "2873 wood look mdf мдф delux"
+  },
+  {
+   "code": "527",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/527.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "527"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "527 wood look mdf мдф delux"
+  },
+  {
+   "code": "943",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/delux/943.jpg",
+   "fit": true,
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "943"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "943 wood look mdf мдф delux"
+  },
+  {
+   "code": "6115",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/6115.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "specs": [
+    [
+     "model",
+     "6115"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "6115 solid colours mdf мдф delux"
+  }
+ ]
+}
