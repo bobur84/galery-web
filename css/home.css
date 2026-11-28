@@ -14,6 +14,9 @@
    Файл урезан до латиницы, кириллицы и узбекских букв. Вернуть прежний вид — убрать
    этот блок и "Playfair Display" из --serif. */
 @font-face{font-family:"Playfair Display";src:url("fonts/PlayfairDisplay-Regular.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}
+/* У Playfair цифры по умолчанию «старого стиля» (2 и 0 маленькие, 3 и 5 уходят вниз) —
+   в кодах моделей (H-2, L3, H1105) это выглядит криво. Везде включаем ровные цифры одной высоты. */
+html{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 
 :root{
   --bg:#fffbf7;           /* кремовый фон */
@@ -396,6 +399,7 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 .bk-search{padding:9px 0;border:0;border-bottom:1px solid var(--line);font:inherit;font-size:14px;min-width:220px;background:none}
 .bk-search:focus{outline:none;border-color:var(--ink)}
 .bk-only{display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer}
+.bk-only[hidden]{display:none}
 .bk-only input{width:15px;height:15px;accent-color:var(--ink)}
 .bk-count{font-size:12px;letter-spacing:.08em;color:var(--muted)}
 .bk-list{padding:56px 0 100px}
@@ -583,6 +587,23 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 .bc .ph.bc-photo,.bc .ph.bc-draw,.bc .ph.bc-noimg{background:#fff}
 .bc .ph.bc-photo img{object-fit:contain;padding:8%}
 .bc .ph.bc-draw img{object-fit:contain;padding:17%}
+/* JINHAO: готовое фото листа панели на фоне сайта — показываем целиком, без белой плитки */
+.bc .ph.bc-fit,.bc .bk-card .pc-img:has(.bc-fit),.bc .bk-pic:has(.bc-fit){background:#f3ece4}
+.bc .ph.bc-fit img{object-fit:contain;padding:0}
+/* двери: фото на белом; варианты — цветные кружки или кнопки «Глухая / Остеклённая» */
+.bc .ph.bc-fitw,.bc .bk-card .pc-img:has(.bc-fitw),.bc .bk-pic:has(.bc-fitw){background:#fff}
+.bc .bk-card .pc-img:has(.bc-fitw) img{transition:transform .5s ease}
+.bc .bk-card:hover .pc-img:has(.bc-fitw) img{transform:scale(1.03)}
+.bc-opts{margin:4px 0 22px}
+.bc-opts[hidden]{display:none}
+.bc-opt-h{font-size:13px;letter-spacing:.04em;color:#6b6259;margin:0 0 10px}
+.bc-opt-h b{color:#1a1714;font-weight:500}
+.bc-opt-row{display:flex;flex-wrap:wrap;gap:10px}
+.bc-opt{font:inherit;font-size:13px;letter-spacing:.06em;padding:9px 16px;border:1px solid #d8cfc4;background:#fff;color:#1a1714;cursor:pointer;transition:border-color .2s,background .2s}
+.bc-opt:hover{border-color:#1a1714}
+.bc-opt.on{background:#1a1714;border-color:#1a1714;color:#fff}
+.bc-opt.sw{width:30px;height:30px;padding:0;border-radius:50%;background:var(--c);border:1px solid rgba(0,0,0,.18);box-shadow:inset 0 0 0 2px #fff}
+.bc-opt.sw.on{background:var(--c);box-shadow:inset 0 0 0 2px #fff,0 0 0 2px #1a1714}
 .bc .bk-card .pc-img{border:1px solid var(--line)}
 .bc .ph.bc-noimg .ph-cap b{white-space:normal;font-size:18px;border:0;background:none}
 .bc-sub{font-size:12.5px;color:var(--muted);line-height:1.4;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
@@ -592,6 +613,7 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 .bc-mosaic span{position:relative;background:#fff;overflow:hidden}
 .bc-mosaic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:12%}
 .bk-hero.bc-solo{grid-template-columns:1fr}
+.bc-mosaic[hidden]{display:none}
 /* окно товара */
 .bc .bk-pic .ph{position:absolute;inset:0}
 /* длинный список позиций (TIM) не растягивает фото: колонка с фото стоит на месте */

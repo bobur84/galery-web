@@ -1,0 +1,967 @@
+{
+ "brand": "UNICADOORS",
+ "mosaic": false,
+ "groups": [
+  "Эмаль",
+  "a-La Doors"
+ ],
+ "items": [
+  {
+   "code": "Малика",
+   "cat": "Эмаль",
+   "sub": "Эмаль · глухая / остеклённая",
+   "photo": "/img/unicadoors/emal-malika-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Глухая",
+     "ph": "/img/unicadoors/emal-malika-dg.jpg"
+    },
+    {
+     "t": "Остеклённая",
+     "ph": "/img/unicadoors/emal-malika-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "Межкомнатная дверь Малика UNICADOORS в эмали: гладкое матовое покрытие, классическая филёнка и аккуратные детали. Есть глухая и остеклённая версия.",
+   "specs": [
+    [
+     "model",
+     "Малика"
+    ],
+    [
+     "group",
+     "Эмаль"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "малика malika эмаль emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Прима",
+   "cat": "Эмаль",
+   "sub": "Эмаль · остеклённая",
+   "photo": "/img/unicadoors/emal-prima-do.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Остеклённая",
+     "ph": "/img/unicadoors/emal-prima-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "Межкомнатная дверь Прима UNICADOORS в эмали: гладкое матовое покрытие, классическая филёнка и аккуратные детали. Модель в остеклённой версии.",
+   "specs": [
+    [
+     "model",
+     "Прима"
+    ],
+    [
+     "group",
+     "Эмаль"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "прима prima эмаль emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "H-2",
+   "cat": "Эмаль",
+   "sub": "Эмаль · глухая / остеклённая",
+   "photo": "/img/unicadoors/emal-h-2-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Глухая",
+     "ph": "/img/unicadoors/emal-h-2-dg.jpg"
+    },
+    {
+     "t": "Остеклённая",
+     "ph": "/img/unicadoors/emal-h-2-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "Межкомнатная дверь H-2 UNICADOORS в эмали: гладкое матовое покрытие, классическая филёнка и аккуратные детали. Есть глухая и остеклённая версия.",
+   "specs": [
+    [
+     "model",
+     "H-2"
+    ],
+    [
+     "group",
+     "Эмаль"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "h-2 h-2 эмаль emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "H-8",
+   "cat": "Эмаль",
+   "sub": "Эмаль · глухая / остеклённая",
+   "photo": "/img/unicadoors/emal-h-8-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Глухая",
+     "ph": "/img/unicadoors/emal-h-8-dg.jpg"
+    },
+    {
+     "t": "Остеклённая",
+     "ph": "/img/unicadoors/emal-h-8-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "Межкомнатная дверь H-8 UNICADOORS в эмали: гладкое матовое покрытие, классическая филёнка и аккуратные детали. Есть глухая и остеклённая версия.",
+   "specs": [
+    [
+     "model",
+     "H-8"
+    ],
+    [
+     "group",
+     "Эмаль"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "h-8 h-8 эмаль emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Калибри-3 Багет",
+   "cat": "Эмаль",
+   "sub": "Эмаль · глухая / остеклённая",
+   "photo": "/img/unicadoors/emal-kalibri-3_baget-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Глухая",
+     "ph": "/img/unicadoors/emal-kalibri-3_baget-dg.jpg"
+    },
+    {
+     "t": "Остеклённая",
+     "ph": "/img/unicadoors/emal-kalibri-3_baget-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "Межкомнатная дверь Калибри-3 Багет UNICADOORS в эмали: гладкое матовое покрытие, классическая филёнка и аккуратные детали. Есть глухая и остеклённая версия.",
+   "specs": [
+    [
+     "model",
+     "Калибри-3 Багет"
+    ],
+    [
+     "group",
+     "Эмаль"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "калибри-3 багет kalibri-3_baget эмаль emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Мадрид-2",
+   "cat": "Эмаль",
+   "sub": "Эмаль · глухая / остеклённая",
+   "photo": "/img/unicadoors/emal-madrid-2-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Глухая",
+     "ph": "/img/unicadoors/emal-madrid-2-dg.jpg"
+    },
+    {
+     "t": "Остеклённая",
+     "ph": "/img/unicadoors/emal-madrid-2-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "Межкомнатная дверь Мадрид-2 UNICADOORS в эмали: гладкое матовое покрытие, классическая филёнка и аккуратные детали. Есть глухая и остеклённая версия.",
+   "specs": [
+    [
+     "model",
+     "Мадрид-2"
+    ],
+    [
+     "group",
+     "Эмаль"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "мадрид-2 madrid-2 эмаль emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Мадрид-3",
+   "cat": "Эмаль",
+   "sub": "Эмаль · глухая / остеклённая",
+   "photo": "/img/unicadoors/emal-madrid-3-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Глухая",
+     "ph": "/img/unicadoors/emal-madrid-3-dg.jpg"
+    },
+    {
+     "t": "Остеклённая",
+     "ph": "/img/unicadoors/emal-madrid-3-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "Межкомнатная дверь Мадрид-3 UNICADOORS в эмали: гладкое матовое покрытие, классическая филёнка и аккуратные детали. Есть глухая и остеклённая версия.",
+   "specs": [
+    [
+     "model",
+     "Мадрид-3"
+    ],
+    [
+     "group",
+     "Эмаль"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "мадрид-3 madrid-3 эмаль emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Мадрид-2 Line",
+   "cat": "Эмаль",
+   "sub": "Эмаль · глухая / остеклённая",
+   "photo": "/img/unicadoors/emal-madrid-2_line-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Глухая",
+     "ph": "/img/unicadoors/emal-madrid-2_line-dg.jpg"
+    },
+    {
+     "t": "Остеклённая",
+     "ph": "/img/unicadoors/emal-madrid-2_line-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "Межкомнатная дверь Мадрид-2 Line UNICADOORS в эмали: гладкое матовое покрытие, классическая филёнка и аккуратные детали. Есть глухая и остеклённая версия.",
+   "specs": [
+    [
+     "model",
+     "Мадрид-2 Line"
+    ],
+    [
+     "group",
+     "Эмаль"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "мадрид-2 line madrid-2_line эмаль emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Мадрид-3 Line",
+   "cat": "Эмаль",
+   "sub": "Эмаль · глухая / остеклённая",
+   "photo": "/img/unicadoors/emal-madrid-3_line-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Глухая",
+     "ph": "/img/unicadoors/emal-madrid-3_line-dg.jpg"
+    },
+    {
+     "t": "Остеклённая",
+     "ph": "/img/unicadoors/emal-madrid-3_line-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "Межкомнатная дверь Мадрид-3 Line UNICADOORS в эмали: гладкое матовое покрытие, классическая филёнка и аккуратные детали. Есть глухая и остеклённая версия.",
+   "specs": [
+    [
+     "model",
+     "Мадрид-3 Line"
+    ],
+    [
+     "group",
+     "Эмаль"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "мадрид-3 line madrid-3_line эмаль emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "L1",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 цветов",
+   "photo": "/img/unicadoors/l1.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Основной вариант",
+     "ph": "/img/unicadoors/l1.jpg"
+    },
+    {
+     "t": "Сатин белый",
+     "ph": "/img/unicadoors/l1-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Сатин серый",
+     "ph": "/img/unicadoors/l1-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "Мелинга белая",
+     "ph": "/img/unicadoors/l1-melinga-belaya.jpg",
+     "c": "#e8e7db"
+    },
+    {
+     "t": "Лиственница кремовая",
+     "ph": "/img/unicadoors/l1-listvennitsa-kremovaya.jpg",
+     "c": "#cbc0af"
+    },
+    {
+     "t": "Дуб французский",
+     "ph": "/img/unicadoors/l1-dub-frantsuzskiy.jpg",
+     "c": "#e3ded5"
+    },
+    {
+     "t": "Лиственница серая",
+     "ph": "/img/unicadoors/l1-listvennitsa-seraya.jpg",
+     "c": "#9c968f"
+    },
+    {
+     "t": "Дуб капучино",
+     "ph": "/img/unicadoors/l1-dub-kapuchino.jpg",
+     "c": "#c7b9a9"
+    },
+    {
+     "t": "Орех макадамия",
+     "ph": "/img/unicadoors/l1-orekh-makadamiya.jpg",
+     "c": "#2e2623"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "Межкомнатная дверь L1 из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 8 цветов в каталоге — выберите оттенок под пол и стены.",
+   "specs": [
+    [
+     "model",
+     "L1"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l1 a-la doors ala la doors unicadoors сатин белый сатин серый мелинга белая лиственница кремовая дуб французский лиственница серая дуб капучино орех макадамия"
+  },
+  {
+   "code": "L2",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 цветов",
+   "photo": "/img/unicadoors/l2.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Основной вариант",
+     "ph": "/img/unicadoors/l2.jpg"
+    },
+    {
+     "t": "Сатин белый",
+     "ph": "/img/unicadoors/l2-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Сатин серый",
+     "ph": "/img/unicadoors/l2-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "Мелинга белая",
+     "ph": "/img/unicadoors/l2-melinga-belaya.jpg",
+     "c": "#e9e9dd"
+    },
+    {
+     "t": "Лиственница кремовая",
+     "ph": "/img/unicadoors/l2-listvennitsa-kremovaya.jpg",
+     "c": "#cec3b2"
+    },
+    {
+     "t": "Дуб французский",
+     "ph": "/img/unicadoors/l2-dub-frantsuzskiy.jpg",
+     "c": "#e3dfd5"
+    },
+    {
+     "t": "Лиственница серая",
+     "ph": "/img/unicadoors/l2-listvennitsa-seraya.jpg",
+     "c": "#9b958e"
+    },
+    {
+     "t": "Дуб капучино",
+     "ph": "/img/unicadoors/l2-dub-kapuchino.jpg",
+     "c": "#c7b9aa"
+    },
+    {
+     "t": "Орех макадамия",
+     "ph": "/img/unicadoors/l2-orekh-makadamiya.jpg",
+     "c": "#2e2623"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "Межкомнатная дверь L2 из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 8 цветов в каталоге — выберите оттенок под пол и стены.",
+   "specs": [
+    [
+     "model",
+     "L2"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l2 a-la doors ala la doors unicadoors сатин белый сатин серый мелинга белая лиственница кремовая дуб французский лиственница серая дуб капучино орех макадамия"
+  },
+  {
+   "code": "L3",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 цветов",
+   "photo": "/img/unicadoors/l3.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Основной вариант",
+     "ph": "/img/unicadoors/l3.jpg"
+    },
+    {
+     "t": "Сатин белый",
+     "ph": "/img/unicadoors/l3-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Сатин серый",
+     "ph": "/img/unicadoors/l3-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "Мелинга белая",
+     "ph": "/img/unicadoors/l3-melinga-belaya.jpg",
+     "c": "#e8e8dc"
+    },
+    {
+     "t": "Лиственница кремовая",
+     "ph": "/img/unicadoors/l3-listvennitsa-kremovaya.jpg",
+     "c": "#d6c6b4"
+    },
+    {
+     "t": "Дуб французский",
+     "ph": "/img/unicadoors/l3-dub-frantsuzskiy.jpg",
+     "c": "#d7cec1"
+    },
+    {
+     "t": "Лиственница серая",
+     "ph": "/img/unicadoors/l3-listvennitsa-seraya.jpg",
+     "c": "#a29c96"
+    },
+    {
+     "t": "Дуб капучино",
+     "ph": "/img/unicadoors/l3-dub-kapuchino.jpg",
+     "c": "#ccbeaf"
+    },
+    {
+     "t": "Орех макадамия",
+     "ph": "/img/unicadoors/l3-orekh-makadamiya.jpg",
+     "c": "#2a231e"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "Межкомнатная дверь L3 из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 8 цветов в каталоге — выберите оттенок под пол и стены.",
+   "specs": [
+    [
+     "model",
+     "L3"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l3 a-la doors ala la doors unicadoors сатин белый сатин серый мелинга белая лиственница кремовая дуб французский лиственница серая дуб капучино орех макадамия"
+  },
+  {
+   "code": "L4",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 цветов",
+   "photo": "/img/unicadoors/l4.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Основной вариант",
+     "ph": "/img/unicadoors/l4.jpg"
+    },
+    {
+     "t": "Сатин белый",
+     "ph": "/img/unicadoors/l4-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Сатин серый",
+     "ph": "/img/unicadoors/l4-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "Мелинга белая",
+     "ph": "/img/unicadoors/l4-melinga-belaya.jpg",
+     "c": "#f6f6f1"
+    },
+    {
+     "t": "Лиственница кремовая",
+     "ph": "/img/unicadoors/l4-listvennitsa-kremovaya.jpg",
+     "c": "#d3c3af"
+    },
+    {
+     "t": "Дуб французский",
+     "ph": "/img/unicadoors/l4-dub-frantsuzskiy.jpg",
+     "c": "#dcd3c7"
+    },
+    {
+     "t": "Лиственница серая",
+     "ph": "/img/unicadoors/l4-listvennitsa-seraya.jpg",
+     "c": "#979289"
+    },
+    {
+     "t": "Дуб капучино",
+     "ph": "/img/unicadoors/l4-dub-kapuchino.jpg",
+     "c": "#c3b4a5"
+    },
+    {
+     "t": "Орех макадамия",
+     "ph": "/img/unicadoors/l4-orekh-makadamiya.jpg",
+     "c": "#27201a"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "Межкомнатная дверь L4 из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 8 цветов в каталоге — выберите оттенок под пол и стены.",
+   "specs": [
+    [
+     "model",
+     "L4"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l4 a-la doors ala la doors unicadoors сатин белый сатин серый мелинга белая лиственница кремовая дуб французский лиственница серая дуб капучино орех макадамия"
+  },
+  {
+   "code": "L8",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 цветов",
+   "photo": "/img/unicadoors/l8.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Основной вариант",
+     "ph": "/img/unicadoors/l8.jpg"
+    },
+    {
+     "t": "Сатин белый",
+     "ph": "/img/unicadoors/l8-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Сатин серый",
+     "ph": "/img/unicadoors/l8-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "Мелинга белая",
+     "ph": "/img/unicadoors/l8-melinga-belaya.jpg",
+     "c": "#eceade"
+    },
+    {
+     "t": "Лиственница кремовая",
+     "ph": "/img/unicadoors/l8-listvennitsa-kremovaya.jpg",
+     "c": "#d5c4b1"
+    },
+    {
+     "t": "Дуб французский",
+     "ph": "/img/unicadoors/l8-dub-frantsuzskiy.jpg",
+     "c": "#dad2c6"
+    },
+    {
+     "t": "Лиственница серая",
+     "ph": "/img/unicadoors/l8-listvennitsa-seraya.jpg",
+     "c": "#9c978f"
+    },
+    {
+     "t": "Дуб капучино",
+     "ph": "/img/unicadoors/l8-dub-kapuchino.jpg",
+     "c": "#c4b6a7"
+    },
+    {
+     "t": "Орех макадамия",
+     "ph": "/img/unicadoors/l8-orekh-makadamiya.jpg",
+     "c": "#27201a"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "Межкомнатная дверь L8 из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 8 цветов в каталоге — выберите оттенок под пол и стены.",
+   "specs": [
+    [
+     "model",
+     "L8"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l8 a-la doors ala la doors unicadoors сатин белый сатин серый мелинга белая лиственница кремовая дуб французский лиственница серая дуб капучино орех макадамия"
+  },
+  {
+   "code": "L10",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 цветов",
+   "photo": "/img/unicadoors/l10-satin-seryy.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Сатин серый",
+     "ph": "/img/unicadoors/l10-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "Основной вариант",
+     "ph": "/img/unicadoors/l10.jpg"
+    },
+    {
+     "t": "Сатин белый",
+     "ph": "/img/unicadoors/l10-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Мелинга белая",
+     "ph": "/img/unicadoors/l10-melinga-belaya.jpg",
+     "c": "#f2f0e4"
+    },
+    {
+     "t": "Лиственница кремовая",
+     "ph": "/img/unicadoors/l10-listvennitsa-kremovaya.jpg",
+     "c": "#d3c3af"
+    },
+    {
+     "t": "Дуб французский",
+     "ph": "/img/unicadoors/l10-dub-frantsuzskiy.jpg",
+     "c": "#dfd7ca"
+    },
+    {
+     "t": "Лиственница серая",
+     "ph": "/img/unicadoors/l10-listvennitsa-seraya.jpg",
+     "c": "#9e9a91"
+    },
+    {
+     "t": "Дуб капучино",
+     "ph": "/img/unicadoors/l10-dub-kapuchino.jpg",
+     "c": "#c2b3a4"
+    },
+    {
+     "t": "Орех макадамия",
+     "ph": "/img/unicadoors/l10-orekh-makadamiya.jpg",
+     "c": "#2b231f"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "Межкомнатная дверь L10 из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 8 цветов в каталоге — выберите оттенок под пол и стены.",
+   "specs": [
+    [
+     "model",
+     "L10"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l10 a-la doors ala la doors unicadoors сатин белый сатин серый мелинга белая лиственница кремовая дуб французский лиственница серая дуб капучино орех макадамия"
+  },
+  {
+   "code": "L10 AL",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 1 цвет",
+   "photo": "/img/unicadoors/l10-al.jpg",
+   "fit": "w",
+   "opt_label": "o_color",
+   "desc": "Межкомнатная дверь L10 AL из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 1 цвет в каталоге — выберите оттенок под пол и стены.",
+   "specs": [
+    [
+     "model",
+     "L10 AL"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l10 al a-la doors ala la doors unicadoors "
+  },
+  {
+   "code": "L11",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 1 цвет",
+   "photo": "/img/unicadoors/l11.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Основной вариант",
+     "ph": "/img/unicadoors/l11.jpg"
+    },
+    {
+     "t": "Сатин серый",
+     "ph": "/img/unicadoors/l11-satin-seryy.jpg",
+     "c": "#dddcd8"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "Межкомнатная дверь L11 из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 1 цвет в каталоге — выберите оттенок под пол и стены.",
+   "specs": [
+    [
+     "model",
+     "L11"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l11 a-la doors ala la doors unicadoors сатин серый"
+  },
+  {
+   "code": "L12",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 1 цвет",
+   "photo": "/img/unicadoors/l12.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Основной вариант",
+     "ph": "/img/unicadoors/l12.jpg"
+    },
+    {
+     "t": "Сатин белый, вставка «ромб»",
+     "ph": "/img/unicadoors/l12-satin-belyy-vstavka-romb.jpg",
+     "c": "#fbfbf9"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "Межкомнатная дверь L12 из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 1 цвет в каталоге — выберите оттенок под пол и стены.",
+   "specs": [
+    [
+     "model",
+     "L12"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l12 a-la doors ala la doors unicadoors сатин белый, вставка «ромб» сатин серый"
+  },
+  {
+   "code": "L14",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 цветов",
+   "photo": "/img/unicadoors/l14.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Основной вариант",
+     "ph": "/img/unicadoors/l14.jpg"
+    },
+    {
+     "t": "Сатин белый",
+     "ph": "/img/unicadoors/l14-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Сатин серый",
+     "ph": "/img/unicadoors/l14-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "Мелинга белая",
+     "ph": "/img/unicadoors/l14-melinga-belaya.jpg",
+     "c": "#f6f7f0"
+    },
+    {
+     "t": "Лиственница кремовая",
+     "ph": "/img/unicadoors/l14-listvennitsa-kremovaya.jpg",
+     "c": "#d4c3b0"
+    },
+    {
+     "t": "Дуб французский",
+     "ph": "/img/unicadoors/l14-dub-frantsuzskiy.jpg",
+     "c": "#dcd4c7"
+    },
+    {
+     "t": "Лиственница серая",
+     "ph": "/img/unicadoors/l14-listvennitsa-seraya.jpg",
+     "c": "#979189"
+    },
+    {
+     "t": "Дуб капучино",
+     "ph": "/img/unicadoors/l14-dub-kapuchino.jpg",
+     "c": "#c3b4a5"
+    },
+    {
+     "t": "Орех макадамия",
+     "ph": "/img/unicadoors/l14-orekh-makadamiya.jpg",
+     "c": "#27201a"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "Межкомнатная дверь L14 из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 8 цветов в каталоге — выберите оттенок под пол и стены.",
+   "specs": [
+    [
+     "model",
+     "L14"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l14 a-la doors ala la doors unicadoors сатин белый сатин серый мелинга белая лиственница кремовая дуб французский лиственница серая дуб капучино орех макадамия"
+  },
+  {
+   "code": "L15",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 цветов",
+   "photo": "/img/unicadoors/l15.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Основной вариант",
+     "ph": "/img/unicadoors/l15.jpg"
+    },
+    {
+     "t": "Сатин белый",
+     "ph": "/img/unicadoors/l15-satin-belyy.jpg",
+     "c": "#fefefe"
+    },
+    {
+     "t": "Сатин серый",
+     "ph": "/img/unicadoors/l15-satin-seryy.jpg",
+     "c": "#dddcd7"
+    },
+    {
+     "t": "Мелинга белая",
+     "ph": "/img/unicadoors/l15-melinga-belaya.jpg",
+     "c": "#f5f6f0"
+    },
+    {
+     "t": "Лиственница кремовая",
+     "ph": "/img/unicadoors/l15-listvennitsa-kremovaya.jpg",
+     "c": "#d2c0ac"
+    },
+    {
+     "t": "Дуб французский",
+     "ph": "/img/unicadoors/l15-dub-frantsuzskiy.jpg",
+     "c": "#dad1c6"
+    },
+    {
+     "t": "Лиственница серая",
+     "ph": "/img/unicadoors/l15-listvennitsa-seraya.jpg",
+     "c": "#9b958d"
+    },
+    {
+     "t": "Дуб капучино",
+     "ph": "/img/unicadoors/l15-dub-kapuchino.jpg",
+     "c": "#c6b7a9"
+    },
+    {
+     "t": "Орех макадамия",
+     "ph": "/img/unicadoors/l15-orekh-makadamiya.jpg",
+     "c": "#28201b"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "Межкомнатная дверь L15 из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 8 цветов в каталоге — выберите оттенок под пол и стены.",
+   "specs": [
+    [
+     "model",
+     "L15"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l15 a-la doors ala la doors unicadoors сатин белый сатин серый мелинга белая лиственница кремовая дуб французский лиственница серая дуб капучино орех макадамия"
+  }
+ ],
+ "n_vars": 94
+}

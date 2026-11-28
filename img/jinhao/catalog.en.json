@@ -1,0 +1,1467 @@
+{
+ "brand": "JINHAO Bamboo",
+ "mosaic": false,
+ "groups": [
+  "Solid colours",
+  "Wood look",
+  "Marble look",
+  "Decor"
+ ],
+ "items": [
+  {
+   "code": "001",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/001.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "001"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "001 solid colours "
+  },
+  {
+   "code": "FG11",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/fg11.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "FG11"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "fg11 solid colours "
+  },
+  {
+   "code": "FG-38",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/fg-38.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "FG-38"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "fg-38 solid colours "
+  },
+  {
+   "code": "61F",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/61f.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "61F"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "61f solid colours "
+  },
+  {
+   "code": "701",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/701.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "701"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "701 solid colours "
+  },
+  {
+   "code": "630",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/630.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "630"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "630 solid colours "
+  },
+  {
+   "code": "FG-17",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/fg-17.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "FG-17"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "fg-17 solid colours "
+  },
+  {
+   "code": "555",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/555.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "555"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "555 solid colours "
+  },
+  {
+   "code": "M18",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/m18.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "M18"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "m18 solid colours "
+  },
+  {
+   "code": "FG-27",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/fg-27.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "FG-27"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "fg-27 solid colours "
+  },
+  {
+   "code": "108",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/jinhao/108.jpg",
+   "fit": true,
+   "desc": "A solid-colour bamboo panel with a smooth matte surface — a calm backdrop for a living room, bedroom or hallway. Matching decorative slats 2900 × 145 × 8 mm are available.",
+   "specs": [
+    [
+     "model",
+     "108"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
+    ]
+   ],
+   "q": "108 solid colours "
+  },
+  {
+   "code": "105 R-L",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/105-r-l.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall.",
+   "specs": [
+    [
+     "model",
+     "105 R-L"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "105 r-l wood look "
+  },
+  {
+   "code": "106 R-L",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/106-r-l.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall.",
+   "specs": [
+    [
+     "model",
+     "106 R-L"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "106 r-l wood look "
+  },
+  {
+   "code": "107 R-L",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/107-r-l.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall.",
+   "specs": [
+    [
+     "model",
+     "107 R-L"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "107 r-l wood look "
+  },
+  {
+   "code": "109 R-L",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/109-r-l.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall.",
+   "specs": [
+    [
+     "model",
+     "109 R-L"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "109 r-l wood look "
+  },
+  {
+   "code": "104 Herringbone",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/104-herringbone.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall.",
+   "specs": [
+    [
+     "model",
+     "104 Herringbone"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "104 herringbone wood look herringbone ёлочка archa"
+  },
+  {
+   "code": "105 Herringbone",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/105-herringbone.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall.",
+   "specs": [
+    [
+     "model",
+     "105 Herringbone"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "105 herringbone wood look herringbone ёлочка archa"
+  },
+  {
+   "code": "106 Herringbone",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/106-herringbone.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall.",
+   "specs": [
+    [
+     "model",
+     "106 Herringbone"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "106 herringbone wood look herringbone ёлочка archa"
+  },
+  {
+   "code": "109 Herringbone",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/109-herringbone.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with a herringbone pattern — the classic parquet motif brought onto the wall.",
+   "specs": [
+    [
+     "model",
+     "109 Herringbone"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "109 herringbone wood look herringbone ёлочка archa"
+  },
+  {
+   "code": "104",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/104.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas.",
+   "specs": [
+    [
+     "model",
+     "104"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "104 wood look "
+  },
+  {
+   "code": "105",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/105.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas.",
+   "specs": [
+    [
+     "model",
+     "105"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "105 wood look "
+  },
+  {
+   "code": "106",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/106.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas.",
+   "specs": [
+    [
+     "model",
+     "106"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "106 wood look "
+  },
+  {
+   "code": "109",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/109.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with straight vertical grain — a calm texture for large walls, niches and TV areas.",
+   "specs": [
+    [
+     "model",
+     "109"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "109 wood look "
+  },
+  {
+   "code": "104 R-L",
+   "cat": "Wood look",
+   "sub": "Wood look",
+   "photo": "/img/jinhao/104-r-l.jpg",
+   "fit": true,
+   "desc": "A wood-look bamboo panel with diagonal grain. Sheets are installed alternately right–left (R-L) to build a large chevron pattern on the wall.",
+   "specs": [
+    [
+     "model",
+     "104 R-L"
+    ],
+    [
+     "group",
+     "Wood look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "104 r-l wood look "
+  },
+  {
+   "code": "604 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/604-a-b.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "604 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "604 (a-b) marble look "
+  },
+  {
+   "code": "626 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/626-a-b.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "626 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "626 (a-b) marble look "
+  },
+  {
+   "code": "633 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/633-a-b.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "633 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "633 (a-b) marble look "
+  },
+  {
+   "code": "630 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/630-a-b.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "630 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "630 (a-b) marble look "
+  },
+  {
+   "code": "615 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/615-a-b.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "615 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "615 (a-b) marble look "
+  },
+  {
+   "code": "630 (A-B)",
+   "cat": "Marble look",
+   "sub": "Marble look",
+   "photo": "/img/jinhao/630-a-b-2.jpg",
+   "fit": true,
+   "desc": "A marble-look bamboo panel in an A-B layout: two neighbouring sheets continue each other’s pattern, like book-matched natural stone. A striking accent for a TV wall, hall or bathroom — without the weight and cost of stone.",
+   "specs": [
+    [
+     "model",
+     "630 (A-B)"
+    ],
+    [
+     "group",
+     "Marble look"
+    ],
+    [
+     "size",
+     "2900 × 1220",
+     "mm"
+    ],
+    [
+     "thick",
+     "4.8",
+     "mm"
+    ]
+   ],
+   "q": "630 (a-b) marble look "
+  },
+  {
+   "code": "Decor 001",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/001.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel 001. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 001"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "001"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 001 001 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor FG11",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/fg11.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel FG11. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor FG11"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "FG11"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor fg11 fg11 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor FG-38",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/fg-38.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel FG-38. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor FG-38"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "FG-38"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor fg-38 fg-38 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 61F",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/61f.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel 61F. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 61F"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "61F"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 61f 61f decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 701",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/701.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel 701. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 701"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "701"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 701 701 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 630",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/630.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel 630. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 630"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "630"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 630 630 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor FG-17",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/fg-17.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel FG-17. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor FG-17"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "FG-17"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor fg-17 fg-17 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 555",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/555.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel 555. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 555"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "555"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 555 555 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor M18",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/m18.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel M18. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor M18"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "M18"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor m18 m18 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor FG-27",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/fg-27.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel FG-27. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor FG-27"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "FG-27"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor fg-27 fg-27 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 108",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/108.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel 108. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 108"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "108"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 108 108 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 104",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/104.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panels 104, 104 R-L, 104 Herringbone. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 104"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "104, 104 R-L, 104 Herringbone"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 104 104 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 105",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/105.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panels 105, 105 R-L, 105 Herringbone. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 105"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "105, 105 R-L, 105 Herringbone"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 105 105 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 106",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/106.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panels 106, 106 R-L, 106 Herringbone. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 106"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "106, 106 R-L, 106 Herringbone"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 106 106 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 109",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/109.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panels 109, 109 R-L, 109 Herringbone. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 109"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "109, 109 R-L, 109 Herringbone"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 109 109 decor decor dekor декор рейка reyka slat"
+  },
+  {
+   "code": "Decor 107",
+   "cat": "Decor",
+   "sub": "Decor",
+   "photo": "/img/jinhao/dekor/107.jpg",
+   "fit": true,
+   "desc": "JINHAO decorative slat, 2900 × 145 × 8 mm, with a relief of alternating strips, in the colour of panel 107 R-L. Fitted over a sheet or between sheets: adds rhythm and depth and covers the joints.",
+   "specs": [
+    [
+     "model",
+     "Decor 107"
+    ],
+    [
+     "group",
+     "Decor"
+    ],
+    [
+     "fits",
+     "107 R-L"
+    ],
+    [
+     "size",
+     "2900 × 145",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "decor 107 107 decor decor dekor декор рейка reyka slat"
+  }
+ ],
+ "n_vars": 30,
+ "n_vars_in": 16
+}

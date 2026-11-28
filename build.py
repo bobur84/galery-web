@@ -123,8 +123,21 @@ PROFILE = {
 # Размеры известны не у всех: остальные «по каталогу». Наличие (1 — есть, 0 — под заказ)
 # указано только там, где оно известно; None — пометку не показываем.
 # Описание: своё у части моделей (bk.i*), у остальных — общее для типа (show.d*).
-SIZES = {"M11": "25×12", "M13": "40×18", "M21": "25×14", "P7": "80×15", "P10": "100×16",
-         "C-1": "70×40", "C-2": "71×41", "C-3": "220×92"}
+SIZES = {
+         # молдинги (по образцам на стенде TRIMLINE): ширина × толщина, мм
+         "M11": "25×12", "M12": "30×14", "M13": "40×18", "M21": "25×15", "M22": "43×17", "M23": "60×25",
+         "M31": "24×14", "M32": "28×14", "M33": "35×17", "M41": "43×18", "M42": "56×16", "M43": "67×25",
+         "M51": "20×11", "M52": "30×15", "M53": "40×18", "M54": "50×20", "M55": "60×24", "M56": "70×26",
+         # напольные плинтусы: высота × толщина, мм
+         "P1": "80×14", "P2": "100×14", "P3": "100×10", "P4": "120×10", "P5": "70×14", "P6": "100×12",
+         "P7": "90×26", "P8": "80×12", "P9": "80×15", "P10": "100×15", "P11": "120×16",
+         # карнизы
+         "C-1": "70×40", "C-2": "71×41", "C-3": "220×92",
+         # декор панели: ширина × толщина (по образцам на стенде)
+         "W1": "250×12,5", "W2": "250×14,5", "W3": "250×12,5", "W4": "250×12,8",
+         "W5": "250×11", "W6": "250×12,5", "W7": "250×10,5", "W8": "250×10,4",
+         "W9": "250×12,5", "W10": "250×11"}
+LENGTH = {"panel": 3000}   # длина хлыста, мм; у остальных профилей — 2400
 STOCK = {"M21": 1, "M13": 1, "W9": 1, "P7": 1, "P10": 1, "C-3": 1}
 HITS = {"M21", "M13", "W9", "C-3"}
 DESC = {"M21": "bk.i1", "M13": "bk.i2", "M56": "bk.i3", "W9": "bk.i4",
@@ -137,7 +150,7 @@ MODELS = [("moulding", ["M11", "M12", "M13", "M21", "M22", "M23", "M31", "M32", 
           ("cornice", ["C-1", "C-2", "C-3"])]
 # (код, фото-id, тип, размер, наличие, хит, ключ описания)
 PRODUCTS = [(c, c.replace("-", ""), cat,
-             "%s {{unit.mm}}" % SIZES[c] if c in SIZES else "{{bk.size_cat}}",
+             "%s {{unit.mm}}" % SIZES[c] if c in SIZES else "",
              STOCK.get(c), 1 if c in HITS else 0, DESC.get(c, TYPE_DESC[cat]))
             for cat, codes in MODELS for c in codes]
 # Лента товаров на главной и на странице плинтусов
@@ -161,11 +174,11 @@ DIRECTIONS = [
     {"slug": "plintusy",   "key": "c1", "brands": [
         ("IDEAL", None), ("NMC", "nmc"), ("PRIME DECOR", "primedecor"),
         ("TRIMLINE", "trimline"), ("MARBET", "marbet")]},
-    {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", None)]},
-    {"slug": "paneli",     "key": "c3", "brands": [("DELUX", None), ("JINHAO Bamboo", None)]},
+    {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", "artfloor")]},
+    {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("JINHAO Bamboo", "jinhao")]},
     {"slug": "santehnika", "key": "c5", "brands": [
         ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim")]},
-    {"slug": "dveri",      "key": "c6", "brands": [("RUDA", None)]},
+    {"slug": "dveri",      "key": "c6", "brands": [("RUDA", None), ("UNICADOORS", "unicadoors")]},
 ]
 
 # Каталоги брендов со склада: /<язык>/<бренд>/. Оформление — как у TRIMLINE
@@ -190,6 +203,23 @@ CATALOGS = [
      "stats": [("all", "bc.s_types"), ("vars", "bc.s_sizes"), ("=PN20·PN25", "bc.s_pn")]},
     {"slug": "tim", "name": "TIM", "dir": 3, "search": "bc.search_type",
      "stats": [("all", "bc.s_cats"), ("vars_in", "bc.s_items_in"), ("=TIM", "bc.s_eng")]},
+    # Бамбуковые панели: своего каталога в базе нет — список декоров лежит на сайте
+    # (img/jinhao/catalog.<язык>.json, фото там же). feed — откуда скрипт берёт товары.
+    {"slug": "jinhao", "name": "JINHAO Bamboo", "dir": 2, "search": "bc.search_model",
+     "feed": "/img/jinhao/catalog.{lang}.json",
+     "stats": [("vars", "bc.s_decors"), ("vars_in", "bc.s_rails"), ("=4.8 {{unit.mm}}", "bc.s_thick")]},
+    # Межкомнатные двери UNICADOORS: коллекции «Эмаль» и «a-La Doors», фото на сайте (img/unicadoors/).
+    {"slug": "unicadoors", "name": "UNICADOORS", "dir": 4, "search": "bc.search_model",
+     "feed": "/img/unicadoors/catalog.{lang}.json",
+     "stats": [("all", "bc.s_models"), ("groups", "bc.s_colls"), ("vars", "bc.s_vers")]},
+    # Ламинат ART FLOOR «ёлочкой»: список декоров и фото на сайте (img/artfloor/).
+    {"slug": "artfloor", "name": "ART FLOOR", "dir": 1, "search": "bc.search_model",
+     "feed": "/img/artfloor/catalog.{lang}.json",
+     "stats": [("all", "bc.s_decors"), ("groups", "bc.s_colls"), ("=7 · 12 {{unit.mm}}", "bc.s_thick")]},
+    # МДФ-панели DELUX: так же, список декоров и фото на сайте (img/delux/).
+    {"slug": "delux", "name": "DELUX", "dir": 2, "search": "bc.search_model",
+     "feed": "/img/delux/catalog.{lang}.json",
+     "stats": [("=29", "bc.s_decors"), ("=29", "bc.s_rails"), ("=8 {{unit.mm}}", "bc.s_thick")]},
 ]
 CATALOG_SLUGS = {c["slug"] for c in CATALOGS}
 # Подписи интерфейса, которые нужны скрипту каталога: имя в скрипте → ключ словаря.
@@ -203,6 +233,7 @@ CATALOG_LABELS = {
     "f_model": "bc.f_model", "f_brand": "bc.f_brand", "f_series": "bc.f_series",
     "f_sizes_n": "bc.f_sizes_n", "f_group": "bc.f_group",
     "c_size": "bc.c_size", "c_name": "bc.c_name",
+    "f_size": "bk.f_size", "f_thick": "bc.f_thick", "f_decor": "bc.f_decor", "f_fits": "bc.f_fits", "o_color": "bc.o_color", "o_type": "bc.o_type",
 }
 TERMS = {}   # i18n/catalog-terms.json: русское название группы → {uz, en}
 
@@ -374,10 +405,10 @@ def bk_items():
     for code, pid, cat, size, stock, hit, desc in PRODUCTS:
         item = PHOTOS[pid]
         src = "/img/photos/" + item["file"] if item.get("file") else ""
-        out.append('<li data-code="%s" data-cat="%s" data-size="%s" data-len="2400 {{unit.mm}}" '
+        out.append('<li data-code="%s" data-cat="%s" data-size="%s" data-len="%d {{unit.mm}}" '
                    'data-stock="%s" data-hit="%d" data-photo="%s" data-crop="%s" data-ph="%s" data-desc="%s">'
                    '<span class="n">TRIMLINE %s · {{bk.n_%s}}</span><span class="d">{{%s}}</span></li>'
-                   % (code, cat, size, "" if stock is None else stock, hit,
+                   % (code, cat, size, LENGTH.get(cat, 2400), "" if stock is None else stock, hit,
                       html.escape(src, quote=True), html.escape(item.get("crop", ""), quote=True),
                       html.escape(item.get("label", pid), quote=True),
                       html.escape(item["desc"], quote=True), code, cat, desc))
@@ -450,7 +481,8 @@ def catalog_words(c, lang, words):
         attr = "" if what.startswith("=") else ' data-st="%s"' % what
         stats.append('<div><b%s>%s</b><span>{{%s}}</span></div>' % (attr, value, label))
     words["cb.stats"] = "".join(stats)
-    data = {"feed": "/%s/catalog.json" % slug,
+    feed = c["feed"].replace("{lang}", lang) if "feed" in c else "/%s/catalog.json" % slug
+    data = {"feed": feed,
             "labels": {k: words[v] for k, v in CATALOG_LABELS.items()},
             "terms": {} if lang == "ru" else {ru: t[lang] for ru, t in TERMS.items() if t.get(lang)}}
     # </script> внутри данных закрыл бы тег раньше времени

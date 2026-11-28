@@ -1,0 +1,533 @@
+{
+ "brand": "ART FLOOR",
+ "mosaic": false,
+ "groups": [
+  "H11 kolleksiyasi",
+  "H22 kolleksiyasi",
+  "Toʻgʻri taxta 7 mm"
+ ],
+ "items": [
+  {
+   "code": "H1101",
+   "cat": "H11 kolleksiyasi",
+   "sub": "H11 kolleksiyasi",
+   "photo": "/img/artfloor/h1101.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining iliq tabiiy tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H1101"
+    ],
+    [
+     "group",
+     "H11 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h1101 h11 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "H1102",
+   "cat": "H11 kolleksiyasi",
+   "sub": "H11 kolleksiyasi",
+   "photo": "/img/artfloor/h1102.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining iliq tabiiy tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H1102"
+    ],
+    [
+     "group",
+     "H11 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h1102 h11 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "H1103",
+   "cat": "H11 kolleksiyasi",
+   "sub": "H11 kolleksiyasi",
+   "photo": "/img/artfloor/h1103.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining toʻq tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H1103"
+    ],
+    [
+     "group",
+     "H11 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h1103 h11 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "H1104",
+   "cat": "H11 kolleksiyasi",
+   "sub": "H11 kolleksiyasi",
+   "photo": "/img/artfloor/h1104.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining och tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H1104"
+    ],
+    [
+     "group",
+     "H11 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h1104 h11 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "H1105",
+   "cat": "H11 kolleksiyasi",
+   "sub": "H11 kolleksiyasi",
+   "photo": "/img/artfloor/h1105.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining iliq tabiiy tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H1105"
+    ],
+    [
+     "group",
+     "H11 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h1105 h11 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "H1106",
+   "cat": "H11 kolleksiyasi",
+   "sub": "H11 kolleksiyasi",
+   "photo": "/img/artfloor/h1106.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining och tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H1106"
+    ],
+    [
+     "group",
+     "H11 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h1106 h11 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "H2207",
+   "cat": "H22 kolleksiyasi",
+   "sub": "H22 kolleksiyasi",
+   "photo": "/img/artfloor/h2207.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining iliq tabiiy tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H2207"
+    ],
+    [
+     "group",
+     "H22 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h2207 h22 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "H2208",
+   "cat": "H22 kolleksiyasi",
+   "sub": "H22 kolleksiyasi",
+   "photo": "/img/artfloor/h2208.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining och tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H2208"
+    ],
+    [
+     "group",
+     "H22 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h2208 h22 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "H2209",
+   "cat": "H22 kolleksiyasi",
+   "sub": "H22 kolleksiyasi",
+   "photo": "/img/artfloor/h2209.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining iliq tabiiy tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H2209"
+    ],
+    [
+     "group",
+     "H22 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h2209 h22 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "H2210",
+   "cat": "H22 kolleksiyasi",
+   "sub": "H22 kolleksiyasi",
+   "photo": "/img/artfloor/h2210.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining iliq tabiiy tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H2210"
+    ],
+    [
+     "group",
+     "H22 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h2210 h22 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "H2211",
+   "cat": "H22 kolleksiyasi",
+   "sub": "H22 kolleksiyasi",
+   "photo": "/img/artfloor/h2211.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining iliq tabiiy tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H2211"
+    ],
+    [
+     "group",
+     "H22 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h2211 h22 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "H2212",
+   "cat": "H22 kolleksiyasi",
+   "sub": "H22 kolleksiyasi",
+   "photo": "/img/artfloor/h2212.jpg",
+   "fit": true,
+   "desc": "ART FLOOR «archa» laminati — eman daraxtining och tusi. 600 × 100 mm, qalinligi 12 mm boʻlgan taxta klassik archa usulida, xuddi parket kabi, lak va silliqlashsiz yotqiziladi. Mehmonxona, yotoqxona, yoʻlak va kabinet uchun mos.",
+   "specs": [
+    [
+     "model",
+     "H2212"
+    ],
+    [
+     "group",
+     "H22 kolleksiyasi"
+    ],
+    [
+     "size",
+     "600 × 100",
+     "mm"
+    ],
+    [
+     "thick",
+     "12",
+     "mm"
+    ]
+   ],
+   "q": "h2212 h22 kolleksiyasi herringbone ёлочка archa laminat ламинат"
+  },
+  {
+   "code": "1933",
+   "cat": "Toʻgʻri taxta 7 mm",
+   "sub": "Toʻgʻri taxta 7 mm",
+   "photo": "/img/artfloor/1933.jpg",
+   "fit": true,
+   "desc": "ART FLOOR laminati — 1228 × 199 mm, qalinligi 7 mm boʻlgan toʻgʻri taxta, yogʻochning iliq asal tusi va yorqin naqsh. Keng taxta xonani vizual kengaytiradi; mehmonxona, yotoqxona va yoʻlak uchun mos.",
+   "specs": [
+    [
+     "model",
+     "1933"
+    ],
+    [
+     "group",
+     "Toʻgʻri taxta 7 mm"
+    ],
+    [
+     "size",
+     "1228 × 199",
+     "mm"
+    ],
+    [
+     "thick",
+     "7",
+     "mm"
+    ]
+   ],
+   "q": "1933 toʻgʻri taxta 7 mm laminat ламинат plank"
+  },
+  {
+   "code": "1012",
+   "cat": "Toʻgʻri taxta 7 mm",
+   "sub": "Toʻgʻri taxta 7 mm",
+   "photo": "/img/artfloor/1012.jpg",
+   "fit": true,
+   "desc": "ART FLOOR laminati — 1220 × 199 mm, qalinligi 7 mm boʻlgan toʻgʻri taxta, yogʻochning toʻyingan malla tusi va yorqin naqsh. Keng taxta xonani vizual kengaytiradi; mehmonxona, yotoqxona va yoʻlak uchun mos.",
+   "specs": [
+    [
+     "model",
+     "1012"
+    ],
+    [
+     "group",
+     "Toʻgʻri taxta 7 mm"
+    ],
+    [
+     "size",
+     "1220 × 199",
+     "mm"
+    ],
+    [
+     "thick",
+     "7",
+     "mm"
+    ]
+   ],
+   "q": "1012 toʻgʻri taxta 7 mm laminat ламинат plank"
+  },
+  {
+   "code": "1935",
+   "cat": "Toʻgʻri taxta 7 mm",
+   "sub": "Toʻgʻri taxta 7 mm",
+   "photo": "/img/artfloor/1935.jpg",
+   "fit": true,
+   "desc": "ART FLOOR laminati — 1228 × 199 mm, qalinligi 7 mm boʻlgan toʻgʻri taxta, yogʻochning iliq asal tusi va yorqin naqsh. Keng taxta xonani vizual kengaytiradi; mehmonxona, yotoqxona va yoʻlak uchun mos.",
+   "specs": [
+    [
+     "model",
+     "1935"
+    ],
+    [
+     "group",
+     "Toʻgʻri taxta 7 mm"
+    ],
+    [
+     "size",
+     "1228 × 199",
+     "mm"
+    ],
+    [
+     "thick",
+     "7",
+     "mm"
+    ]
+   ],
+   "q": "1935 toʻgʻri taxta 7 mm laminat ламинат plank"
+  },
+  {
+   "code": "5082",
+   "cat": "Toʻgʻri taxta 7 mm",
+   "sub": "Toʻgʻri taxta 7 mm",
+   "photo": "/img/artfloor/5082.jpg",
+   "fit": true,
+   "desc": "ART FLOOR laminati — 1228 × 199 mm, qalinligi 7 mm boʻlgan toʻgʻri taxta, yogʻochning toʻq tusi va yorqin naqsh. Keng taxta xonani vizual kengaytiradi; mehmonxona, yotoqxona va yoʻlak uchun mos.",
+   "specs": [
+    [
+     "model",
+     "5082"
+    ],
+    [
+     "group",
+     "Toʻgʻri taxta 7 mm"
+    ],
+    [
+     "size",
+     "1228 × 199",
+     "mm"
+    ],
+    [
+     "thick",
+     "7",
+     "mm"
+    ]
+   ],
+   "q": "5082 toʻgʻri taxta 7 mm laminat ламинат plank"
+  },
+  {
+   "code": "9000",
+   "cat": "Toʻgʻri taxta 7 mm",
+   "sub": "Toʻgʻri taxta 7 mm",
+   "photo": "/img/artfloor/9000.jpg",
+   "fit": true,
+   "desc": "ART FLOOR laminati — 1228 × 199 mm, qalinligi 7 mm boʻlgan toʻgʻri taxta, yogʻochning kulrang tusi va yorqin naqsh. Keng taxta xonani vizual kengaytiradi; mehmonxona, yotoqxona va yoʻlak uchun mos.",
+   "specs": [
+    [
+     "model",
+     "9000"
+    ],
+    [
+     "group",
+     "Toʻgʻri taxta 7 mm"
+    ],
+    [
+     "size",
+     "1228 × 199",
+     "mm"
+    ],
+    [
+     "thick",
+     "7",
+     "mm"
+    ]
+   ],
+   "q": "9000 toʻgʻri taxta 7 mm laminat ламинат plank"
+  },
+  {
+   "code": "9091",
+   "cat": "Toʻgʻri taxta 7 mm",
+   "sub": "Toʻgʻri taxta 7 mm",
+   "photo": "/img/artfloor/9091.jpg",
+   "fit": true,
+   "desc": "ART FLOOR laminati — 1228 × 199 mm, qalinligi 7 mm boʻlgan toʻgʻri taxta, yogʻochning och kulrang tusi va yorqin naqsh. Keng taxta xonani vizual kengaytiradi; mehmonxona, yotoqxona va yoʻlak uchun mos.",
+   "specs": [
+    [
+     "model",
+     "9091"
+    ],
+    [
+     "group",
+     "Toʻgʻri taxta 7 mm"
+    ],
+    [
+     "size",
+     "1228 × 199",
+     "mm"
+    ],
+    [
+     "thick",
+     "7",
+     "mm"
+    ]
+   ],
+   "q": "9091 toʻgʻri taxta 7 mm laminat ламинат plank"
+  }
+ ]
+}

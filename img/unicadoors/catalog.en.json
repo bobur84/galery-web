@@ -1,0 +1,967 @@
+{
+ "brand": "UNICADOORS",
+ "mosaic": false,
+ "groups": [
+  "Enamel",
+  "a-La Doors"
+ ],
+ "items": [
+  {
+   "code": "Malika",
+   "cat": "Enamel",
+   "sub": "Enamel · solid / glazed",
+   "photo": "/img/unicadoors/emal-malika-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Solid",
+     "ph": "/img/unicadoors/emal-malika-dg.jpg"
+    },
+    {
+     "t": "Glazed",
+     "ph": "/img/unicadoors/emal-malika-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "UNICADOORS Malika interior door in enamel: a smooth matte finish, classic panels and fine detailing. Available solid and glazed.",
+   "specs": [
+    [
+     "model",
+     "Malika"
+    ],
+    [
+     "group",
+     "Enamel"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "malika malika enamel emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Prima",
+   "cat": "Enamel",
+   "sub": "Enamel · glazed",
+   "photo": "/img/unicadoors/emal-prima-do.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Glazed",
+     "ph": "/img/unicadoors/emal-prima-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "UNICADOORS Prima interior door in enamel: a smooth matte finish, classic panels and fine detailing. This model comes glazed.",
+   "specs": [
+    [
+     "model",
+     "Prima"
+    ],
+    [
+     "group",
+     "Enamel"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "prima prima enamel emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "H-2",
+   "cat": "Enamel",
+   "sub": "Enamel · solid / glazed",
+   "photo": "/img/unicadoors/emal-h-2-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Solid",
+     "ph": "/img/unicadoors/emal-h-2-dg.jpg"
+    },
+    {
+     "t": "Glazed",
+     "ph": "/img/unicadoors/emal-h-2-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "UNICADOORS H-2 interior door in enamel: a smooth matte finish, classic panels and fine detailing. Available solid and glazed.",
+   "specs": [
+    [
+     "model",
+     "H-2"
+    ],
+    [
+     "group",
+     "Enamel"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "h-2 h-2 enamel emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "H-8",
+   "cat": "Enamel",
+   "sub": "Enamel · solid / glazed",
+   "photo": "/img/unicadoors/emal-h-8-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Solid",
+     "ph": "/img/unicadoors/emal-h-8-dg.jpg"
+    },
+    {
+     "t": "Glazed",
+     "ph": "/img/unicadoors/emal-h-8-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "UNICADOORS H-8 interior door in enamel: a smooth matte finish, classic panels and fine detailing. Available solid and glazed.",
+   "specs": [
+    [
+     "model",
+     "H-8"
+    ],
+    [
+     "group",
+     "Enamel"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "h-8 h-8 enamel emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Kalibri-3 Baget",
+   "cat": "Enamel",
+   "sub": "Enamel · solid / glazed",
+   "photo": "/img/unicadoors/emal-kalibri-3_baget-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Solid",
+     "ph": "/img/unicadoors/emal-kalibri-3_baget-dg.jpg"
+    },
+    {
+     "t": "Glazed",
+     "ph": "/img/unicadoors/emal-kalibri-3_baget-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "UNICADOORS Kalibri-3 Baget interior door in enamel: a smooth matte finish, classic panels and fine detailing. Available solid and glazed.",
+   "specs": [
+    [
+     "model",
+     "Kalibri-3 Baget"
+    ],
+    [
+     "group",
+     "Enamel"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "kalibri-3 baget kalibri-3_baget enamel emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Madrid-2",
+   "cat": "Enamel",
+   "sub": "Enamel · solid / glazed",
+   "photo": "/img/unicadoors/emal-madrid-2-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Solid",
+     "ph": "/img/unicadoors/emal-madrid-2-dg.jpg"
+    },
+    {
+     "t": "Glazed",
+     "ph": "/img/unicadoors/emal-madrid-2-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "UNICADOORS Madrid-2 interior door in enamel: a smooth matte finish, classic panels and fine detailing. Available solid and glazed.",
+   "specs": [
+    [
+     "model",
+     "Madrid-2"
+    ],
+    [
+     "group",
+     "Enamel"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "madrid-2 madrid-2 enamel emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Madrid-3",
+   "cat": "Enamel",
+   "sub": "Enamel · solid / glazed",
+   "photo": "/img/unicadoors/emal-madrid-3-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Solid",
+     "ph": "/img/unicadoors/emal-madrid-3-dg.jpg"
+    },
+    {
+     "t": "Glazed",
+     "ph": "/img/unicadoors/emal-madrid-3-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "UNICADOORS Madrid-3 interior door in enamel: a smooth matte finish, classic panels and fine detailing. Available solid and glazed.",
+   "specs": [
+    [
+     "model",
+     "Madrid-3"
+    ],
+    [
+     "group",
+     "Enamel"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "madrid-3 madrid-3 enamel emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Madrid-2 Line",
+   "cat": "Enamel",
+   "sub": "Enamel · solid / glazed",
+   "photo": "/img/unicadoors/emal-madrid-2_line-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Solid",
+     "ph": "/img/unicadoors/emal-madrid-2_line-dg.jpg"
+    },
+    {
+     "t": "Glazed",
+     "ph": "/img/unicadoors/emal-madrid-2_line-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "UNICADOORS Madrid-2 Line interior door in enamel: a smooth matte finish, classic panels and fine detailing. Available solid and glazed.",
+   "specs": [
+    [
+     "model",
+     "Madrid-2 Line"
+    ],
+    [
+     "group",
+     "Enamel"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "madrid-2 line madrid-2_line enamel emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "Madrid-3 Line",
+   "cat": "Enamel",
+   "sub": "Enamel · solid / glazed",
+   "photo": "/img/unicadoors/emal-madrid-3_line-dg.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Solid",
+     "ph": "/img/unicadoors/emal-madrid-3_line-dg.jpg"
+    },
+    {
+     "t": "Glazed",
+     "ph": "/img/unicadoors/emal-madrid-3_line-do.jpg"
+    }
+   ],
+   "opt_label": "o_type",
+   "desc": "UNICADOORS Madrid-3 Line interior door in enamel: a smooth matte finish, classic panels and fine detailing. Available solid and glazed.",
+   "specs": [
+    [
+     "model",
+     "Madrid-3 Line"
+    ],
+    [
+     "group",
+     "Enamel"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "madrid-3 line madrid-3_line enamel emal эмаль unicadoors dg do"
+  },
+  {
+   "code": "L1",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 colours",
+   "photo": "/img/unicadoors/l1.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Main version",
+     "ph": "/img/unicadoors/l1.jpg"
+    },
+    {
+     "t": "White satin",
+     "ph": "/img/unicadoors/l1-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Grey satin",
+     "ph": "/img/unicadoors/l1-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "White melinga",
+     "ph": "/img/unicadoors/l1-melinga-belaya.jpg",
+     "c": "#e8e7db"
+    },
+    {
+     "t": "Cream larch",
+     "ph": "/img/unicadoors/l1-listvennitsa-kremovaya.jpg",
+     "c": "#cbc0af"
+    },
+    {
+     "t": "French oak",
+     "ph": "/img/unicadoors/l1-dub-frantsuzskiy.jpg",
+     "c": "#e3ded5"
+    },
+    {
+     "t": "Grey larch",
+     "ph": "/img/unicadoors/l1-listvennitsa-seraya.jpg",
+     "c": "#9c968f"
+    },
+    {
+     "t": "Cappuccino oak",
+     "ph": "/img/unicadoors/l1-dub-kapuchino.jpg",
+     "c": "#c7b9a9"
+    },
+    {
+     "t": "Macadamia walnut",
+     "ph": "/img/unicadoors/l1-orekh-makadamiya.jpg",
+     "c": "#2e2623"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "L1 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 8 colours available — pick the shade to match your floor and walls.",
+   "specs": [
+    [
+     "model",
+     "L1"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l1 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+  },
+  {
+   "code": "L2",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 colours",
+   "photo": "/img/unicadoors/l2.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Main version",
+     "ph": "/img/unicadoors/l2.jpg"
+    },
+    {
+     "t": "White satin",
+     "ph": "/img/unicadoors/l2-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Grey satin",
+     "ph": "/img/unicadoors/l2-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "White melinga",
+     "ph": "/img/unicadoors/l2-melinga-belaya.jpg",
+     "c": "#e9e9dd"
+    },
+    {
+     "t": "Cream larch",
+     "ph": "/img/unicadoors/l2-listvennitsa-kremovaya.jpg",
+     "c": "#cec3b2"
+    },
+    {
+     "t": "French oak",
+     "ph": "/img/unicadoors/l2-dub-frantsuzskiy.jpg",
+     "c": "#e3dfd5"
+    },
+    {
+     "t": "Grey larch",
+     "ph": "/img/unicadoors/l2-listvennitsa-seraya.jpg",
+     "c": "#9b958e"
+    },
+    {
+     "t": "Cappuccino oak",
+     "ph": "/img/unicadoors/l2-dub-kapuchino.jpg",
+     "c": "#c7b9aa"
+    },
+    {
+     "t": "Macadamia walnut",
+     "ph": "/img/unicadoors/l2-orekh-makadamiya.jpg",
+     "c": "#2e2623"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "L2 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 8 colours available — pick the shade to match your floor and walls.",
+   "specs": [
+    [
+     "model",
+     "L2"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l2 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+  },
+  {
+   "code": "L3",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 colours",
+   "photo": "/img/unicadoors/l3.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Main version",
+     "ph": "/img/unicadoors/l3.jpg"
+    },
+    {
+     "t": "White satin",
+     "ph": "/img/unicadoors/l3-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Grey satin",
+     "ph": "/img/unicadoors/l3-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "White melinga",
+     "ph": "/img/unicadoors/l3-melinga-belaya.jpg",
+     "c": "#e8e8dc"
+    },
+    {
+     "t": "Cream larch",
+     "ph": "/img/unicadoors/l3-listvennitsa-kremovaya.jpg",
+     "c": "#d6c6b4"
+    },
+    {
+     "t": "French oak",
+     "ph": "/img/unicadoors/l3-dub-frantsuzskiy.jpg",
+     "c": "#d7cec1"
+    },
+    {
+     "t": "Grey larch",
+     "ph": "/img/unicadoors/l3-listvennitsa-seraya.jpg",
+     "c": "#a29c96"
+    },
+    {
+     "t": "Cappuccino oak",
+     "ph": "/img/unicadoors/l3-dub-kapuchino.jpg",
+     "c": "#ccbeaf"
+    },
+    {
+     "t": "Macadamia walnut",
+     "ph": "/img/unicadoors/l3-orekh-makadamiya.jpg",
+     "c": "#2a231e"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "L3 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 8 colours available — pick the shade to match your floor and walls.",
+   "specs": [
+    [
+     "model",
+     "L3"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l3 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+  },
+  {
+   "code": "L4",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 colours",
+   "photo": "/img/unicadoors/l4.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Main version",
+     "ph": "/img/unicadoors/l4.jpg"
+    },
+    {
+     "t": "White satin",
+     "ph": "/img/unicadoors/l4-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Grey satin",
+     "ph": "/img/unicadoors/l4-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "White melinga",
+     "ph": "/img/unicadoors/l4-melinga-belaya.jpg",
+     "c": "#f6f6f1"
+    },
+    {
+     "t": "Cream larch",
+     "ph": "/img/unicadoors/l4-listvennitsa-kremovaya.jpg",
+     "c": "#d3c3af"
+    },
+    {
+     "t": "French oak",
+     "ph": "/img/unicadoors/l4-dub-frantsuzskiy.jpg",
+     "c": "#dcd3c7"
+    },
+    {
+     "t": "Grey larch",
+     "ph": "/img/unicadoors/l4-listvennitsa-seraya.jpg",
+     "c": "#979289"
+    },
+    {
+     "t": "Cappuccino oak",
+     "ph": "/img/unicadoors/l4-dub-kapuchino.jpg",
+     "c": "#c3b4a5"
+    },
+    {
+     "t": "Macadamia walnut",
+     "ph": "/img/unicadoors/l4-orekh-makadamiya.jpg",
+     "c": "#27201a"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "L4 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 8 colours available — pick the shade to match your floor and walls.",
+   "specs": [
+    [
+     "model",
+     "L4"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l4 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+  },
+  {
+   "code": "L8",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 colours",
+   "photo": "/img/unicadoors/l8.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Main version",
+     "ph": "/img/unicadoors/l8.jpg"
+    },
+    {
+     "t": "White satin",
+     "ph": "/img/unicadoors/l8-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Grey satin",
+     "ph": "/img/unicadoors/l8-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "White melinga",
+     "ph": "/img/unicadoors/l8-melinga-belaya.jpg",
+     "c": "#eceade"
+    },
+    {
+     "t": "Cream larch",
+     "ph": "/img/unicadoors/l8-listvennitsa-kremovaya.jpg",
+     "c": "#d5c4b1"
+    },
+    {
+     "t": "French oak",
+     "ph": "/img/unicadoors/l8-dub-frantsuzskiy.jpg",
+     "c": "#dad2c6"
+    },
+    {
+     "t": "Grey larch",
+     "ph": "/img/unicadoors/l8-listvennitsa-seraya.jpg",
+     "c": "#9c978f"
+    },
+    {
+     "t": "Cappuccino oak",
+     "ph": "/img/unicadoors/l8-dub-kapuchino.jpg",
+     "c": "#c4b6a7"
+    },
+    {
+     "t": "Macadamia walnut",
+     "ph": "/img/unicadoors/l8-orekh-makadamiya.jpg",
+     "c": "#27201a"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "L8 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 8 colours available — pick the shade to match your floor and walls.",
+   "specs": [
+    [
+     "model",
+     "L8"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l8 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+  },
+  {
+   "code": "L10",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 colours",
+   "photo": "/img/unicadoors/l10-satin-seryy.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Grey satin",
+     "ph": "/img/unicadoors/l10-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "Main version",
+     "ph": "/img/unicadoors/l10.jpg"
+    },
+    {
+     "t": "White satin",
+     "ph": "/img/unicadoors/l10-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "White melinga",
+     "ph": "/img/unicadoors/l10-melinga-belaya.jpg",
+     "c": "#f2f0e4"
+    },
+    {
+     "t": "Cream larch",
+     "ph": "/img/unicadoors/l10-listvennitsa-kremovaya.jpg",
+     "c": "#d3c3af"
+    },
+    {
+     "t": "French oak",
+     "ph": "/img/unicadoors/l10-dub-frantsuzskiy.jpg",
+     "c": "#dfd7ca"
+    },
+    {
+     "t": "Grey larch",
+     "ph": "/img/unicadoors/l10-listvennitsa-seraya.jpg",
+     "c": "#9e9a91"
+    },
+    {
+     "t": "Cappuccino oak",
+     "ph": "/img/unicadoors/l10-dub-kapuchino.jpg",
+     "c": "#c2b3a4"
+    },
+    {
+     "t": "Macadamia walnut",
+     "ph": "/img/unicadoors/l10-orekh-makadamiya.jpg",
+     "c": "#2b231f"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "L10 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 8 colours available — pick the shade to match your floor and walls.",
+   "specs": [
+    [
+     "model",
+     "L10"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l10 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+  },
+  {
+   "code": "L10 AL",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 1 colour",
+   "photo": "/img/unicadoors/l10-al.jpg",
+   "fit": "w",
+   "opt_label": "o_color",
+   "desc": "L10 AL interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 1 colour available — pick the shade to match your floor and walls.",
+   "specs": [
+    [
+     "model",
+     "L10 AL"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l10 al a-la doors ala la doors unicadoors "
+  },
+  {
+   "code": "L11",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 1 colour",
+   "photo": "/img/unicadoors/l11.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Main version",
+     "ph": "/img/unicadoors/l11.jpg"
+    },
+    {
+     "t": "Grey satin",
+     "ph": "/img/unicadoors/l11-satin-seryy.jpg",
+     "c": "#dddcd8"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "L11 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 1 colour available — pick the shade to match your floor and walls.",
+   "specs": [
+    [
+     "model",
+     "L11"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l11 a-la doors ala la doors unicadoors grey satin"
+  },
+  {
+   "code": "L12",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 1 colour",
+   "photo": "/img/unicadoors/l12.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Main version",
+     "ph": "/img/unicadoors/l12.jpg"
+    },
+    {
+     "t": "White satin, diamond insert",
+     "ph": "/img/unicadoors/l12-satin-belyy-vstavka-romb.jpg",
+     "c": "#fbfbf9"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "L12 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 1 colour available — pick the shade to match your floor and walls.",
+   "specs": [
+    [
+     "model",
+     "L12"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l12 a-la doors ala la doors unicadoors white satin, diamond insert grey satin"
+  },
+  {
+   "code": "L14",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 colours",
+   "photo": "/img/unicadoors/l14.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Main version",
+     "ph": "/img/unicadoors/l14.jpg"
+    },
+    {
+     "t": "White satin",
+     "ph": "/img/unicadoors/l14-satin-belyy.jpg",
+     "c": "#ffffff"
+    },
+    {
+     "t": "Grey satin",
+     "ph": "/img/unicadoors/l14-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
+    {
+     "t": "White melinga",
+     "ph": "/img/unicadoors/l14-melinga-belaya.jpg",
+     "c": "#f6f7f0"
+    },
+    {
+     "t": "Cream larch",
+     "ph": "/img/unicadoors/l14-listvennitsa-kremovaya.jpg",
+     "c": "#d4c3b0"
+    },
+    {
+     "t": "French oak",
+     "ph": "/img/unicadoors/l14-dub-frantsuzskiy.jpg",
+     "c": "#dcd4c7"
+    },
+    {
+     "t": "Grey larch",
+     "ph": "/img/unicadoors/l14-listvennitsa-seraya.jpg",
+     "c": "#979189"
+    },
+    {
+     "t": "Cappuccino oak",
+     "ph": "/img/unicadoors/l14-dub-kapuchino.jpg",
+     "c": "#c3b4a5"
+    },
+    {
+     "t": "Macadamia walnut",
+     "ph": "/img/unicadoors/l14-orekh-makadamiya.jpg",
+     "c": "#27201a"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "L14 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 8 colours available — pick the shade to match your floor and walls.",
+   "specs": [
+    [
+     "model",
+     "L14"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l14 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+  },
+  {
+   "code": "L15",
+   "cat": "a-La Doors",
+   "sub": "a-La Doors · 8 colours",
+   "photo": "/img/unicadoors/l15.jpg",
+   "fit": "w",
+   "opts": [
+    {
+     "t": "Main version",
+     "ph": "/img/unicadoors/l15.jpg"
+    },
+    {
+     "t": "White satin",
+     "ph": "/img/unicadoors/l15-satin-belyy.jpg",
+     "c": "#fefefe"
+    },
+    {
+     "t": "Grey satin",
+     "ph": "/img/unicadoors/l15-satin-seryy.jpg",
+     "c": "#dddcd7"
+    },
+    {
+     "t": "White melinga",
+     "ph": "/img/unicadoors/l15-melinga-belaya.jpg",
+     "c": "#f5f6f0"
+    },
+    {
+     "t": "Cream larch",
+     "ph": "/img/unicadoors/l15-listvennitsa-kremovaya.jpg",
+     "c": "#d2c0ac"
+    },
+    {
+     "t": "French oak",
+     "ph": "/img/unicadoors/l15-dub-frantsuzskiy.jpg",
+     "c": "#dad1c6"
+    },
+    {
+     "t": "Grey larch",
+     "ph": "/img/unicadoors/l15-listvennitsa-seraya.jpg",
+     "c": "#9b958d"
+    },
+    {
+     "t": "Cappuccino oak",
+     "ph": "/img/unicadoors/l15-dub-kapuchino.jpg",
+     "c": "#c6b7a9"
+    },
+    {
+     "t": "Macadamia walnut",
+     "ph": "/img/unicadoors/l15-orekh-makadamiya.jpg",
+     "c": "#28201b"
+    }
+   ],
+   "opt_label": "o_color",
+   "desc": "L15 interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 8 colours available — pick the shade to match your floor and walls.",
+   "specs": [
+    [
+     "model",
+     "L15"
+    ],
+    [
+     "group",
+     "a-La Doors"
+    ],
+    [
+     "brand",
+     "UNICADOORS"
+    ]
+   ],
+   "q": "l15 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+  }
+ ],
+ "n_vars": 94
+}
