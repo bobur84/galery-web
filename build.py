@@ -178,7 +178,7 @@ DIRECTIONS = [
     {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("JINHAO Bamboo", "jinhao")]},
     {"slug": "santehnika", "key": "c5", "brands": [
         ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim")]},
-    {"slug": "dveri",      "key": "c6", "brands": [("RUDA", None), ("UNICADOORS", "unicadoors")]},
+    {"slug": "dveri",      "key": "c6", "brands": [("UNICADOORS", "unicadoors")]},
 ]
 
 # Каталоги брендов со склада: /<язык>/<бренд>/. Оформление — как у TRIMLINE
