@@ -3,7 +3,8 @@
  "mosaic": false,
  "groups": [
   "Bir rangli",
-  "Yogʻoch naqshli"
+  "Yogʻoch naqshli",
+  "Dekor"
  ],
  "items": [
   {
@@ -846,6 +847,963 @@
     ]
    ],
    "q": "6115 bir rangli mdf мдф delux"
+  },
+  {
+   "code": "Dekor 002",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/002.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 002 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 002"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "002"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 002 002 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 003",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/003.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 003 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 003"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "003"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 003 003 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 012-2",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/012-2.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 012-2 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 012-2"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "012-2"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 012-2 012-2 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 041-6",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/041-6.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 041-6 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 041-6"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "041-6"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 041-6 041-6 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 083-4",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/083-4.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 083-4 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 083-4"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "083-4"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 083-4 083-4 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 093-2",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/093-2.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 093-2 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 093-2"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "093-2"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 093-2 093-2 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 094-2",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/094-2.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 094-2 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 094-2"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "094-2"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 094-2 094-2 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 164",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/164.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 164 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 164"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "164"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 164 164 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 214",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/214.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 214 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 214"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "214"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 214 214 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 297",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/297.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 297 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 297"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "297"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 297 297 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 298",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/298.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 298 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 298"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "298"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 298 298 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 305-4",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/305-4.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 305-4 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 305-4"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "305-4"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 305-4 305-4 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 361-3",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/361-3.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 361-3 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 361-3"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "361-3"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 361-3 361-3 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 361-5",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/361-5.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 361-5 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 361-5"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "361-5"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 361-5 361-5 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 364-2",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/364-2.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 364-2 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 364-2"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "364-2"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 364-2 364-2 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 401",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/401.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 401 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 401"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "401"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 401 401 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 409",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/409.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 409 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 409"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "409"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 409 409 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 463-15",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/463-15.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 463-15 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 463-15"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "463-15"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 463-15 463-15 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 373-6",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/373-6.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 373-6 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 373-6"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "373-6"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 373-6 373-6 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 588",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/588.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 588 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 588"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "588"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 588 588 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 815",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/815.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 815 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 815"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "815"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 815 815 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 542",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/542.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 542 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 542"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "542"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 542 542 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 801",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/801.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 801 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 801"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "801"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 801 801 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 811",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/811.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 811 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 811"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "811"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 811 811 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 903",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/903.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 903 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 903"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "903"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 903 903 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 2873",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/2873.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 2873 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 2873"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "2873"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 2873 2873 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 527",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/527.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 527 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 527"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "527"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 527 527 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 943",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/943.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 943 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 943"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "943"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 943 943 decor dekor декор рейка reyka slat delux"
+  },
+  {
+   "code": "Dekor 6115",
+   "cat": "Dekor",
+   "sub": "Dekor",
+   "photo": "/img/delux/dekor/6115.jpg",
+   "fit": true,
+   "desc": "DELUX dekorativ reykasi 2800 × 144 × 8 mm, boʻylama ariqchali, 6115 paneli rangida. Devorga alohida yoki panellar bilan birga oʻrnatiladi: vertikal ritm va hajm beradi.",
+   "specs": [
+    [
+     "model",
+     "Dekor 6115"
+    ],
+    [
+     "group",
+     "Dekor"
+    ],
+    [
+     "fits",
+     "6115"
+    ],
+    [
+     "size",
+     "2800 × 144",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ]
+   ],
+   "q": "dekor 6115 6115 decor dekor декор рейка reyka slat delux"
   }
  ]
 }

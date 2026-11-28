@@ -219,7 +219,7 @@ CATALOGS = [
     # МДФ-панели DELUX: так же, список декоров и фото на сайте (img/delux/).
     {"slug": "delux", "name": "DELUX", "dir": 2, "search": "bc.search_model",
      "feed": "/img/delux/catalog.{lang}.json",
-     "stats": [("all", "bc.s_decors"), ("=2800 × 690 {{unit.mm}}", "bc.s_sheet"), ("=8 {{unit.mm}}", "bc.s_thick")]},
+     "stats": [("=29", "bc.s_decors"), ("=29", "bc.s_rails"), ("=8 {{unit.mm}}", "bc.s_thick")]},
 ]
 CATALOG_SLUGS = {c["slug"] for c in CATALOGS}
 # Подписи интерфейса, которые нужны скрипту каталога: имя в скрипте → ключ словаря.
