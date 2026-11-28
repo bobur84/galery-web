@@ -38,7 +38,7 @@
   "cat.c5_d": "Hammomlar va muhandislik tizimlari uchun santexnika jihozlari va butlovchi qismlar.",
   "cat.c6_t": "Eshiklar va profil",
   "cat.c6_d": "Xonalararo eshiklar, furnitura va pardozlash yechimlari uchun alyuminiy profil.",
-  "cat.c6_tags": "RUDA Alyuminiy",
+  "cat.c6_tags": "UNICADOORS Alyuminiy",
   "brands.eyebrow": "Hamkorlar",
   "brands.h2": "Biz <em>ishlaydigan</em> brendlar",
   "brands.sub": "Asosiy pozitsiyalar boʻyicha toʻgʻridan-toʻgʻri yetkazib berish va ombor dasturi.",
@@ -259,5 +259,8 @@
   "bc.f_decor": "Dekorativ reyka",
   "bc.f_fits": "Mos panellar",
   "bc.o_color": "Rang",
-  "bc.o_type": "Variant"
+  "bc.o_type": "Variant",
+  "bc.o_view": "Foto",
+  "bc.room": "Interyerda",
+  "bc.room_hint": "Pastga suring — interyerdagi foto"
 }

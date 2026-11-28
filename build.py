@@ -178,7 +178,7 @@ DIRECTIONS = [
     {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("JINHAO Bamboo", "jinhao")]},
     {"slug": "santehnika", "key": "c5", "brands": [
         ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim")]},
-    {"slug": "dveri",      "key": "c6", "brands": [("RUDA", None), ("UNICADOORS", "unicadoors")]},
+    {"slug": "dveri",      "key": "c6", "brands": [("UNICADOORS", "unicadoors")]},
 ]
 
 # Каталоги брендов со склада: /<язык>/<бренд>/. Оформление — как у TRIMLINE
@@ -219,7 +219,7 @@ CATALOGS = [
     # МДФ-панели DELUX: так же, список декоров и фото на сайте (img/delux/).
     {"slug": "delux", "name": "DELUX", "dir": 2, "search": "bc.search_model",
      "feed": "/img/delux/catalog.{lang}.json",
-     "stats": [("=29", "bc.s_decors"), ("=29", "bc.s_rails"), ("=8 {{unit.mm}}", "bc.s_thick")]},
+     "stats": [("all", "bc.s_decors"), ("=29", "bc.s_rails"), ("=8 {{unit.mm}}", "bc.s_thick")]},
 ]
 CATALOG_SLUGS = {c["slug"] for c in CATALOGS}
 # Подписи интерфейса, которые нужны скрипту каталога: имя в скрипте → ключ словаря.
@@ -233,7 +233,7 @@ CATALOG_LABELS = {
     "f_model": "bc.f_model", "f_brand": "bc.f_brand", "f_series": "bc.f_series",
     "f_sizes_n": "bc.f_sizes_n", "f_group": "bc.f_group",
     "c_size": "bc.c_size", "c_name": "bc.c_name",
-    "f_size": "bk.f_size", "f_thick": "bc.f_thick", "f_decor": "bc.f_decor", "f_fits": "bc.f_fits", "o_color": "bc.o_color", "o_type": "bc.o_type",
+    "f_size": "bk.f_size", "f_thick": "bc.f_thick", "f_decor": "bc.f_decor", "f_fits": "bc.f_fits", "o_color": "bc.o_color", "o_type": "bc.o_type", "o_view": "bc.o_view", "room": "bc.room", "room_hint": "bc.room_hint",
 }
 TERMS = {}   # i18n/catalog-terms.json: русское название группы → {uz, en}
 

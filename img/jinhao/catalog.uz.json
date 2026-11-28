@@ -4,8 +4,7 @@
  "groups": [
   "Bir rangli",
   "Yogʻoch naqshli",
-  "Marmar naqshli",
-  "Dekor"
+  "Marmar naqshli"
  ],
  "items": [
   {
@@ -14,7 +13,7 @@
    "sub": "Bir rangli",
    "photo": "/img/jinhao/001.jpg",
    "fit": true,
-   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Rangiga mos 2900 × 145 × 8 mm dekorativ reykalar tanlanadi.",
+   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -40,7 +39,19 @@
      "mm"
     ]
    ],
-   "q": "001 bir rangli "
+   "q": "001 bir rangli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/001.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/001.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/001.jpg"
   },
   {
    "code": "FG11",
@@ -48,7 +59,7 @@
    "sub": "Bir rangli",
    "photo": "/img/jinhao/fg11.jpg",
    "fit": true,
-   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Rangiga mos 2900 × 145 × 8 mm dekorativ reykalar tanlanadi.",
+   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -74,7 +85,19 @@
      "mm"
     ]
    ],
-   "q": "fg11 bir rangli "
+   "q": "fg11 bir rangli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/fg11.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/fg11.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/fg11.jpg"
   },
   {
    "code": "FG-38",
@@ -82,7 +105,7 @@
    "sub": "Bir rangli",
    "photo": "/img/jinhao/fg-38.jpg",
    "fit": true,
-   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Rangiga mos 2900 × 145 × 8 mm dekorativ reykalar tanlanadi.",
+   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -108,7 +131,19 @@
      "mm"
     ]
    ],
-   "q": "fg-38 bir rangli "
+   "q": "fg-38 bir rangli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/fg-38.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/fg-38.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/fg-38.jpg"
   },
   {
    "code": "61F",
@@ -116,7 +151,7 @@
    "sub": "Bir rangli",
    "photo": "/img/jinhao/61f.jpg",
    "fit": true,
-   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Rangiga mos 2900 × 145 × 8 mm dekorativ reykalar tanlanadi.",
+   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -142,7 +177,19 @@
      "mm"
     ]
    ],
-   "q": "61f bir rangli "
+   "q": "61f bir rangli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/61f.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/61f.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/61f.jpg"
   },
   {
    "code": "701",
@@ -150,7 +197,7 @@
    "sub": "Bir rangli",
    "photo": "/img/jinhao/701.jpg",
    "fit": true,
-   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Rangiga mos 2900 × 145 × 8 mm dekorativ reykalar tanlanadi.",
+   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -176,7 +223,19 @@
      "mm"
     ]
    ],
-   "q": "701 bir rangli "
+   "q": "701 bir rangli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/701.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/701.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/701.jpg"
   },
   {
    "code": "630",
@@ -184,7 +243,7 @@
    "sub": "Bir rangli",
    "photo": "/img/jinhao/630.jpg",
    "fit": true,
-   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Rangiga mos 2900 × 145 × 8 mm dekorativ reykalar tanlanadi.",
+   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -210,7 +269,19 @@
      "mm"
     ]
    ],
-   "q": "630 bir rangli "
+   "q": "630 bir rangli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/630.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/630.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/630.jpg"
   },
   {
    "code": "FG-17",
@@ -218,7 +289,7 @@
    "sub": "Bir rangli",
    "photo": "/img/jinhao/fg-17.jpg",
    "fit": true,
-   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Rangiga mos 2900 × 145 × 8 mm dekorativ reykalar tanlanadi.",
+   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -244,7 +315,19 @@
      "mm"
     ]
    ],
-   "q": "fg-17 bir rangli "
+   "q": "fg-17 bir rangli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/fg-17.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/fg-17.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/fg-17.jpg"
   },
   {
    "code": "555",
@@ -252,7 +335,7 @@
    "sub": "Bir rangli",
    "photo": "/img/jinhao/555.jpg",
    "fit": true,
-   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Rangiga mos 2900 × 145 × 8 mm dekorativ reykalar tanlanadi.",
+   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -278,7 +361,19 @@
      "mm"
     ]
    ],
-   "q": "555 bir rangli "
+   "q": "555 bir rangli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/555.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/555.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/555.jpg"
   },
   {
    "code": "M18",
@@ -286,7 +381,7 @@
    "sub": "Bir rangli",
    "photo": "/img/jinhao/m18.jpg",
    "fit": true,
-   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Rangiga mos 2900 × 145 × 8 mm dekorativ reykalar tanlanadi.",
+   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -312,7 +407,19 @@
      "mm"
     ]
    ],
-   "q": "m18 bir rangli "
+   "q": "m18 bir rangli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/m18.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/m18.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/m18.jpg"
   },
   {
    "code": "FG-27",
@@ -320,7 +427,7 @@
    "sub": "Bir rangli",
    "photo": "/img/jinhao/fg-27.jpg",
    "fit": true,
-   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Rangiga mos 2900 × 145 × 8 mm dekorativ reykalar tanlanadi.",
+   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -346,7 +453,19 @@
      "mm"
     ]
    ],
-   "q": "fg-27 bir rangli "
+   "q": "fg-27 bir rangli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/fg-27.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/fg-27.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/fg-27.jpg"
   },
   {
    "code": "108",
@@ -354,7 +473,7 @@
    "sub": "Bir rangli",
    "photo": "/img/jinhao/108.jpg",
    "fit": true,
-   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Rangiga mos 2900 × 145 × 8 mm dekorativ reykalar tanlanadi.",
+   "desc": "Tekis matoviy yuzali bir rangli bambuk panel — mehmonxona, yotoqxona yoki yoʻlak uchun sokin fon. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -380,7 +499,19 @@
      "mm"
     ]
    ],
-   "q": "108 bir rangli "
+   "q": "108 bir rangli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/108.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/108.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/108.jpg"
   },
   {
    "code": "105 R-L",
@@ -388,7 +519,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/105-r-l.jpg",
    "fit": true,
-   "desc": "Diagonal tolali yogʻoch naqshli bambuk panel. Listlar navbatma-navbat «oʻng — chap» (R-L) oʻrnatiladi va devorda yirik archa naqshi hosil boʻladi.",
+   "desc": "Diagonal tolali yogʻoch naqshli bambuk panel. Listlar navbatma-navbat «oʻng — chap» (R-L) oʻrnatiladi va devorda yirik archa naqshi hosil boʻladi. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -407,9 +538,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "105 r-l yogʻoch naqshli "
+   "q": "105 r-l yogʻoch naqshli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/105-r-l.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/105.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/105-r-l.jpg"
   },
   {
    "code": "106 R-L",
@@ -417,7 +565,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/106-r-l.jpg",
    "fit": true,
-   "desc": "Diagonal tolali yogʻoch naqshli bambuk panel. Listlar navbatma-navbat «oʻng — chap» (R-L) oʻrnatiladi va devorda yirik archa naqshi hosil boʻladi.",
+   "desc": "Diagonal tolali yogʻoch naqshli bambuk panel. Listlar navbatma-navbat «oʻng — chap» (R-L) oʻrnatiladi va devorda yirik archa naqshi hosil boʻladi. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -436,9 +584,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "106 r-l yogʻoch naqshli "
+   "q": "106 r-l yogʻoch naqshli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/106-r-l.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/106.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/106-r-l.jpg"
   },
   {
    "code": "107 R-L",
@@ -446,7 +611,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/107-r-l.jpg",
    "fit": true,
-   "desc": "Diagonal tolali yogʻoch naqshli bambuk panel. Listlar navbatma-navbat «oʻng — chap» (R-L) oʻrnatiladi va devorda yirik archa naqshi hosil boʻladi.",
+   "desc": "Diagonal tolali yogʻoch naqshli bambuk panel. Listlar navbatma-navbat «oʻng — chap» (R-L) oʻrnatiladi va devorda yirik archa naqshi hosil boʻladi. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -465,9 +630,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "107 r-l yogʻoch naqshli "
+   "q": "107 r-l yogʻoch naqshli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/107-r-l.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/107.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/107-r-l.jpg"
   },
   {
    "code": "109 R-L",
@@ -475,7 +657,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/109-r-l.jpg",
    "fit": true,
-   "desc": "Diagonal tolali yogʻoch naqshli bambuk panel. Listlar navbatma-navbat «oʻng — chap» (R-L) oʻrnatiladi va devorda yirik archa naqshi hosil boʻladi.",
+   "desc": "Diagonal tolali yogʻoch naqshli bambuk panel. Listlar navbatma-navbat «oʻng — chap» (R-L) oʻrnatiladi va devorda yirik archa naqshi hosil boʻladi. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -494,9 +676,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "109 r-l yogʻoch naqshli "
+   "q": "109 r-l yogʻoch naqshli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/109-r-l.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/109.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/109-r-l.jpg"
   },
   {
    "code": "104 Herringbone",
@@ -504,7 +703,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/104-herringbone.jpg",
    "fit": true,
-   "desc": "«Archa» (herringbone) naqshli yogʻoch koʻrinishidagi bambuk panel — devorga koʻchirilgan klassik parket naqshi.",
+   "desc": "«Archa» (herringbone) naqshli yogʻoch koʻrinishidagi bambuk panel — devorga koʻchirilgan klassik parket naqshi. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -523,9 +722,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "104 herringbone yogʻoch naqshli herringbone ёлочка archa"
+   "q": "104 herringbone yogʻoch naqshli herringbone ёлочка archa decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/104-herringbone.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/104.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/104-herringbone.jpg"
   },
   {
    "code": "105 Herringbone",
@@ -533,7 +749,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/105-herringbone.jpg",
    "fit": true,
-   "desc": "«Archa» (herringbone) naqshli yogʻoch koʻrinishidagi bambuk panel — devorga koʻchirilgan klassik parket naqshi.",
+   "desc": "«Archa» (herringbone) naqshli yogʻoch koʻrinishidagi bambuk panel — devorga koʻchirilgan klassik parket naqshi. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -552,9 +768,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "105 herringbone yogʻoch naqshli herringbone ёлочка archa"
+   "q": "105 herringbone yogʻoch naqshli herringbone ёлочка archa decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/105-herringbone.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/105.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/105-herringbone.jpg"
   },
   {
    "code": "106 Herringbone",
@@ -562,7 +795,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/106-herringbone.jpg",
    "fit": true,
-   "desc": "«Archa» (herringbone) naqshli yogʻoch koʻrinishidagi bambuk panel — devorga koʻchirilgan klassik parket naqshi.",
+   "desc": "«Archa» (herringbone) naqshli yogʻoch koʻrinishidagi bambuk panel — devorga koʻchirilgan klassik parket naqshi. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -581,9 +814,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "106 herringbone yogʻoch naqshli herringbone ёлочка archa"
+   "q": "106 herringbone yogʻoch naqshli herringbone ёлочка archa decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/106-herringbone.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/106.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/106-herringbone.jpg"
   },
   {
    "code": "109 Herringbone",
@@ -591,7 +841,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/109-herringbone.jpg",
    "fit": true,
-   "desc": "«Archa» (herringbone) naqshli yogʻoch koʻrinishidagi bambuk panel — devorga koʻchirilgan klassik parket naqshi.",
+   "desc": "«Archa» (herringbone) naqshli yogʻoch koʻrinishidagi bambuk panel — devorga koʻchirilgan klassik parket naqshi. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -610,9 +860,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "109 herringbone yogʻoch naqshli herringbone ёлочка archa"
+   "q": "109 herringbone yogʻoch naqshli herringbone ёлочка archa decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/109-herringbone.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/109.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/109-herringbone.jpg"
   },
   {
    "code": "104",
@@ -620,7 +887,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/104.jpg",
    "fit": true,
-   "desc": "Toʻgʻri vertikal tolali yogʻoch naqshli bambuk panel — katta devorlar, nishalar va TV zonalari uchun sokin tekstura.",
+   "desc": "Toʻgʻri vertikal tolali yogʻoch naqshli bambuk panel — katta devorlar, nishalar va TV zonalari uchun sokin tekstura. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -639,9 +906,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "104 yogʻoch naqshli "
+   "q": "104 yogʻoch naqshli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/104.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/104.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/104.jpg"
   },
   {
    "code": "105",
@@ -649,7 +933,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/105.jpg",
    "fit": true,
-   "desc": "Toʻgʻri vertikal tolali yogʻoch naqshli bambuk panel — katta devorlar, nishalar va TV zonalari uchun sokin tekstura.",
+   "desc": "Toʻgʻri vertikal tolali yogʻoch naqshli bambuk panel — katta devorlar, nishalar va TV zonalari uchun sokin tekstura. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -668,9 +952,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "105 yogʻoch naqshli "
+   "q": "105 yogʻoch naqshli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/105.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/105.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/105.jpg"
   },
   {
    "code": "106",
@@ -678,7 +979,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/106.jpg",
    "fit": true,
-   "desc": "Toʻgʻri vertikal tolali yogʻoch naqshli bambuk panel — katta devorlar, nishalar va TV zonalari uchun sokin tekstura.",
+   "desc": "Toʻgʻri vertikal tolali yogʻoch naqshli bambuk panel — katta devorlar, nishalar va TV zonalari uchun sokin tekstura. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -697,9 +998,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "106 yogʻoch naqshli "
+   "q": "106 yogʻoch naqshli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/106.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/106.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/106.jpg"
   },
   {
    "code": "109",
@@ -707,7 +1025,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/109.jpg",
    "fit": true,
-   "desc": "Toʻgʻri vertikal tolali yogʻoch naqshli bambuk panel — katta devorlar, nishalar va TV zonalari uchun sokin tekstura.",
+   "desc": "Toʻgʻri vertikal tolali yogʻoch naqshli bambuk panel — katta devorlar, nishalar va TV zonalari uchun sokin tekstura. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -726,9 +1044,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "109 yogʻoch naqshli "
+   "q": "109 yogʻoch naqshli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/109.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/109.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/109.jpg"
   },
   {
    "code": "104 R-L",
@@ -736,7 +1071,7 @@
    "sub": "Yogʻoch naqshli",
    "photo": "/img/jinhao/104-r-l.jpg",
    "fit": true,
-   "desc": "Diagonal tolali yogʻoch naqshli bambuk panel. Listlar navbatma-navbat «oʻng — chap» (R-L) oʻrnatiladi va devorda yirik archa naqshi hosil boʻladi.",
+   "desc": "Diagonal tolali yogʻoch naqshli bambuk panel. Listlar navbatma-navbat «oʻng — chap» (R-L) oʻrnatiladi va devorda yirik archa naqshi hosil boʻladi. Panelga mos rangdagi 2900 × 145 × 8 mm dekorativ reyka bor.",
    "specs": [
     [
      "model",
@@ -755,9 +1090,26 @@
      "thick",
      "4.8",
      "mm"
+    ],
+    [
+     "decor",
+     "2900 × 145 × 8",
+     "mm"
     ]
    ],
-   "q": "104 r-l yogʻoch naqshli "
+   "q": "104 r-l yogʻoch naqshli  decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/jinhao/104-r-l.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/jinhao/dekor/104.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/104-r-l.jpg"
   },
   {
    "code": "604 (A-B)",
@@ -786,7 +1138,8 @@
      "mm"
     ]
    ],
-   "q": "604 (a-b) marmar naqshli "
+   "q": "604 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/604-a-b.jpg"
   },
   {
    "code": "626 (A-B)",
@@ -815,7 +1168,8 @@
      "mm"
     ]
    ],
-   "q": "626 (a-b) marmar naqshli "
+   "q": "626 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/626-a-b.jpg"
   },
   {
    "code": "633 (A-B)",
@@ -844,7 +1198,8 @@
      "mm"
     ]
    ],
-   "q": "633 (a-b) marmar naqshli "
+   "q": "633 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/633-a-b.jpg"
   },
   {
    "code": "630 (A-B)",
@@ -873,7 +1228,8 @@
      "mm"
     ]
    ],
-   "q": "630 (a-b) marmar naqshli "
+   "q": "630 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/630-a-b.jpg"
   },
   {
    "code": "615 (A-B)",
@@ -902,7 +1258,8 @@
      "mm"
     ]
    ],
-   "q": "615 (a-b) marmar naqshli "
+   "q": "615 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/615-a-b.jpg"
   },
   {
    "code": "630 (A-B)",
@@ -931,537 +1288,11 @@
      "mm"
     ]
    ],
-   "q": "630 (a-b) marmar naqshli "
-  },
-  {
-   "code": "Dekor 001",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/001.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, 001 paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor 001"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "001"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor 001 001 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor FG11",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/fg11.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, FG11 paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor FG11"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "FG11"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor fg11 fg11 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor FG-38",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/fg-38.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, FG-38 paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor FG-38"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "FG-38"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor fg-38 fg-38 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor 61F",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/61f.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, 61F paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor 61F"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "61F"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor 61f 61f dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor 701",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/701.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, 701 paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor 701"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "701"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor 701 701 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor 630",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/630.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, 630 paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor 630"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "630"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor 630 630 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor FG-17",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/fg-17.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, FG-17 paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor FG-17"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "FG-17"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor fg-17 fg-17 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor 555",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/555.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, 555 paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor 555"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "555"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor 555 555 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor M18",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/m18.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, M18 paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor M18"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "M18"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor m18 m18 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor FG-27",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/fg-27.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, FG-27 paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor FG-27"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "FG-27"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor fg-27 fg-27 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor 108",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/108.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, 108 paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor 108"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "108"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor 108 108 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor 104",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/104.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, 104, 104 R-L, 104 Herringbone panellari rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor 104"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "104, 104 R-L, 104 Herringbone"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor 104 104 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor 105",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/105.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, 105, 105 R-L, 105 Herringbone panellari rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor 105"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "105, 105 R-L, 105 Herringbone"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor 105 105 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor 106",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/106.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, 106, 106 R-L, 106 Herringbone panellari rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor 106"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "106, 106 R-L, 106 Herringbone"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor 106 106 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor 109",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/109.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, 109, 109 R-L, 109 Herringbone panellari rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor 109"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "109, 109 R-L, 109 Herringbone"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor 109 109 dekor decor dekor декор рейка reyka slat"
-  },
-  {
-   "code": "Dekor 107",
-   "cat": "Dekor",
-   "sub": "Dekor",
-   "photo": "/img/jinhao/dekor/107.jpg",
-   "fit": true,
-   "desc": "JINHAO dekorativ reykasi 2900 × 145 × 8 mm, navbatma-navbat boʻrtiq yoʻlli, 107 R-L paneli rangida. List ustiga yoki listlar orasiga qoʻyiladi: ritm va hajm beradi, choklarni yopadi.",
-   "specs": [
-    [
-     "model",
-     "Dekor 107"
-    ],
-    [
-     "group",
-     "Dekor"
-    ],
-    [
-     "fits",
-     "107 R-L"
-    ],
-    [
-     "size",
-     "2900 × 145",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "dekor 107 107 dekor decor dekor декор рейка reyka slat"
+   "q": "630 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/630-a-b-2.jpg"
   }
  ],
  "n_vars": 30,
- "n_vars_in": 16
+ "n_vars_in": 16,
+ "kind": "Bambuk panel"
 }

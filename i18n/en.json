@@ -38,7 +38,7 @@
   "cat.c5_d": "Bathroom fixtures and components for plumbing and building services.",
   "cat.c6_t": "Doors and profiles",
   "cat.c6_d": "Interior doors, hardware and aluminium profiles for finishing solutions.",
-  "cat.c6_tags": "RUDA Aluminium",
+  "cat.c6_tags": "UNICADOORS Aluminium",
   "brands.eyebrow": "Partners",
   "brands.h2": "Brands <em>we work with</em>",
   "brands.sub": "Direct supply and a stocked programme across key lines.",
@@ -259,5 +259,8 @@
   "bc.f_decor": "Decorative slat",
   "bc.f_fits": "Matches panels",
   "bc.o_color": "Colour",
-  "bc.o_type": "Version"
+  "bc.o_type": "Version",
+  "bc.o_view": "Photo",
+  "bc.room": "In the interior",
+  "bc.room_hint": "Scroll down to see it in the interior"
 }

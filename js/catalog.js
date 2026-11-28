@@ -7,7 +7,7 @@
   var L = CFG.labels, TR = CFG.terms || {};
   var $ = function(id){ return document.getElementById(id); };
   var G = $('grid'), EMPTY = $('empty');
-  var ITEMS = [], GROUPS = [], cat = 'all';
+  var KIND = '', ITEMS = [], GROUPS = [], cat = 'all';
 
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function tr(s){ return TR[s] || s; }                    // название группы/категории на языке страницы
@@ -42,7 +42,7 @@
       return '<button class="bk-card" data-i="' + ITEMS.indexOf(it) + '">' +
         '<div class="pc-img">' + tile(it) +
           (it.hit ? '<span class="pc-hit">' + esc(L.hit) + '</span>' : '') + '</div>' +
-        '<div class="pc-b"><span class="pc-code">' + esc(tr(it.code)) + '</span>' +
+        '<div class="pc-b"><span class="pc-code">' + esc(tr(it.code)) + (KIND ? '<i>|</i>' + esc(KIND) : '') + '</span>' +
           '<span class="bc-sub">' + esc(subTxt(it)) + '</span>' +
           (it.size ? '<span class="pc-size">' + size(it) + '</span>' : '') +
           (it.stock == null ? '' : '<span class="pc-stock ' + (it.stock ? 'in' : 'out') + '">' + esc(stockTxt(it.stock)) + '</span>') +
@@ -98,6 +98,15 @@
     var md = $('m-draw');
     md.hidden = !it.draw;
     md.innerHTML = it.draw ? '<img src="' + esc(it.draw) + '" alt=""><span>' + esc(L.draw) + '</span>' : '';
+    // интерьер — отдельным блоком внизу окна; кнопка-подсказка «листайте вниз»
+    var rs = $('m-room'), rh = $('m-room-hint');
+    rs.hidden = rh.hidden = !it.room;
+    if (it.room) {
+      $('m-room-img').src = it.room; $('m-room-img').alt = tr(it.code) + ' — ' + L.room;
+      $('m-room-t').textContent = L.room + ' · ' + tr(it.code);
+      rh.innerHTML = '<b>↓</b> ' + esc(L.room_hint) + ' <b>↓</b>'; rh.classList.remove('gone');
+    }
+    modal.querySelector('.bk-box').scrollTop = 0;
     $('m-tbl').innerHTML = (it.specs || []).map(function(r){
       var v = r[0] === 'stock' ? stockTxt(r[1], true)
             : (typeof r[1] === 'string' && r[1].charAt(0) === '@') ? (L['v_' + r[1].slice(1)] || r[1]) : tr(r[1]) + unit(r[2]);
@@ -134,6 +143,12 @@
       showPhoto(o.ph, tr(it.code) + ' — ' + o.t, it.fit);
     };
   }
+  $('m-room-hint').addEventListener('click', function(){ $('m-room').scrollIntoView({behavior: 'smooth', block: 'start'}); });
+  // когда блок интерьера уже на экране — подсказку прячем
+  modal.querySelector('.bk-box').addEventListener('scroll', function(){
+    var r = $('m-room').getBoundingClientRect(), b = this.getBoundingClientRect();
+    $('m-room-hint').classList.toggle('gone', r.top < b.bottom - 120);
+  });
   function close(){ modal.classList.remove('open'); document.body.style.overflow = ''; if (last) last.focus(); }
   G.addEventListener('click', function(e){
     var c = e.target.closest('.bk-card'); if (!c) return; last = c; open(ITEMS[+c.dataset.i]);
@@ -157,6 +172,7 @@
     .then(function(feed){
       ITEMS = feed.items || [];
       GROUPS = feed.groups || [];
+      KIND = feed.kind || '';   // тип товара рядом с артикулом: «МДФ панель», «Бамбук панель»
       // у каталога без данных о наличии (JINHAO) галочка «только в наличии» не нужна
       if (ITEMS.every(function(x){ return x.stock == null; })) $('only').parentNode.hidden = true;
       tabs(); stats(feed); mosaic(feed); render();

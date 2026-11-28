@@ -3,8 +3,7 @@
  "mosaic": false,
  "groups": [
   "Solid colours",
-  "Wood look",
-  "Decor"
+  "Wood look"
  ],
  "items": [
   {
@@ -13,7 +12,7 @@
    "sub": "Solid colours",
    "photo": "/img/delux/002.jpg",
    "fit": true,
-   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -32,9 +31,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "002 solid colours mdf мдф delux"
+   "q": "002 solid colours mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/002.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/002.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/002.jpg"
   },
   {
    "code": "003",
@@ -42,7 +58,7 @@
    "sub": "Solid colours",
    "photo": "/img/delux/003.jpg",
    "fit": true,
-   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -61,9 +77,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "003 solid colours mdf мдф delux"
+   "q": "003 solid colours mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/003.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/003.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/003.jpg"
   },
   {
    "code": "012-2",
@@ -71,7 +104,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/012-2.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -90,9 +123,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "012-2 wood look mdf мдф delux"
+   "q": "012-2 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/012-2.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/012-2.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/012-2.jpg"
   },
   {
    "code": "041-6",
@@ -100,7 +150,7 @@
    "sub": "Solid colours",
    "photo": "/img/delux/041-6.jpg",
    "fit": true,
-   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -119,9 +169,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "041-6 solid colours mdf мдф delux"
+   "q": "041-6 solid colours mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/041-6.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/041-6.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/041-6.jpg"
   },
   {
    "code": "083-4",
@@ -129,7 +196,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/083-4.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -148,9 +215,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "083-4 wood look mdf мдф delux"
+   "q": "083-4 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/083-4.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/083-4.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/083-4.jpg"
   },
   {
    "code": "093-2",
@@ -158,7 +242,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/093-2.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -177,9 +261,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "093-2 wood look mdf мдф delux"
+   "q": "093-2 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/093-2.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/093-2.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/093-2.jpg"
   },
   {
    "code": "094-2",
@@ -187,7 +288,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/094-2.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -206,9 +307,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "094-2 wood look mdf мдф delux"
+   "q": "094-2 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/094-2.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/094-2.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/094-2.jpg"
   },
   {
    "code": "164",
@@ -216,7 +334,7 @@
    "sub": "Solid colours",
    "photo": "/img/delux/164.jpg",
    "fit": true,
-   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -235,9 +353,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "164 solid colours mdf мдф delux"
+   "q": "164 solid colours mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/164.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/164.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/164.jpg"
   },
   {
    "code": "214",
@@ -245,7 +380,7 @@
    "sub": "Solid colours",
    "photo": "/img/delux/214.jpg",
    "fit": true,
-   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -264,9 +399,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "214 solid colours mdf мдф delux"
+   "q": "214 solid colours mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/214.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/214.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/214.jpg"
   },
   {
    "code": "297",
@@ -274,7 +426,7 @@
    "sub": "Solid colours",
    "photo": "/img/delux/297.jpg",
    "fit": true,
-   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -293,9 +445,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "297 solid colours mdf мдф delux"
+   "q": "297 solid colours mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/297.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/297.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/297.jpg"
   },
   {
    "code": "298",
@@ -303,7 +472,7 @@
    "sub": "Solid colours",
    "photo": "/img/delux/298.jpg",
    "fit": true,
-   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -322,9 +491,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "298 solid colours mdf мдф delux"
+   "q": "298 solid colours mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/298.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/298.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/298.jpg"
   },
   {
    "code": "305-4",
@@ -332,7 +518,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/305-4.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -351,9 +537,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "305-4 wood look mdf мдф delux"
+   "q": "305-4 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/305-4.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/305-4.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/305-4.jpg"
   },
   {
    "code": "361-3",
@@ -361,7 +564,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/361-3.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -380,9 +583,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "361-3 wood look mdf мдф delux"
+   "q": "361-3 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/361-3.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/361-3.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/361-3.jpg"
   },
   {
    "code": "361-5",
@@ -390,7 +610,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/361-5.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -409,9 +629,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "361-5 wood look mdf мдф delux"
+   "q": "361-5 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/361-5.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/361-5.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/361-5.jpg"
   },
   {
    "code": "364-2",
@@ -419,7 +656,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/364-2.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -438,9 +675,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "364-2 wood look mdf мдф delux"
+   "q": "364-2 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/364-2.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/364-2.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/364-2.jpg"
   },
   {
    "code": "401",
@@ -448,7 +702,7 @@
    "sub": "Solid colours",
    "photo": "/img/delux/401.jpg",
    "fit": true,
-   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -467,9 +721,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "401 solid colours mdf мдф delux"
+   "q": "401 solid colours mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/401.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/401.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/401.jpg"
   },
   {
    "code": "409",
@@ -477,7 +748,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/409.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -496,9 +767,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "409 wood look mdf мдф delux"
+   "q": "409 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/409.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/409.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/409.jpg"
   },
   {
    "code": "463-15",
@@ -506,7 +794,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/463-15.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -525,9 +813,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "463-15 wood look mdf мдф delux"
+   "q": "463-15 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/463-15.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/463-15.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/463-15.jpg"
   },
   {
    "code": "373-6",
@@ -535,7 +840,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/373-6.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -554,9 +859,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "373-6 wood look mdf мдф delux"
+   "q": "373-6 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/373-6.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/373-6.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/373-6.jpg"
   },
   {
    "code": "588",
@@ -564,7 +886,7 @@
    "sub": "Solid colours",
    "photo": "/img/delux/588.jpg",
    "fit": true,
-   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -583,9 +905,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "588 solid colours mdf мдф delux"
+   "q": "588 solid colours mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/588.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/588.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/588.jpg"
   },
   {
    "code": "815",
@@ -593,7 +932,7 @@
    "sub": "Solid colours",
    "photo": "/img/delux/815.jpg",
    "fit": true,
-   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -612,9 +951,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "815 solid colours mdf мдф delux"
+   "q": "815 solid colours mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/815.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/815.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/815.jpg"
   },
   {
    "code": "542",
@@ -622,7 +978,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/542.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -641,9 +997,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "542 wood look mdf мдф delux"
+   "q": "542 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/542.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/542.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/542.jpg"
   },
   {
    "code": "801",
@@ -651,7 +1024,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/801.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -670,9 +1043,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "801 wood look mdf мдф delux"
+   "q": "801 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/801.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/801.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/801.jpg"
   },
   {
    "code": "811",
@@ -680,7 +1070,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/811.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -699,9 +1089,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "811 wood look mdf мдф delux"
+   "q": "811 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/811.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/811.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/811.jpg"
   },
   {
    "code": "903",
@@ -709,7 +1116,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/903.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -728,9 +1135,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "903 wood look mdf мдф delux"
+   "q": "903 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/903.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/903.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/903.jpg"
   },
   {
    "code": "2873",
@@ -738,7 +1162,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/2873.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -757,9 +1181,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "2873 wood look mdf мдф delux"
+   "q": "2873 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/2873.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/2873.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/2873.jpg"
   },
   {
    "code": "527",
@@ -767,7 +1208,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/527.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -786,9 +1227,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "527 wood look mdf мдф delux"
+   "q": "527 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/527.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/527.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/527.jpg"
   },
   {
    "code": "943",
@@ -796,7 +1254,7 @@
    "sub": "Wood look",
    "photo": "/img/delux/943.jpg",
    "fit": true,
-   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A wood-look DELUX panel with vertical grain — a warm timber texture for a TV wall, bed headboard, study or a whole wall. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -815,9 +1273,26 @@
      "thick",
      "8",
      "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
     ]
    ],
-   "q": "943 wood look mdf мдф delux"
+   "q": "943 wood look mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/943.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/943.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/943.jpg"
   },
   {
    "code": "6115",
@@ -825,7 +1300,7 @@
    "sub": "Solid colours",
    "photo": "/img/delux/6115.jpg",
    "fit": true,
-   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens.",
+   "desc": "A solid-colour DELUX panel with a smooth matte surface — a calm backdrop for a living room, bedroom, study or hallway. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
    "specs": [
     [
      "model",
@@ -844,966 +1319,27 @@
      "thick",
      "8",
      "mm"
-    ]
-   ],
-   "q": "6115 solid colours mdf мдф delux"
-  },
-  {
-   "code": "Decor 002",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/002.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 002. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 002"
     ],
     [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "002"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
+     "decor",
+     "2800 × 144 × 8",
      "mm"
     ]
    ],
-   "q": "decor 002 002 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 003",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/003.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 003. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 003"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "003"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
+   "q": "6115 solid colours mdf мдф delux decor dekor декор рейка",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/6115.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/6115.jpg"
+    }
    ],
-   "q": "decor 003 003 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 012-2",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/012-2.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 012-2. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 012-2"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "012-2"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 012-2 012-2 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 041-6",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/041-6.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 041-6. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 041-6"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "041-6"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 041-6 041-6 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 083-4",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/083-4.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 083-4. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 083-4"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "083-4"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 083-4 083-4 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 093-2",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/093-2.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 093-2. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 093-2"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "093-2"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 093-2 093-2 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 094-2",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/094-2.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 094-2. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 094-2"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "094-2"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 094-2 094-2 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 164",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/164.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 164. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 164"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "164"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 164 164 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 214",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/214.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 214. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 214"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "214"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 214 214 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 297",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/297.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 297. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 297"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "297"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 297 297 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 298",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/298.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 298. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 298"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "298"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 298 298 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 305-4",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/305-4.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 305-4. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 305-4"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "305-4"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 305-4 305-4 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 361-3",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/361-3.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 361-3. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 361-3"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "361-3"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 361-3 361-3 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 361-5",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/361-5.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 361-5. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 361-5"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "361-5"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 361-5 361-5 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 364-2",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/364-2.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 364-2. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 364-2"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "364-2"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 364-2 364-2 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 401",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/401.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 401. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 401"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "401"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 401 401 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 409",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/409.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 409. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 409"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "409"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 409 409 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 463-15",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/463-15.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 463-15. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 463-15"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "463-15"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 463-15 463-15 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 373-6",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/373-6.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 373-6. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 373-6"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "373-6"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 373-6 373-6 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 588",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/588.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 588. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 588"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "588"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 588 588 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 815",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/815.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 815. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 815"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "815"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 815 815 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 542",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/542.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 542. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 542"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "542"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 542 542 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 801",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/801.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 801. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 801"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "801"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 801 801 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 811",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/811.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 811. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 811"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "811"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 811 811 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 903",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/903.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 903. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 903"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "903"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 903 903 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 2873",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/2873.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 2873. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 2873"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "2873"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 2873 2873 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 527",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/527.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 527. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 527"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "527"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 527 527 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 943",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/943.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 943. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 943"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "943"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 943 943 decor dekor декор рейка reyka slat delux"
-  },
-  {
-   "code": "Decor 6115",
-   "cat": "Decor",
-   "sub": "Decor",
-   "photo": "/img/delux/dekor/6115.jpg",
-   "fit": true,
-   "desc": "DELUX decorative slat, 2800 × 144 × 8 mm, with lengthwise grooves, in the colour of panel 6115. Fitted on its own or together with the panels: adds vertical rhythm and depth.",
-   "specs": [
-    [
-     "model",
-     "Decor 6115"
-    ],
-    [
-     "group",
-     "Decor"
-    ],
-    [
-     "fits",
-     "6115"
-    ],
-    [
-     "size",
-     "2800 × 144",
-     "mm"
-    ],
-    [
-     "thick",
-     "8",
-     "mm"
-    ]
-   ],
-   "q": "decor 6115 6115 decor dekor декор рейка reyka slat delux"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/6115.jpg"
   }
- ]
+ ],
+ "kind": "MDF panel"
 }
