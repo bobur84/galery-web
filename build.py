@@ -202,7 +202,7 @@ CATALOGS = [
     # Ламинат ART FLOOR «ёлочкой»: список декоров и фото на сайте (img/artfloor/).
     {"slug": "artfloor", "name": "ART FLOOR", "dir": 1, "search": "bc.search_model",
      "feed": "/img/artfloor/catalog.{lang}.json",
-     "stats": [("all", "bc.s_decors"), ("=600 × 100 {{unit.mm}}", "bc.s_board"), ("=12 {{unit.mm}}", "bc.s_thick")]},
+     "stats": [("all", "bc.s_decors"), ("groups", "bc.s_colls"), ("=7 · 12 {{unit.mm}}", "bc.s_thick")]},
     # МДФ-панели DELUX: так же, список декоров и фото на сайте (img/delux/).
     {"slug": "delux", "name": "DELUX", "dir": 2, "search": "bc.search_model",
      "feed": "/img/delux/catalog.{lang}.json",
