@@ -49,7 +49,8 @@
      "ph": "/img/delux/dekor/002.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/002.jpg"
   },
   {
    "code": "003",
@@ -94,7 +95,8 @@
      "ph": "/img/delux/dekor/003.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/003.jpg"
   },
   {
    "code": "012-2",
@@ -139,7 +141,8 @@
      "ph": "/img/delux/dekor/012-2.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/012-2.jpg"
   },
   {
    "code": "041-6",
@@ -184,7 +187,8 @@
      "ph": "/img/delux/dekor/041-6.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/041-6.jpg"
   },
   {
    "code": "083-4",
@@ -229,7 +233,8 @@
      "ph": "/img/delux/dekor/083-4.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/083-4.jpg"
   },
   {
    "code": "093-2",
@@ -274,7 +279,8 @@
      "ph": "/img/delux/dekor/093-2.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/093-2.jpg"
   },
   {
    "code": "094-2",
@@ -319,7 +325,8 @@
      "ph": "/img/delux/dekor/094-2.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/094-2.jpg"
   },
   {
    "code": "164",
@@ -364,7 +371,8 @@
      "ph": "/img/delux/dekor/164.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/164.jpg"
   },
   {
    "code": "214",
@@ -409,7 +417,8 @@
      "ph": "/img/delux/dekor/214.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/214.jpg"
   },
   {
    "code": "297",
@@ -454,7 +463,8 @@
      "ph": "/img/delux/dekor/297.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/297.jpg"
   },
   {
    "code": "298",
@@ -499,7 +509,8 @@
      "ph": "/img/delux/dekor/298.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/298.jpg"
   },
   {
    "code": "305-4",
@@ -544,7 +555,8 @@
      "ph": "/img/delux/dekor/305-4.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/305-4.jpg"
   },
   {
    "code": "361-3",
@@ -589,7 +601,8 @@
      "ph": "/img/delux/dekor/361-3.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/361-3.jpg"
   },
   {
    "code": "361-5",
@@ -634,7 +647,8 @@
      "ph": "/img/delux/dekor/361-5.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/361-5.jpg"
   },
   {
    "code": "364-2",
@@ -679,7 +693,8 @@
      "ph": "/img/delux/dekor/364-2.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/364-2.jpg"
   },
   {
    "code": "401",
@@ -724,7 +739,8 @@
      "ph": "/img/delux/dekor/401.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/401.jpg"
   },
   {
    "code": "409",
@@ -769,7 +785,8 @@
      "ph": "/img/delux/dekor/409.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/409.jpg"
   },
   {
    "code": "463-15",
@@ -814,7 +831,8 @@
      "ph": "/img/delux/dekor/463-15.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/463-15.jpg"
   },
   {
    "code": "373-6",
@@ -859,7 +877,8 @@
      "ph": "/img/delux/dekor/373-6.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/373-6.jpg"
   },
   {
    "code": "588",
@@ -904,7 +923,8 @@
      "ph": "/img/delux/dekor/588.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/588.jpg"
   },
   {
    "code": "815",
@@ -949,7 +969,8 @@
      "ph": "/img/delux/dekor/815.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/815.jpg"
   },
   {
    "code": "542",
@@ -994,7 +1015,8 @@
      "ph": "/img/delux/dekor/542.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/542.jpg"
   },
   {
    "code": "801",
@@ -1039,7 +1061,8 @@
      "ph": "/img/delux/dekor/801.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/801.jpg"
   },
   {
    "code": "811",
@@ -1084,7 +1107,8 @@
      "ph": "/img/delux/dekor/811.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/811.jpg"
   },
   {
    "code": "903",
@@ -1129,7 +1153,8 @@
      "ph": "/img/delux/dekor/903.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/903.jpg"
   },
   {
    "code": "2873",
@@ -1174,7 +1199,8 @@
      "ph": "/img/delux/dekor/2873.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/2873.jpg"
   },
   {
    "code": "527",
@@ -1219,7 +1245,8 @@
      "ph": "/img/delux/dekor/527.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/527.jpg"
   },
   {
    "code": "943",
@@ -1264,7 +1291,8 @@
      "ph": "/img/delux/dekor/943.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/943.jpg"
   },
   {
    "code": "6115",
@@ -1309,7 +1337,8 @@
      "ph": "/img/delux/dekor/6115.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/delux/room/6115.jpg"
   }
  ],
  "kind": "MDF panel"

@@ -50,7 +50,8 @@
      "ph": "/img/jinhao/dekor/001.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/001.jpg"
   },
   {
    "code": "FG11",
@@ -95,7 +96,8 @@
      "ph": "/img/jinhao/dekor/fg11.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/fg11.jpg"
   },
   {
    "code": "FG-38",
@@ -140,7 +142,8 @@
      "ph": "/img/jinhao/dekor/fg-38.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/fg-38.jpg"
   },
   {
    "code": "61F",
@@ -185,7 +188,8 @@
      "ph": "/img/jinhao/dekor/61f.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/61f.jpg"
   },
   {
    "code": "701",
@@ -230,7 +234,8 @@
      "ph": "/img/jinhao/dekor/701.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/701.jpg"
   },
   {
    "code": "630",
@@ -275,7 +280,8 @@
      "ph": "/img/jinhao/dekor/630.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/630.jpg"
   },
   {
    "code": "FG-17",
@@ -320,7 +326,8 @@
      "ph": "/img/jinhao/dekor/fg-17.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/fg-17.jpg"
   },
   {
    "code": "555",
@@ -365,7 +372,8 @@
      "ph": "/img/jinhao/dekor/555.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/555.jpg"
   },
   {
    "code": "M18",
@@ -410,7 +418,8 @@
      "ph": "/img/jinhao/dekor/m18.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/m18.jpg"
   },
   {
    "code": "FG-27",
@@ -455,7 +464,8 @@
      "ph": "/img/jinhao/dekor/fg-27.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/fg-27.jpg"
   },
   {
    "code": "108",
@@ -500,7 +510,8 @@
      "ph": "/img/jinhao/dekor/108.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/108.jpg"
   },
   {
    "code": "105 R-L",
@@ -545,7 +556,8 @@
      "ph": "/img/jinhao/dekor/105.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/105-r-l.jpg"
   },
   {
    "code": "106 R-L",
@@ -590,7 +602,8 @@
      "ph": "/img/jinhao/dekor/106.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/106-r-l.jpg"
   },
   {
    "code": "107 R-L",
@@ -635,7 +648,8 @@
      "ph": "/img/jinhao/dekor/107.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/107-r-l.jpg"
   },
   {
    "code": "109 R-L",
@@ -680,7 +694,8 @@
      "ph": "/img/jinhao/dekor/109.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/109-r-l.jpg"
   },
   {
    "code": "104 Herringbone",
@@ -725,7 +740,8 @@
      "ph": "/img/jinhao/dekor/104.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/104-herringbone.jpg"
   },
   {
    "code": "105 Herringbone",
@@ -770,7 +786,8 @@
      "ph": "/img/jinhao/dekor/105.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/105-herringbone.jpg"
   },
   {
    "code": "106 Herringbone",
@@ -815,7 +832,8 @@
      "ph": "/img/jinhao/dekor/106.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/106-herringbone.jpg"
   },
   {
    "code": "109 Herringbone",
@@ -860,7 +878,8 @@
      "ph": "/img/jinhao/dekor/109.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/109-herringbone.jpg"
   },
   {
    "code": "104",
@@ -905,7 +924,8 @@
      "ph": "/img/jinhao/dekor/104.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/104.jpg"
   },
   {
    "code": "105",
@@ -950,7 +970,8 @@
      "ph": "/img/jinhao/dekor/105.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/105.jpg"
   },
   {
    "code": "106",
@@ -995,7 +1016,8 @@
      "ph": "/img/jinhao/dekor/106.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/106.jpg"
   },
   {
    "code": "109",
@@ -1040,7 +1062,8 @@
      "ph": "/img/jinhao/dekor/109.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/109.jpg"
   },
   {
    "code": "104 R-L",
@@ -1085,7 +1108,8 @@
      "ph": "/img/jinhao/dekor/104.jpg"
     }
    ],
-   "opt_label": "o_view"
+   "opt_label": "o_view",
+   "room": "/img/jinhao/room/104-r-l.jpg"
   },
   {
    "code": "604 (A-B)",
@@ -1114,7 +1138,8 @@
      "mm"
     ]
    ],
-   "q": "604 (a-b) marmar naqshli "
+   "q": "604 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/604-a-b.jpg"
   },
   {
    "code": "626 (A-B)",
@@ -1143,7 +1168,8 @@
      "mm"
     ]
    ],
-   "q": "626 (a-b) marmar naqshli "
+   "q": "626 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/626-a-b.jpg"
   },
   {
    "code": "633 (A-B)",
@@ -1172,7 +1198,8 @@
      "mm"
     ]
    ],
-   "q": "633 (a-b) marmar naqshli "
+   "q": "633 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/633-a-b.jpg"
   },
   {
    "code": "630 (A-B)",
@@ -1201,7 +1228,8 @@
      "mm"
     ]
    ],
-   "q": "630 (a-b) marmar naqshli "
+   "q": "630 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/630-a-b.jpg"
   },
   {
    "code": "615 (A-B)",
@@ -1230,7 +1258,8 @@
      "mm"
     ]
    ],
-   "q": "615 (a-b) marmar naqshli "
+   "q": "615 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/615-a-b.jpg"
   },
   {
    "code": "630 (A-B)",
@@ -1259,7 +1288,8 @@
      "mm"
     ]
    ],
-   "q": "630 (a-b) marmar naqshli "
+   "q": "630 (a-b) marmar naqshli ",
+   "room": "/img/jinhao/room/630-a-b-2.jpg"
   }
  ],
  "n_vars": 30,

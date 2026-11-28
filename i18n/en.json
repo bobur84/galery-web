@@ -260,5 +260,6 @@
   "bc.f_fits": "Matches panels",
   "bc.o_color": "Colour",
   "bc.o_type": "Version",
-  "bc.o_view": "Photo"
+  "bc.o_view": "Photo",
+  "bc.room": "In the interior"
 }

@@ -96,8 +96,11 @@
     showPhoto(it.full || it.photo, it.code, it.fit);
     opts(it);
     var md = $('m-draw');
-    md.hidden = !it.draw;
-    md.innerHTML = it.draw ? '<img src="' + esc(it.draw) + '" alt=""><span>' + esc(L.draw) + '</span>' : '';
+    // под фото товара — чертёж (NMC) или фото интерьера с этим декором (room)
+    md.hidden = !(it.draw || it.room);
+    md.classList.toggle('bc-room', !it.draw && !!it.room);
+    md.innerHTML = it.draw ? '<img src="' + esc(it.draw) + '" alt=""><span>' + esc(L.draw) + '</span>'
+                 : it.room ? '<img src="' + esc(it.room) + '" alt="" loading="lazy"><span>' + esc(L.room) + '</span>' : '';
     $('m-tbl').innerHTML = (it.specs || []).map(function(r){
       var v = r[0] === 'stock' ? stockTxt(r[1], true)
             : (typeof r[1] === 'string' && r[1].charAt(0) === '@') ? (L['v_' + r[1].slice(1)] || r[1]) : tr(r[1]) + unit(r[2]);

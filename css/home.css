@@ -619,6 +619,11 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 /* длинный список позиций (TIM) не растягивает фото: колонка с фото стоит на месте */
 .bc .bk-pics{position:sticky;top:0;align-self:start;height:min(92vh,640px)}
 .bc .bk-pic-draw img{max-width:60%;max-height:200px;object-fit:contain}
+/* фото интерьера под листом: на всю ширину, обрезка по центру */
+.bc .bk-pics:has(.bc-room:not([hidden])){grid-template-rows:1fr 1.1fr;height:min(92vh,830px)}
+.bc .bk-pic-draw.bc-room{border-top:0;overflow:hidden;min-height:300px}
+.bc .bk-pic-draw.bc-room img{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+.bc .bk-pic-draw.bc-room>span{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.45)}
 .bc .bk-det p.d[hidden],.bc .bk-tbl[hidden],.bc #m-url[hidden]{display:none}
 .bc-vt{width:100%;border-collapse:collapse;font-size:13.5px;margin:-8px 0 22px}
 .bc-vt th{font-weight:400;color:var(--muted);text-align:left;padding:8px 0;border-bottom:1px solid var(--ink);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
