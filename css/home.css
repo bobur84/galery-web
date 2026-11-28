@@ -14,6 +14,9 @@
    Файл урезан до латиницы, кириллицы и узбекских букв. Вернуть прежний вид — убрать
    этот блок и "Playfair Display" из --serif. */
 @font-face{font-family:"Playfair Display";src:url("fonts/PlayfairDisplay-Regular.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}
+/* У Playfair цифры по умолчанию «старого стиля» (2 и 0 маленькие, 3 и 5 уходят вниз) —
+   в кодах моделей (H-2, L3, H1105) это выглядит криво. Везде включаем ровные цифры одной высоты. */
+html{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 
 :root{
   --bg:#fffbf7;           /* кремовый фон */
