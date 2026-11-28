@@ -662,9 +662,14 @@
    "code": "L10",
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 ta rang",
-   "photo": "/img/unicadoors/l10.jpg",
+   "photo": "/img/unicadoors/l10-satin-seryy.jpg",
    "fit": "w",
    "opts": [
+    {
+     "t": "Kulrang satin",
+     "ph": "/img/unicadoors/l10-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
     {
      "t": "Asosiy variant",
      "ph": "/img/unicadoors/l10.jpg"
@@ -673,11 +678,6 @@
      "t": "Oq satin",
      "ph": "/img/unicadoors/l10-satin-belyy.jpg",
      "c": "#ffffff"
-    },
-    {
-     "t": "Kulrang satin",
-     "ph": "/img/unicadoors/l10-satin-seryy.jpg",
-     "c": "#dddcd8"
     },
     {
      "t": "Oq melinga",

@@ -662,9 +662,14 @@
    "code": "L10",
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 colours",
-   "photo": "/img/unicadoors/l10.jpg",
+   "photo": "/img/unicadoors/l10-satin-seryy.jpg",
    "fit": "w",
    "opts": [
+    {
+     "t": "Grey satin",
+     "ph": "/img/unicadoors/l10-satin-seryy.jpg",
+     "c": "#dddcd8"
+    },
     {
      "t": "Main version",
      "ph": "/img/unicadoors/l10.jpg"
@@ -673,11 +678,6 @@
      "t": "White satin",
      "ph": "/img/unicadoors/l10-satin-belyy.jpg",
      "c": "#ffffff"
-    },
-    {
-     "t": "Grey satin",
-     "ph": "/img/unicadoors/l10-satin-seryy.jpg",
-     "c": "#dddcd8"
     },
     {
      "t": "White melinga",
