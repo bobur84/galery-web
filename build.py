@@ -172,7 +172,7 @@ def profile_svg(cat):
 # в i18n. Бренд с адресом ведёт на свой каталог; без адреса — просто название.
 DIRECTIONS = [
     {"slug": "plintusy",   "key": "c1", "brands": [
-        ("IDEAL", None), ("NMC", "nmc"), ("PRIME DECOR", "primedecor"),
+        ("IDEAL", "ideal"), ("NMC", "nmc"), ("PRIME DECOR", "primedecor"),
         ("TRIMLINE", "trimline"), ("MARBET", "marbet")]},
     {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", "artfloor")]},
     {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("{{bc.bambuk_name}}", "bambuk")]},
@@ -203,6 +203,11 @@ CATALOGS = [
      "stats": [("all", "bc.s_types"), ("vars", "bc.s_sizes"), ("=PN20·PN25", "bc.s_pn")]},
     {"slug": "tim", "name": "TIM", "dir": 3, "search": "bc.search_type",
      "stats": [("all", "bc.s_cats"), ("vars_in", "bc.s_items_in"), ("=TIM", "bc.s_eng")]},
+    # Плинтусы, пороги, углы и гофра IDEAL (и Деконика): список и фото с ideal.ru / deconika.ru
+    # лежат на сайте (img/ideal/), цвета каждой модели — кружки в окне товара.
+    {"slug": "ideal", "name": "IDEAL", "dir": 0, "search": "bc.search_model",
+     "feed": "/img/ideal/catalog.{lang}.json",
+     "stats": [("all", "bc.s_models"), ("vars", "bc.s_colors"), ("groups", "bc.s_colls_c")]},
     # Бамбуковые панели: своего каталога в базе нет — список декоров лежит на сайте
     # (img/bambuk/catalog.<язык>.json, фото там же). feed — откуда скрипт берёт товары.
     {"slug": "bambuk", "name": "{{bc.bambuk_name}}", "dir": 2, "search": "bc.search_model",
@@ -243,7 +248,7 @@ CATALOG_LABELS = {
     "f_code": "bk.f_code", "f_name": "bk.f_name", "f_len": "bk.f_len", "f_stock": "bk.f_stock",
     "f_type": "bc.f_type", "f_size_hw": "bc.f_size_hw", "f_material": "bc.f_material",
     "f_model": "bc.f_model", "f_brand": "bc.f_brand", "f_series": "bc.f_series",
-    "f_sizes_n": "bc.f_sizes_n", "f_group": "bc.f_group",
+    "f_sizes_n": "bc.f_sizes_n", "f_group": "bc.f_group", "f_colors": "bc.f_colors",
     "c_size": "bc.c_size", "c_name": "bc.c_name",
     "f_size": "bk.f_size", "f_thick": "bc.f_thick", "f_decor": "bc.f_decor", "f_fits": "bc.f_fits", "o_color": "bc.o_color", "o_type": "bc.o_type", "o_view": "bc.o_view", "room": "bc.room", "room_hint": "bc.room_hint",
 }

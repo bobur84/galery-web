@@ -1,0 +1,3428 @@
+{
+"brand": "IDEAL",
+"mosaic": false,
+"groups": [
+"Skirting boards",
+"Thresholds",
+"Corner profiles",
+"Corrugated conduits"
+],
+"items": [
+{
+"code": "КЛ55",
+"cat": "Skirting boards",
+"sub": "Classic · 55 mm",
+"photo": "/img/ideal/kl55/00.jpg",
+"fit": "w",
+"desc": "IDEAL Classic 55 mm PVC skirting board with a removable centre strip that hides the fixings. Soft edges seal tightly to wall and floor, with a cable channel inside. 2.2 m long, 46 colours to match laminate and parquet.",
+"specs": [
+[
+"model",
+"КЛ55"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"55",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"46"
+]
+],
+"q": "кл55 кл55 classic · 55 mm ideal идеал classic 001 white 267 white maple 230 iceberg oak 252 white ash 254 light ash 268 grey maple 432 platinum oak 251 ash 262 vermont maple 263 nordic maple 229 latte oak 415 palena oak 215 snow oak 218 european oak 216 safari oak 213 nordic oak 203 bleached oak 211 rustic oak 208 mocha oak 212 light oak 272 golden pine 201 oak 206 cognac oak 217 dark oak 321 padauk 205 cappuccino oak 296 grey walnut 253 grey ash 282 grey rosewood 210 ash grey oak 291 walnut 281 rosewood 341 alder 292 milan walnut 346 mahogany 351 chestnut 303 dark wenge 302 black wenge 187 dark aluminium 186 aluminium 549 light beige loft 547 light grey loft 548 grey loft 024 blue 027 green 007 black",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/kl55/00.jpg",
+"c": "#d4d4d3"
+},
+{
+"t": "267 white maple",
+"ph": "/img/ideal/kl55/01.jpg",
+"c": "#cdcac3"
+},
+{
+"t": "230 iceberg oak",
+"ph": "/img/ideal/kl55/02.jpg",
+"c": "#c7c5bf"
+},
+{
+"t": "252 white ash",
+"ph": "/img/ideal/kl55/03.jpg",
+"c": "#c6c1b9"
+},
+{
+"t": "254 light ash",
+"ph": "/img/ideal/kl55/04.jpg",
+"c": "#c9beb5"
+},
+{
+"t": "268 grey maple",
+"ph": "/img/ideal/kl55/05.jpg",
+"c": "#a4a19b"
+},
+{
+"t": "432 platinum oak",
+"ph": "/img/ideal/kl55/06.jpg",
+"c": "#bebbba"
+},
+{
+"t": "251 Ash",
+"ph": "/img/ideal/kl55/07.jpg",
+"c": "#c0b9b3"
+},
+{
+"t": "262 vermont maple",
+"ph": "/img/ideal/kl55/08.jpg",
+"c": "#d3ccb8"
+},
+{
+"t": "263 nordic maple",
+"ph": "/img/ideal/kl55/09.jpg",
+"c": "#b0a38f"
+},
+{
+"t": "229 latte oak",
+"ph": "/img/ideal/kl55/10.jpg",
+"c": "#b3ac9e"
+},
+{
+"t": "415 palena oak",
+"ph": "/img/ideal/kl55/11.jpg",
+"c": "#aca195"
+},
+{
+"t": "215 snow oak",
+"ph": "/img/ideal/kl55/12.jpg",
+"c": "#a69383"
+},
+{
+"t": "218 european oak",
+"ph": "/img/ideal/kl55/13.jpg",
+"c": "#cdc1a6"
+},
+{
+"t": "216 safari oak",
+"ph": "/img/ideal/kl55/14.jpg",
+"c": "#b29879"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/kl55/15.jpg",
+"c": "#bfb395"
+},
+{
+"t": "203 bleached oak",
+"ph": "/img/ideal/kl55/16.jpg",
+"c": "#a8957e"
+},
+{
+"t": "211 rustic oak",
+"ph": "/img/ideal/kl55/17.jpg",
+"c": "#8a7d6c"
+},
+{
+"t": "208 mocha oak",
+"ph": "/img/ideal/kl55/18.jpg",
+"c": "#988e77"
+},
+{
+"t": "212 light oak",
+"ph": "/img/ideal/kl55/19.jpg",
+"c": "#be9768"
+},
+{
+"t": "272 golden pine",
+"ph": "/img/ideal/kl55/20.jpg",
+"c": "#ad9a79"
+},
+{
+"t": "201 Oak",
+"ph": "/img/ideal/kl55/21.jpg",
+"c": "#c19870"
+},
+{
+"t": "206 cognac oak",
+"ph": "/img/ideal/kl55/22.jpg",
+"c": "#9f8767"
+},
+{
+"t": "217 dark oak",
+"ph": "/img/ideal/kl55/23.jpg",
+"c": "#896545"
+},
+{
+"t": "321 Padauk",
+"ph": "/img/ideal/kl55/24.jpg",
+"c": "#8d7a5f"
+},
+{
+"t": "205 cappuccino oak",
+"ph": "/img/ideal/kl55/25.jpg",
+"c": "#8a8072"
+},
+{
+"t": "296 grey walnut",
+"ph": "/img/ideal/kl55/26.jpg",
+"c": "#7c7871"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/kl55/27.jpg",
+"c": "#acaba5"
+},
+{
+"t": "282 grey rosewood",
+"ph": "/img/ideal/kl55/28.jpg",
+"c": "#908d89"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/kl55/29.jpg",
+"c": "#7f7e76"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/kl55/30.jpg",
+"c": "#6a5641"
+},
+{
+"t": "281 Rosewood",
+"ph": "/img/ideal/kl55/31.jpg",
+"c": "#897358"
+},
+{
+"t": "341 Alder",
+"ph": "/img/ideal/kl55/32.jpg",
+"c": "#7d5842"
+},
+{
+"t": "292 milan walnut",
+"ph": "/img/ideal/kl55/33.jpg",
+"c": "#6b5a4d"
+},
+{
+"t": "346 Mahogany",
+"ph": "/img/ideal/kl55/34.jpg",
+"c": "#2b1812"
+},
+{
+"t": "351 Chestnut",
+"ph": "/img/ideal/kl55/35.jpg",
+"c": "#463629"
+},
+{
+"t": "303 dark wenge",
+"ph": "/img/ideal/kl55/36.jpg",
+"c": "#413c37"
+},
+{
+"t": "302 black wenge",
+"ph": "/img/ideal/kl55/37.jpg",
+"c": "#1e1d1d"
+},
+{
+"t": "187 dark aluminium",
+"ph": "/img/ideal/kl55/38.jpg",
+"c": "#6c6969"
+},
+{
+"t": "186 Aluminium",
+"ph": "/img/ideal/kl55/39.jpg",
+"c": "#b7b5b4"
+},
+{
+"t": "549 light beige loft",
+"ph": "/img/ideal/kl55/40.jpg",
+"c": "#b3a7a0"
+},
+{
+"t": "547 light grey loft",
+"ph": "/img/ideal/kl55/41.jpg",
+"c": "#938d86"
+},
+{
+"t": "548 grey loft",
+"ph": "/img/ideal/kl55/42.jpg",
+"c": "#5e5b5a"
+},
+{
+"t": "024 Blue",
+"ph": "/img/ideal/kl55/43.jpg",
+"c": "#616976"
+},
+{
+"t": "027 Green",
+"ph": "/img/ideal/kl55/44.jpg",
+"c": "#6e7d72"
+},
+{
+"t": "007 Black",
+"ph": "/img/ideal/kl55/45.jpg",
+"c": "#323232"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/kl55.jpg"
+},
+{
+"code": "КЛ70",
+"cat": "Skirting boards",
+"sub": "Classic · 70 mm",
+"photo": "/img/ideal/kl70/00.jpg",
+"fit": "w",
+"desc": "IDEAL Classic 70 mm PVC skirting board with a removable centre strip that hides the fixings. Soft edges seal tightly to wall and floor, with a cable channel inside. 2.2 m long, 36 colours to match laminate and parquet.",
+"specs": [
+[
+"model",
+"КЛ70"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"70",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"36"
+]
+],
+"q": "кл70 кл70 classic · 70 mm ideal идеал classic 001 white 267 white maple 230 iceberg oak 252 white ash 268 grey maple 432 platinum oak 251 ash 262 vermont maple 263 nordic maple 229 latte oak 415 palena oak 218 european oak 213 nordic oak 203 bleached oak 211 rustic oak 208 mocha oak 212 light oak 272 golden pine 201 oak 206 cognac oak 217 dark oak 321 padauk 281 rosewood 341 alder 205 cappuccino oak 292 milan walnut 291 walnut 210 ash grey oak 296 grey walnut 253 grey ash 303 dark wenge 302 black wenge 187 dark aluminium 186 aluminium 549 light beige loft 547 light grey loft",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/kl70/00.jpg",
+"c": "#d1d1d1"
+},
+{
+"t": "267 white maple",
+"ph": "/img/ideal/kl70/01.jpg",
+"c": "#cecac3"
+},
+{
+"t": "230 iceberg oak",
+"ph": "/img/ideal/kl70/02.jpg",
+"c": "#bcb9b3"
+},
+{
+"t": "252 white ash",
+"ph": "/img/ideal/kl70/03.jpg",
+"c": "#c6bfb4"
+},
+{
+"t": "268 grey maple",
+"ph": "/img/ideal/kl70/04.jpg",
+"c": "#aeaba5"
+},
+{
+"t": "432 platinum oak",
+"ph": "/img/ideal/kl70/05.jpg",
+"c": "#c1bebe"
+},
+{
+"t": "251 Ash",
+"ph": "/img/ideal/kl70/06.jpg",
+"c": "#aaa196"
+},
+{
+"t": "262 vermont maple",
+"ph": "/img/ideal/kl70/07.jpg",
+"c": "#beb6a6"
+},
+{
+"t": "263 nordic maple",
+"ph": "/img/ideal/kl70/08.jpg",
+"c": "#b6a382"
+},
+{
+"t": "229 latte oak",
+"ph": "/img/ideal/kl70/09.jpg",
+"c": "#afa896"
+},
+{
+"t": "415 palena oak",
+"ph": "/img/ideal/kl70/10.jpg",
+"c": "#b4a698"
+},
+{
+"t": "218 european oak",
+"ph": "/img/ideal/kl70/11.jpg",
+"c": "#b5a283"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/kl70/12.jpg",
+"c": "#a39375"
+},
+{
+"t": "203 bleached oak",
+"ph": "/img/ideal/kl70/13.jpg",
+"c": "#af8562"
+},
+{
+"t": "211 rustic oak",
+"ph": "/img/ideal/kl70/14.jpg",
+"c": "#9a8b7c"
+},
+{
+"t": "208 mocha oak",
+"ph": "/img/ideal/kl70/15.jpg",
+"c": "#8d7f6a"
+},
+{
+"t": "212 light oak",
+"ph": "/img/ideal/kl70/16.jpg",
+"c": "#c19666"
+},
+{
+"t": "272 golden pine",
+"ph": "/img/ideal/kl70/17.jpg",
+"c": "#a58d6e"
+},
+{
+"t": "201 Oak",
+"ph": "/img/ideal/kl70/18.jpg",
+"c": "#c29f84"
+},
+{
+"t": "206 cognac oak",
+"ph": "/img/ideal/kl70/19.jpg",
+"c": "#a67e4e"
+},
+{
+"t": "217 dark oak",
+"ph": "/img/ideal/kl70/20.jpg",
+"c": "#855f3f"
+},
+{
+"t": "321 Padauk",
+"ph": "/img/ideal/kl70/21.jpg",
+"c": "#8d7760"
+},
+{
+"t": "281 Rosewood",
+"ph": "/img/ideal/kl70/22.jpg",
+"c": "#7d5a42"
+},
+{
+"t": "341 Alder",
+"ph": "/img/ideal/kl70/23.jpg",
+"c": "#82543c"
+},
+{
+"t": "205 cappuccino oak",
+"ph": "/img/ideal/kl70/24.jpg",
+"c": "#846c5a"
+},
+{
+"t": "292 milan walnut",
+"ph": "/img/ideal/kl70/25.jpg",
+"c": "#6b584c"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/kl70/26.jpg",
+"c": "#6f513a"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/kl70/27.jpg",
+"c": "#76746d"
+},
+{
+"t": "296 grey walnut",
+"ph": "/img/ideal/kl70/28.jpg",
+"c": "#8b8781"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/kl70/29.jpg",
+"c": "#9d9a93"
+},
+{
+"t": "303 dark wenge",
+"ph": "/img/ideal/kl70/30.jpg",
+"c": "#413a36"
+},
+{
+"t": "302 black wenge",
+"ph": "/img/ideal/kl70/31.jpg",
+"c": "#3f3e3e"
+},
+{
+"t": "187 dark aluminium",
+"ph": "/img/ideal/kl70/32.jpg",
+"c": "#7d7b7a"
+},
+{
+"t": "186 Aluminium",
+"ph": "/img/ideal/kl70/33.jpg",
+"c": "#bbb9b9"
+},
+{
+"t": "549 light beige loft",
+"ph": "/img/ideal/kl70/34.jpg",
+"c": "#b7ada7"
+},
+{
+"t": "547 light grey loft",
+"ph": "/img/ideal/kl70/35.jpg",
+"c": "#9b9690"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/kl70.jpg"
+},
+{
+"code": "КЛ85",
+"cat": "Skirting boards",
+"sub": "Classic · 85 mm",
+"photo": "/img/ideal/kl85/00.jpg",
+"fit": "w",
+"desc": "IDEAL Classic 85 mm PVC skirting board with a removable centre strip that hides the fixings. Soft edges seal tightly to wall and floor, with a cable channel inside. 2.2 m long, 24 colours to match laminate and parquet.",
+"specs": [
+[
+"model",
+"КЛ85"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"85",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"24"
+]
+],
+"q": "кл85 кл85 classic · 85 mm ideal идеал classic 001 white 267 white maple 230 iceberg oak 252 white ash 268 grey maple 432 platinum oak 251 ash 262 vermont maple 218 european oak 213 nordic oak 203 bleached oak 211 rustic oak 272 golden pine 206 cognac oak 321 padauk 291 walnut 292 milan walnut 253 grey ash 296 grey walnut 210 ash grey oak 303 dark wenge 302 black wenge 186 aluminium 547 light grey loft",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/kl85/00.jpg",
+"c": "#d3d3d3"
+},
+{
+"t": "267 white maple",
+"ph": "/img/ideal/kl85/01.jpg",
+"c": "#bebab4"
+},
+{
+"t": "230 iceberg oak",
+"ph": "/img/ideal/kl85/02.jpg",
+"c": "#aeaba5"
+},
+{
+"t": "252 white ash",
+"ph": "/img/ideal/kl85/03.jpg",
+"c": "#c4c0ba"
+},
+{
+"t": "268 grey maple",
+"ph": "/img/ideal/kl85/04.jpg",
+"c": "#a8a49e"
+},
+{
+"t": "432 platinum oak",
+"ph": "/img/ideal/kl85/05.jpg",
+"c": "#bcbab9"
+},
+{
+"t": "251 Ash",
+"ph": "/img/ideal/kl85/06.jpg",
+"c": "#9d958b"
+},
+{
+"t": "262 vermont maple",
+"ph": "/img/ideal/kl85/07.jpg",
+"c": "#b2a894"
+},
+{
+"t": "218 european oak",
+"ph": "/img/ideal/kl85/08.jpg",
+"c": "#a8967a"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/kl85/09.jpg",
+"c": "#988a6e"
+},
+{
+"t": "203 bleached oak",
+"ph": "/img/ideal/kl85/10.jpg",
+"c": "#aa8b74"
+},
+{
+"t": "211 rustic oak",
+"ph": "/img/ideal/kl85/11.jpg",
+"c": "#938374"
+},
+{
+"t": "272 golden pine",
+"ph": "/img/ideal/kl85/12.jpg",
+"c": "#9a8468"
+},
+{
+"t": "206 cognac oak",
+"ph": "/img/ideal/kl85/13.jpg",
+"c": "#9a774d"
+},
+{
+"t": "321 Padauk",
+"ph": "/img/ideal/kl85/14.jpg",
+"c": "#84715c"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/kl85/15.jpg",
+"c": "#725c4a"
+},
+{
+"t": "292 milan walnut",
+"ph": "/img/ideal/kl85/16.jpg",
+"c": "#67564b"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/kl85/17.jpg",
+"c": "#929089"
+},
+{
+"t": "296 grey walnut",
+"ph": "/img/ideal/kl85/18.jpg",
+"c": "#837f79"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/kl85/19.jpg",
+"c": "#6f6d67"
+},
+{
+"t": "303 dark wenge",
+"ph": "/img/ideal/kl85/20.jpg",
+"c": "#413b37"
+},
+{
+"t": "302 black wenge",
+"ph": "/img/ideal/kl85/21.jpg",
+"c": "#3c3b3b"
+},
+{
+"t": "186 Aluminium",
+"ph": "/img/ideal/kl85/22.jpg",
+"c": "#b5b4b3"
+},
+{
+"t": "547 light grey loft",
+"ph": "/img/ideal/kl85/23.jpg",
+"c": "#948f88"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/kl85.jpg"
+},
+{
+"code": "Д70",
+"cat": "Skirting boards",
+"sub": "Deconika · 70 mm",
+"photo": "/img/ideal/d70/00.jpg",
+"fit": "w",
+"desc": "Deconika 70 mm PVC skirting board with a solid face: it clips onto a mounting strip, so no fixings are visible. Wear- and fade-resistant coating, soft edges, cable channel. 2.2 m long, 32 colours.",
+"specs": [
+[
+"model",
+"Д70"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"70",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"32"
+]
+],
+"q": "д70 d70 deconika · 70 mm ideal идеал deconika 001-0 white gloss 001 white 033 cream white 002 light grey 186 aluminium 187 dark aluminium 548 grey loft 547 light grey loft 253 grey ash 418 pearl oak 265 patina maple 255 bianco ash 274 nordic pine 229 latte oak 294 antique walnut 263 nordic maple 296 grey walnut 210 ash grey oak 215 snow oak 205 cappuccino oak 228 classic oak 212 light oak 213 nordic oak 549 light beige loft 432 platinum oak 221 amber oak 211 rustic oak 291 walnut 301 wenge 352 grey chestnut 303 dark wenge 007 black",
+"opts": [
+{
+"t": "001-0 White Gloss",
+"ph": "/img/ideal/d70/00.jpg",
+"c": "#ebebeb"
+},
+{
+"t": "001 White",
+"ph": "/img/ideal/d70/01.jpg",
+"c": "#e8e8e8"
+},
+{
+"t": "033 Cream white",
+"ph": "/img/ideal/d70/02.jpg",
+"c": "#e3e1d6"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/d70/03.jpg",
+"c": "#b4b5b2"
+},
+{
+"t": "186 Aluminium",
+"ph": "/img/ideal/d70/04.jpg",
+"c": "#c1bfbe"
+},
+{
+"t": "187 dark aluminium",
+"ph": "/img/ideal/d70/05.jpg",
+"c": "#767473"
+},
+{
+"t": "548 grey loft",
+"ph": "/img/ideal/d70/06.jpg",
+"c": "#696665"
+},
+{
+"t": "547 light grey loft",
+"ph": "/img/ideal/d70/07.jpg",
+"c": "#9b958d"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/d70/08.jpg",
+"c": "#c8c2bb"
+},
+{
+"t": "418 pearl oak",
+"ph": "/img/ideal/d70/09.jpg",
+"c": "#d5cdbf"
+},
+{
+"t": "265 patina maple",
+"ph": "/img/ideal/d70/10.jpg",
+"c": "#dcd5d0"
+},
+{
+"t": "255 bianco ash",
+"ph": "/img/ideal/d70/11.jpg",
+"c": "#dad0c7"
+},
+{
+"t": "274 nordic pine",
+"ph": "/img/ideal/d70/12.jpg",
+"c": "#cfc1b4"
+},
+{
+"t": "229 latte oak",
+"ph": "/img/ideal/d70/13.jpg",
+"c": "#c3b3a4"
+},
+{
+"t": "294 antique walnut",
+"ph": "/img/ideal/d70/14.jpg",
+"c": "#bcb1a4"
+},
+{
+"t": "263 nordic maple",
+"ph": "/img/ideal/d70/15.jpg",
+"c": "#ada299"
+},
+{
+"t": "296 grey walnut",
+"ph": "/img/ideal/d70/16.jpg",
+"c": "#988a84"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/d70/17.jpg",
+"c": "#827b75"
+},
+{
+"t": "215 snow oak",
+"ph": "/img/ideal/d70/18.jpg",
+"c": "#a5978a"
+},
+{
+"t": "205 cappuccino oak",
+"ph": "/img/ideal/d70/19.jpg",
+"c": "#917e6d"
+},
+{
+"t": "228 classic oak",
+"ph": "/img/ideal/d70/20.jpg",
+"c": "#ac947b"
+},
+{
+"t": "212 light oak",
+"ph": "/img/ideal/d70/21.jpg",
+"c": "#bda38a"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/d70/22.jpg",
+"c": "#bba78c"
+},
+{
+"t": "549 light beige loft",
+"ph": "/img/ideal/d70/23.jpg",
+"c": "#bcb1aa"
+},
+{
+"t": "432 platinum oak",
+"ph": "/img/ideal/d70/24.jpg",
+"c": "#bbbab8"
+},
+{
+"t": "221 amber oak",
+"ph": "/img/ideal/d70/25.jpg",
+"c": "#a78565"
+},
+{
+"t": "211 rustic oak",
+"ph": "/img/ideal/d70/26.jpg",
+"c": "#987c65"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/d70/27.jpg",
+"c": "#705647"
+},
+{
+"t": "301 Wenge",
+"ph": "/img/ideal/d70/28.jpg",
+"c": "#44352c"
+},
+{
+"t": "352 grey chestnut",
+"ph": "/img/ideal/d70/29.jpg",
+"c": "#564f4b"
+},
+{
+"t": "303 dark wenge",
+"ph": "/img/ideal/d70/30.jpg",
+"c": "#1d1514"
+},
+{
+"t": "007 Black",
+"ph": "/img/ideal/d70/31.jpg",
+"c": "#131313"
+}
+],
+"opt_label": "o_color"
+},
+{
+"code": "Д85",
+"cat": "Skirting boards",
+"sub": "Deconika · 85 mm",
+"photo": "/img/ideal/d85/00.jpg",
+"fit": "w",
+"desc": "Deconika 85 mm PVC skirting board with a solid face: it clips onto a mounting strip, so no fixings are visible. Wear- and fade-resistant coating, soft edges, cable channel. 2.2 m long, 28 colours.",
+"specs": [
+[
+"model",
+"Д85"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"85",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"28"
+]
+],
+"q": "д85 d85 deconika · 85 mm ideal идеал deconika 001-0 white gloss 001 white 033 cream white 002 light grey 253 grey ash 418 pearl oak 265 patina maple 255 bianco ash 274 nordic pine 229 latte oak 294 antique walnut 263 nordic maple 296 grey walnut 210 ash grey oak 215 snow oak 205 cappuccino oak 228 classic oak 547 light grey loft 432 platinum oak 212 light oak 213 nordic oak 221 amber oak 211 rustic oak 291 walnut 301 wenge 352 grey chestnut 303 dark wenge 007 black",
+"opts": [
+{
+"t": "001-0 White Gloss",
+"ph": "/img/ideal/d85/00.jpg",
+"c": "#eaeaea"
+},
+{
+"t": "001 White",
+"ph": "/img/ideal/d85/01.jpg",
+"c": "#e7e7e7"
+},
+{
+"t": "033 Cream white",
+"ph": "/img/ideal/d85/02.jpg",
+"c": "#e2dfd5"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/d85/03.jpg",
+"c": "#b0b1af"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/d85/04.jpg",
+"c": "#c6bfb8"
+},
+{
+"t": "418 pearl oak",
+"ph": "/img/ideal/d85/05.jpg",
+"c": "#d2cabc"
+},
+{
+"t": "265 patina maple",
+"ph": "/img/ideal/d85/06.jpg",
+"c": "#dad3ce"
+},
+{
+"t": "255 bianco ash",
+"ph": "/img/ideal/d85/07.jpg",
+"c": "#d7cec4"
+},
+{
+"t": "274 nordic pine",
+"ph": "/img/ideal/d85/08.jpg",
+"c": "#ccbeb1"
+},
+{
+"t": "229 latte oak",
+"ph": "/img/ideal/d85/09.jpg",
+"c": "#c0afa0"
+},
+{
+"t": "294 antique walnut",
+"ph": "/img/ideal/d85/10.jpg",
+"c": "#b9aea1"
+},
+{
+"t": "263 nordic maple",
+"ph": "/img/ideal/d85/11.jpg",
+"c": "#a99e95"
+},
+{
+"t": "296 grey walnut",
+"ph": "/img/ideal/d85/12.jpg",
+"c": "#948680"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/d85/13.jpg",
+"c": "#7e7771"
+},
+{
+"t": "215 snow oak",
+"ph": "/img/ideal/d85/14.jpg",
+"c": "#a29285"
+},
+{
+"t": "205 cappuccino oak",
+"ph": "/img/ideal/d85/15.jpg",
+"c": "#8c7968"
+},
+{
+"t": "228 classic oak",
+"ph": "/img/ideal/d85/16.jpg",
+"c": "#a89077"
+},
+{
+"t": "547 light grey loft",
+"ph": "/img/ideal/d85/17.jpg",
+"c": "#979089"
+},
+{
+"t": "432 platinum oak",
+"ph": "/img/ideal/d85/18.jpg",
+"c": "#b8b7b5"
+},
+{
+"t": "212 light oak",
+"ph": "/img/ideal/d85/19.jpg",
+"c": "#b99e85"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/d85/20.jpg",
+"c": "#b8a388"
+},
+{
+"t": "221 amber oak",
+"ph": "/img/ideal/d85/21.jpg",
+"c": "#a48161"
+},
+{
+"t": "211 rustic oak",
+"ph": "/img/ideal/d85/22.jpg",
+"c": "#947860"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/d85/23.jpg",
+"c": "#6b5142"
+},
+{
+"t": "301 Wenge",
+"ph": "/img/ideal/d85/24.jpg",
+"c": "#3f3128"
+},
+{
+"t": "352 grey chestnut",
+"ph": "/img/ideal/d85/25.jpg",
+"c": "#514a46"
+},
+{
+"t": "303 dark wenge",
+"ph": "/img/ideal/d85/26.jpg",
+"c": "#1a1312"
+},
+{
+"t": "007 Black",
+"ph": "/img/ideal/d85/27.jpg",
+"c": "#0e0e0e"
+}
+],
+"opt_label": "o_color"
+},
+{
+"code": "Д100",
+"cat": "Skirting boards",
+"sub": "Deconika · 100 mm",
+"photo": "/img/ideal/d100/00.jpg",
+"fit": "w",
+"desc": "Deconika 100 mm PVC skirting board with a solid face: it clips onto a mounting strip, so no fixings are visible. Wear- and fade-resistant coating, soft edges, cable channel. 2.2 m long, 12 colours.",
+"specs": [
+[
+"model",
+"Д100"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"100",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"12"
+]
+],
+"q": "д100 d100 deconika · 100 mm ideal идеал deconika 001-0 white gloss 001 white 033 cream white 002 light grey 253 grey ash 265 patina maple 255 bianco ash 294 antique walnut 213 nordic oak 211 rustic oak 291 walnut 303 dark wenge",
+"opts": [
+{
+"t": "001-0 White Gloss",
+"ph": "/img/ideal/d100/00.jpg",
+"c": "#e8e8e8"
+},
+{
+"t": "001 White",
+"ph": "/img/ideal/d100/01.jpg",
+"c": "#e3e3e3"
+},
+{
+"t": "033 Cream white",
+"ph": "/img/ideal/d100/02.jpg",
+"c": "#dedbd1"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/d100/03.jpg",
+"c": "#adaeab"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/d100/04.jpg",
+"c": "#c3bcb5"
+},
+{
+"t": "265 patina maple",
+"ph": "/img/ideal/d100/05.jpg",
+"c": "#d6cfca"
+},
+{
+"t": "255 bianco ash",
+"ph": "/img/ideal/d100/06.jpg",
+"c": "#d4cac1"
+},
+{
+"t": "294 antique walnut",
+"ph": "/img/ideal/d100/07.jpg",
+"c": "#b5aa9d"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/d100/08.jpg",
+"c": "#b4a084"
+},
+{
+"t": "211 rustic oak",
+"ph": "/img/ideal/d100/09.jpg",
+"c": "#91745d"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/d100/10.jpg",
+"c": "#674e40"
+},
+{
+"t": "303 dark wenge",
+"ph": "/img/ideal/d100/11.jpg",
+"c": "#181110"
+}
+],
+"opt_label": "o_color"
+},
+{
+"code": "ИД-ПФ80",
+"cat": "Skirting boards",
+"sub": "Dura shaped · 80 mm",
+"photo": "/img/ideal/id80/00.jpg",
+"fit": "w",
+"desc": "IDEAL Dura 80 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. 2.2 m long, colours: 6. 80 mm comes in shaped, rounded and square profiles; 100 mm in shaped and square.",
+"specs": [
+[
+"model",
+"ИД-ПФ80"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"80",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"6"
+]
+],
+"q": "ид-пф80 иd-пф80 dura shaped · 80 mm ideal идеал dura shaped 001 white 037 milk white 033 cream white 002 light grey 036 platinum grey 093 graphite",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/id80/00.jpg",
+"c": "#e3e3e3"
+},
+{
+"t": "037 Milk white",
+"ph": "/img/ideal/id80/01.jpg",
+"c": "#ebe9e5"
+},
+{
+"t": "033 Cream white",
+"ph": "/img/ideal/id80/02.jpg",
+"c": "#e7e0d8"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/id80/03.jpg",
+"c": "#bcbab9"
+},
+{
+"t": "036 Platinum grey",
+"ph": "/img/ideal/id80/04.jpg",
+"c": "#867e77"
+},
+{
+"t": "093 Graphite",
+"ph": "/img/ideal/id80/05.jpg",
+"c": "#4c4c4c"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/id80.jpg"
+},
+{
+"code": "ИД-ПО80",
+"cat": "Skirting boards",
+"sub": "Dura rounded · 80 mm",
+"photo": "/img/ideal/id80/06.jpg",
+"fit": "w",
+"desc": "IDEAL Dura 80 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. 2.2 m long, colours: 6. 80 mm comes in shaped, rounded and square profiles; 100 mm in shaped and square.",
+"specs": [
+[
+"model",
+"ИД-ПО80"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"80",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"6"
+]
+],
+"q": "ид-по80 иd-по80 dura rounded · 80 mm ideal идеал dura rounded 001 white 037 milk white 033 cream white 002 light grey 036 platinum grey 093 graphite",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/id80/06.jpg",
+"c": "#e3e3e3"
+},
+{
+"t": "037 Milk white",
+"ph": "/img/ideal/id80/07.jpg",
+"c": "#ebe9e5"
+},
+{
+"t": "033 Cream white",
+"ph": "/img/ideal/id80/08.jpg",
+"c": "#e6dfd6"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/id80/09.jpg",
+"c": "#bab9b8"
+},
+{
+"t": "036 Platinum grey",
+"ph": "/img/ideal/id80/10.jpg",
+"c": "#857d76"
+},
+{
+"t": "093 Graphite",
+"ph": "/img/ideal/id80/11.jpg",
+"c": "#4b4b4b"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/id80b.jpg"
+},
+{
+"code": "ИД-ПП80",
+"cat": "Skirting boards",
+"sub": "Dura square · 80 mm",
+"photo": "/img/ideal/id80/12.jpg",
+"fit": "w",
+"desc": "IDEAL Dura 80 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. 2.2 m long, colours: 6. 80 mm comes in shaped, rounded and square profiles; 100 mm in shaped and square.",
+"specs": [
+[
+"model",
+"ИД-ПП80"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"80",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"6"
+]
+],
+"q": "ид-пп80 иd-пп80 dura square · 80 mm ideal идеал dura square 001 white 037 milk white 033 cream white 002 light grey 036 platinum grey 093 graphite",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/id80/12.jpg",
+"c": "#e3e3e3"
+},
+{
+"t": "037 Milk white",
+"ph": "/img/ideal/id80/13.jpg",
+"c": "#ebe9e5"
+},
+{
+"t": "033 Cream white",
+"ph": "/img/ideal/id80/14.jpg",
+"c": "#e6dfd6"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/id80/15.jpg",
+"c": "#b8b7b6"
+},
+{
+"t": "036 Platinum grey",
+"ph": "/img/ideal/id80/16.jpg",
+"c": "#847c74"
+},
+{
+"t": "093 Graphite",
+"ph": "/img/ideal/id80/17.jpg",
+"c": "#4a4a4a"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/id80c.jpg"
+},
+{
+"code": "ИД-ПФ100",
+"cat": "Skirting boards",
+"sub": "Dura shaped · 100 mm",
+"photo": "/img/ideal/id100/00.jpg",
+"fit": "w",
+"desc": "IDEAL Dura 100 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. 2.2 m long, colours: 1. 80 mm comes in shaped, rounded and square profiles; 100 mm in shaped and square.",
+"specs": [
+[
+"model",
+"ИД-ПФ100"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"100",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"1"
+]
+],
+"q": "ид-пф100 иd-пф100 dura shaped · 100 mm ideal идеал dura shaped 001 white",
+"draw": "/img/ideal/draw/id100.jpg"
+},
+{
+"code": "ИД-ПП100",
+"cat": "Skirting boards",
+"sub": "Dura square · 100 mm",
+"photo": "/img/ideal/id100/01.jpg",
+"fit": "w",
+"desc": "IDEAL Dura 100 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. 2.2 m long, colours: 1. 80 mm comes in shaped, rounded and square profiles; 100 mm in shaped and square.",
+"specs": [
+[
+"model",
+"ИД-ПП100"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"100",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"1"
+]
+],
+"q": "ид-пп100 иd-пп100 dura square · 100 mm ideal идеал dura square 001 white",
+"draw": "/img/ideal/draw/id100b.jpg"
+},
+{
+"code": "СТ80",
+"cat": "Skirting boards",
+"sub": "Standard · 80 mm",
+"photo": "/img/ideal/st80/00.jpg",
+"fit": "w",
+"desc": "IDEAL Standard 80 mm skirting board: mounting profile plus a wood-textured face, soft edges and a cable channel. 2.2 m long, 12 colours.",
+"specs": [
+[
+"model",
+"СТ80"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"80",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"12"
+]
+],
+"q": "ст80 ст80 standard · 80 mm ideal идеал standard 252 white ash 206 cognac oak 210 ash grey oak 211 rustic oak 212 light oak 213 nordic oak 229 latte oak 253 grey ash 291 walnut 303 dark wenge 341 alder 547 light grey loft",
+"opts": [
+{
+"t": "252 white ash",
+"ph": "/img/ideal/st80/00.jpg",
+"c": "#c1bcb4"
+},
+{
+"t": "206 cognac oak",
+"ph": "/img/ideal/st80/01.jpg",
+"c": "#937253"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/st80/02.jpg",
+"c": "#7a7673"
+},
+{
+"t": "211 rustic oak",
+"ph": "/img/ideal/st80/03.jpg",
+"c": "#9c8978"
+},
+{
+"t": "212 light oak",
+"ph": "/img/ideal/st80/04.jpg",
+"c": "#ae937b"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/st80/05.jpg",
+"c": "#ae9a80"
+},
+{
+"t": "229 latte oak",
+"ph": "/img/ideal/st80/06.jpg",
+"c": "#a49888"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/st80/07.jpg",
+"c": "#b9b2ab"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/st80/08.jpg",
+"c": "#674e3d"
+},
+{
+"t": "303 dark wenge",
+"ph": "/img/ideal/st80/09.jpg",
+"c": "#272523"
+},
+{
+"t": "341 Alder",
+"ph": "/img/ideal/st80/10.jpg",
+"c": "#784d3a"
+},
+{
+"t": "547 light grey loft",
+"ph": "/img/ideal/st80/11.jpg",
+"c": "#8c8780"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/st80.jpg"
+},
+{
+"code": "ПМК42",
+"cat": "Thresholds",
+"sub": "Threshold with mounting channel · 42 mm",
+"photo": "/img/ideal/pmk42/00.jpg",
+"fit": "w",
+"desc": "IDEAL 42 mm threshold with a mounting channel for concealed fixing. Joins level floors — carpet, parquet, laminate, linoleum, tile. 0.9 or 1.6 m long, 24 colours.",
+"specs": [
+[
+"model",
+"ПМК42"
+],
+[
+"group",
+"Thresholds"
+],
+[
+"height",
+"42",
+"mm"
+],
+[
+"len",
+"900 / 1600",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"24"
+]
+],
+"q": "пмк42 пмк42 threshold with mounting channel · 42 mm ideal идеал with mounting channel 001 white 201 oak 203 bleached oak 205 cappuccino oak 206 cognac oak 208 mocha oak 210 ash grey oak 211 rustic oak 212 light oak 213 nordic oak 215 snow oak 216 safari oak 217 dark oak 229 latte oak 230 iceberg oak 253 grey ash 267 white maple 276 bleached pine 291 walnut 296 grey walnut 301 wenge 302 black wenge 341 alder 547 light grey loft",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/pmk42/00.jpg",
+"c": "#e5e5e5"
+},
+{
+"t": "201 Oak",
+"ph": "/img/ideal/pmk42/01.jpg",
+"c": "#d7c2b2"
+},
+{
+"t": "203 bleached oak",
+"ph": "/img/ideal/pmk42/02.jpg",
+"c": "#ddd6d1"
+},
+{
+"t": "205 cappuccino oak",
+"ph": "/img/ideal/pmk42/03.jpg",
+"c": "#b2a6a5"
+},
+{
+"t": "206 cognac oak",
+"ph": "/img/ideal/pmk42/04.jpg",
+"c": "#c5aa95"
+},
+{
+"t": "208 mocha oak",
+"ph": "/img/ideal/pmk42/05.jpg",
+"c": "#c5c1b9"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/pmk42/06.jpg",
+"c": "#b5b5b4"
+},
+{
+"t": "211 rustic oak",
+"ph": "/img/ideal/pmk42/07.jpg",
+"c": "#beb2a9"
+},
+{
+"t": "212 light oak",
+"ph": "/img/ideal/pmk42/08.jpg",
+"c": "#dcc8af"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/pmk42/09.jpg",
+"c": "#ded3c8"
+},
+{
+"t": "215 snow oak",
+"ph": "/img/ideal/pmk42/10.jpg",
+"c": "#ddd5d2"
+},
+{
+"t": "216 safari oak",
+"ph": "/img/ideal/pmk42/11.jpg",
+"c": "#daccc0"
+},
+{
+"t": "217 dark oak",
+"ph": "/img/ideal/pmk42/12.jpg",
+"c": "#bfa594"
+},
+{
+"t": "229 latte oak",
+"ph": "/img/ideal/pmk42/13.jpg",
+"c": "#d6ccc7"
+},
+{
+"t": "230 iceberg oak",
+"ph": "/img/ideal/pmk42/14.jpg",
+"c": "#eceae8"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/pmk42/15.jpg",
+"c": "#dcd9d8"
+},
+{
+"t": "267 white maple",
+"ph": "/img/ideal/pmk42/16.jpg",
+"c": "#ede9e4"
+},
+{
+"t": "276 bleached pine",
+"ph": "/img/ideal/pmk42/17.jpg",
+"c": "#dbd3cc"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/pmk42/18.jpg",
+"c": "#ab917b"
+},
+{
+"t": "296 grey walnut",
+"ph": "/img/ideal/pmk42/19.jpg",
+"c": "#b1aba5"
+},
+{
+"t": "301 Wenge",
+"ph": "/img/ideal/pmk42/20.jpg",
+"c": "#847e7d"
+},
+{
+"t": "302 black wenge",
+"ph": "/img/ideal/pmk42/21.jpg",
+"c": "#716e6f"
+},
+{
+"t": "341 Alder",
+"ph": "/img/ideal/pmk42/22.jpg",
+"c": "#b48a7b"
+},
+{
+"t": "547 light grey loft",
+"ph": "/img/ideal/pmk42/23.jpg",
+"c": "#bfb9b3"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/pmk42.jpg"
+},
+{
+"code": "У10",
+"cat": "Corner profiles",
+"sub": "Corner 10 × 10 mm",
+"photo": "/img/ideal/u10/00.jpg",
+"fit": "w",
+"desc": "IDEAL 10 × 10 mm PVC corner profile that covers and protects outer and inner corners of walls, reveals and panels. 2.7 m long, 6 colours.",
+"specs": [
+[
+"model",
+"У10"
+],
+[
+"group",
+"Corner profiles"
+],
+[
+"size",
+"10 × 10",
+"mm"
+],
+[
+"len",
+"2700",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"6"
+]
+],
+"q": "у10 u10 corner 10 × 10 mm ideal идеал 10 × 10 001 white 002 light grey 005 grey 093 graphite 008 ivory 012 beige",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/u10/00.jpg",
+"c": "#ededed"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/u10/01.jpg",
+"c": "#c9c9c9"
+},
+{
+"t": "005 Grey",
+"ph": "/img/ideal/u10/02.jpg",
+"c": "#8c8b8b"
+},
+{
+"t": "093 Graphite",
+"ph": "/img/ideal/u10/03.jpg",
+"c": "#5c5b5b"
+},
+{
+"t": "008 Ivory",
+"ph": "/img/ideal/u10/04.jpg",
+"c": "#eee2c9"
+},
+{
+"t": "012 Beige",
+"ph": "/img/ideal/u10/05.jpg",
+"c": "#bcb093"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/u10.jpg"
+},
+{
+"code": "У15",
+"cat": "Corner profiles",
+"sub": "Corner 15 × 15 mm",
+"photo": "/img/ideal/u15/00.jpg",
+"fit": "w",
+"desc": "IDEAL 15 × 15 mm PVC corner profile that covers and protects outer and inner corners of walls, reveals and panels. 2.7 m long, 33 colours.",
+"specs": [
+[
+"model",
+"У15"
+],
+[
+"group",
+"Corner profiles"
+],
+[
+"size",
+"15 × 15",
+"mm"
+],
+[
+"len",
+"2700",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"33"
+]
+],
+"q": "у15 u15 corner 15 × 15 mm ideal идеал 15 × 15 001 white 002 light grey 005 grey 007 black 008 ivory 081 silver 093 graphite 201 oak 203 bleached oak 206 cognac oak 208 mocha oak 210 ash grey oak 212 light oak 213 nordic oak 217 dark oak 230 iceberg oak 231 beech 241 cherry 251 ash 252 white ash 253 grey ash 261 maple 263 nordic maple 267 white maple 291 walnut 293 dark walnut 301 wenge 302 black wenge 331 kempas 341 alder 346 mahogany 351 chestnut 415 palena oak",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/u15/00.jpg",
+"c": "#ededec"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/u15/01.jpg",
+"c": "#c9c9c9"
+},
+{
+"t": "005 Grey",
+"ph": "/img/ideal/u15/02.jpg",
+"c": "#8e8c8d"
+},
+{
+"t": "007 Black",
+"ph": "/img/ideal/u15/03.jpg",
+"c": "#070707"
+},
+{
+"t": "008 Ivory",
+"ph": "/img/ideal/u15/04.jpg",
+"c": "#eee2c8"
+},
+{
+"t": "081 Silver",
+"ph": "/img/ideal/u15/05.jpg",
+"c": "#b2b2b2"
+},
+{
+"t": "093 Graphite",
+"ph": "/img/ideal/u15/06.jpg",
+"c": "#5b5a5b"
+},
+{
+"t": "201 Oak",
+"ph": "/img/ideal/u15/07.jpg",
+"c": "#b09a74"
+},
+{
+"t": "203 bleached oak",
+"ph": "/img/ideal/u15/08.jpg",
+"c": "#bcab9f"
+},
+{
+"t": "206 cognac oak",
+"ph": "/img/ideal/u15/09.jpg",
+"c": "#856c5a"
+},
+{
+"t": "208 mocha oak",
+"ph": "/img/ideal/u15/10.jpg",
+"c": "#928777"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/u15/11.jpg",
+"c": "#797776"
+},
+{
+"t": "212 light oak",
+"ph": "/img/ideal/u15/12.jpg",
+"c": "#c2ab7c"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/u15/13.jpg",
+"c": "#c8baa1"
+},
+{
+"t": "217 dark oak",
+"ph": "/img/ideal/u15/14.jpg",
+"c": "#8b7a5c"
+},
+{
+"t": "230 iceberg oak",
+"ph": "/img/ideal/u15/15.jpg",
+"c": "#c8c2bd"
+},
+{
+"t": "231 Beech",
+"ph": "/img/ideal/u15/16.jpg",
+"c": "#997d56"
+},
+{
+"t": "241 Cherry",
+"ph": "/img/ideal/u15/17.jpg",
+"c": "#a48863"
+},
+{
+"t": "251 Ash",
+"ph": "/img/ideal/u15/18.jpg",
+"c": "#cbc2bc"
+},
+{
+"t": "252 white ash",
+"ph": "/img/ideal/u15/19.jpg",
+"c": "#e3e1d8"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/u15/20.jpg",
+"c": "#d2cfce"
+},
+{
+"t": "261 Maple",
+"ph": "/img/ideal/u15/21.jpg",
+"c": "#c8b194"
+},
+{
+"t": "263 nordic maple",
+"ph": "/img/ideal/u15/22.jpg",
+"c": "#c4bda5"
+},
+{
+"t": "267 white maple",
+"ph": "/img/ideal/u15/23.jpg",
+"c": "#d5d2cb"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/u15/24.jpg",
+"c": "#4f4533"
+},
+{
+"t": "293 dark walnut",
+"ph": "/img/ideal/u15/25.jpg",
+"c": "#4d3e30"
+},
+{
+"t": "301 Wenge",
+"ph": "/img/ideal/u15/26.jpg",
+"c": "#302a25"
+},
+{
+"t": "302 black wenge",
+"ph": "/img/ideal/u15/27.jpg",
+"c": "#242424"
+},
+{
+"t": "331 Kempas",
+"ph": "/img/ideal/u15/28.jpg",
+"c": "#7d6247"
+},
+{
+"t": "341 Alder",
+"ph": "/img/ideal/u15/29.jpg",
+"c": "#574735"
+},
+{
+"t": "346 Mahogany",
+"ph": "/img/ideal/u15/30.jpg",
+"c": "#45342e"
+},
+{
+"t": "351 Chestnut",
+"ph": "/img/ideal/u15/31.jpg",
+"c": "#352e24"
+},
+{
+"t": "415 palena oak",
+"ph": "/img/ideal/u15/32.jpg",
+"c": "#c1b7a7"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/u15.jpg"
+},
+{
+"code": "У20",
+"cat": "Corner profiles",
+"sub": "Corner 20 × 20 mm",
+"photo": "/img/ideal/u20/00.jpg",
+"fit": "w",
+"desc": "IDEAL 20 × 20 mm PVC corner profile that covers and protects outer and inner corners of walls, reveals and panels. 2.7 m long, 33 colours.",
+"specs": [
+[
+"model",
+"У20"
+],
+[
+"group",
+"Corner profiles"
+],
+[
+"size",
+"20 × 20",
+"mm"
+],
+[
+"len",
+"2700",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"33"
+]
+],
+"q": "у20 u20 corner 20 × 20 mm ideal идеал 20 × 20 001 white 002 light grey 005 grey 007 black 008 ivory 081 silver 093 graphite 201 oak 203 bleached oak 206 cognac oak 208 mocha oak 210 ash grey oak 212 light oak 213 nordic oak 217 dark oak 230 iceberg oak 231 beech 241 cherry 251 ash 252 white ash 253 grey ash 261 maple 263 nordic maple 267 white maple 291 walnut 293 dark walnut 301 wenge 302 black wenge 331 kempas 341 alder 346 mahogany 351 chestnut 415 palena oak",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/u20/00.jpg",
+"c": "#ececec"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/u20/01.jpg",
+"c": "#c9c9c9"
+},
+{
+"t": "005 Grey",
+"ph": "/img/ideal/u20/02.jpg",
+"c": "#8e8c8d"
+},
+{
+"t": "007 Black",
+"ph": "/img/ideal/u20/03.jpg",
+"c": "#080808"
+},
+{
+"t": "008 Ivory",
+"ph": "/img/ideal/u20/04.jpg",
+"c": "#eee2c9"
+},
+{
+"t": "081 Silver",
+"ph": "/img/ideal/u20/05.jpg",
+"c": "#b1b1b1"
+},
+{
+"t": "093 Graphite",
+"ph": "/img/ideal/u20/06.jpg",
+"c": "#5b5a5b"
+},
+{
+"t": "201 Oak",
+"ph": "/img/ideal/u20/07.jpg",
+"c": "#b09a74"
+},
+{
+"t": "203 bleached oak",
+"ph": "/img/ideal/u20/08.jpg",
+"c": "#bbaa9f"
+},
+{
+"t": "206 cognac oak",
+"ph": "/img/ideal/u20/09.jpg",
+"c": "#856c5a"
+},
+{
+"t": "208 mocha oak",
+"ph": "/img/ideal/u20/10.jpg",
+"c": "#928677"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/u20/11.jpg",
+"c": "#797776"
+},
+{
+"t": "212 light oak",
+"ph": "/img/ideal/u20/12.jpg",
+"c": "#c2ab7c"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/u20/13.jpg",
+"c": "#c8baa1"
+},
+{
+"t": "217 dark oak",
+"ph": "/img/ideal/u20/14.jpg",
+"c": "#8b7a5c"
+},
+{
+"t": "230 iceberg oak",
+"ph": "/img/ideal/u20/15.jpg",
+"c": "#c8c1bc"
+},
+{
+"t": "231 Beech",
+"ph": "/img/ideal/u20/16.jpg",
+"c": "#997d56"
+},
+{
+"t": "241 Cherry",
+"ph": "/img/ideal/u20/17.jpg",
+"c": "#a48863"
+},
+{
+"t": "251 Ash",
+"ph": "/img/ideal/u20/18.jpg",
+"c": "#cbc2bc"
+},
+{
+"t": "252 white ash",
+"ph": "/img/ideal/u20/19.jpg",
+"c": "#e3e1d8"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/u20/20.jpg",
+"c": "#d2cfcd"
+},
+{
+"t": "261 Maple",
+"ph": "/img/ideal/u20/21.jpg",
+"c": "#c8b194"
+},
+{
+"t": "263 nordic maple",
+"ph": "/img/ideal/u20/22.jpg",
+"c": "#c4bda5"
+},
+{
+"t": "267 white maple",
+"ph": "/img/ideal/u20/23.jpg",
+"c": "#d4d2cb"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/u20/24.jpg",
+"c": "#4f4533"
+},
+{
+"t": "293 dark walnut",
+"ph": "/img/ideal/u20/25.jpg",
+"c": "#4d3e30"
+},
+{
+"t": "301 Wenge",
+"ph": "/img/ideal/u20/26.jpg",
+"c": "#312a26"
+},
+{
+"t": "302 black wenge",
+"ph": "/img/ideal/u20/27.jpg",
+"c": "#252524"
+},
+{
+"t": "331 Kempas",
+"ph": "/img/ideal/u20/28.jpg",
+"c": "#7d6247"
+},
+{
+"t": "341 Alder",
+"ph": "/img/ideal/u20/29.jpg",
+"c": "#574735"
+},
+{
+"t": "346 Mahogany",
+"ph": "/img/ideal/u20/30.jpg",
+"c": "#45342e"
+},
+{
+"t": "351 Chestnut",
+"ph": "/img/ideal/u20/31.jpg",
+"c": "#352e24"
+},
+{
+"t": "415 palena oak",
+"ph": "/img/ideal/u20/32.jpg",
+"c": "#c1b7a7"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/u20.jpg"
+},
+{
+"code": "У25",
+"cat": "Corner profiles",
+"sub": "Corner 25 × 25 mm",
+"photo": "/img/ideal/u25/00.jpg",
+"fit": "w",
+"desc": "IDEAL 25 × 25 mm PVC corner profile that covers and protects outer and inner corners of walls, reveals and panels. 2.7 m long, 33 colours.",
+"specs": [
+[
+"model",
+"У25"
+],
+[
+"group",
+"Corner profiles"
+],
+[
+"size",
+"25 × 25",
+"mm"
+],
+[
+"len",
+"2700",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"33"
+]
+],
+"q": "у25 u25 corner 25 × 25 mm ideal идеал 25 × 25 001 white 002 light grey 005 grey 007 black 008 ivory 081 silver 093 graphite 201 oak 203 bleached oak 206 cognac oak 208 mocha oak 210 ash grey oak 212 light oak 213 nordic oak 217 dark oak 230 iceberg oak 231 beech 241 cherry 251 ash 252 white ash 253 grey ash 261 maple 263 nordic maple 267 white maple 291 walnut 293 dark walnut 301 wenge 302 black wenge 331 kempas 341 alder 346 mahogany 351 chestnut 415 palena oak",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/u25/00.jpg",
+"c": "#eaeaea"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/u25/01.jpg",
+"c": "#c9c9c9"
+},
+{
+"t": "005 Grey",
+"ph": "/img/ideal/u25/02.jpg",
+"c": "#8e8c8d"
+},
+{
+"t": "007 Black",
+"ph": "/img/ideal/u25/03.jpg",
+"c": "#0a0a0a"
+},
+{
+"t": "008 Ivory",
+"ph": "/img/ideal/u25/04.jpg",
+"c": "#eee2c9"
+},
+{
+"t": "081 Silver",
+"ph": "/img/ideal/u25/05.jpg",
+"c": "#b1b1b1"
+},
+{
+"t": "093 Graphite",
+"ph": "/img/ideal/u25/06.jpg",
+"c": "#5b5a5b"
+},
+{
+"t": "201 Oak",
+"ph": "/img/ideal/u25/07.jpg",
+"c": "#b09a74"
+},
+{
+"t": "203 bleached oak",
+"ph": "/img/ideal/u25/08.jpg",
+"c": "#bbaa9f"
+},
+{
+"t": "206 cognac oak",
+"ph": "/img/ideal/u25/09.jpg",
+"c": "#856c5a"
+},
+{
+"t": "208 mocha oak",
+"ph": "/img/ideal/u25/10.jpg",
+"c": "#928677"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/u25/11.jpg",
+"c": "#7a7776"
+},
+{
+"t": "212 light oak",
+"ph": "/img/ideal/u25/12.jpg",
+"c": "#c2ab7c"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/u25/13.jpg",
+"c": "#c8baa1"
+},
+{
+"t": "217 dark oak",
+"ph": "/img/ideal/u25/14.jpg",
+"c": "#8b7a5c"
+},
+{
+"t": "230 iceberg oak",
+"ph": "/img/ideal/u25/15.jpg",
+"c": "#c7c1bc"
+},
+{
+"t": "231 Beech",
+"ph": "/img/ideal/u25/16.jpg",
+"c": "#997d56"
+},
+{
+"t": "241 Cherry",
+"ph": "/img/ideal/u25/17.jpg",
+"c": "#a48863"
+},
+{
+"t": "251 Ash",
+"ph": "/img/ideal/u25/18.jpg",
+"c": "#cbc2bc"
+},
+{
+"t": "252 white ash",
+"ph": "/img/ideal/u25/19.jpg",
+"c": "#e3e1d7"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/u25/20.jpg",
+"c": "#d1cfcd"
+},
+{
+"t": "261 Maple",
+"ph": "/img/ideal/u25/21.jpg",
+"c": "#c8b094"
+},
+{
+"t": "263 nordic maple",
+"ph": "/img/ideal/u25/22.jpg",
+"c": "#c4bda5"
+},
+{
+"t": "267 white maple",
+"ph": "/img/ideal/u25/23.jpg",
+"c": "#d4d1cb"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/u25/24.jpg",
+"c": "#4f4533"
+},
+{
+"t": "293 dark walnut",
+"ph": "/img/ideal/u25/25.jpg",
+"c": "#4d3e30"
+},
+{
+"t": "301 Wenge",
+"ph": "/img/ideal/u25/26.jpg",
+"c": "#312a26"
+},
+{
+"t": "302 black wenge",
+"ph": "/img/ideal/u25/27.jpg",
+"c": "#252525"
+},
+{
+"t": "331 Kempas",
+"ph": "/img/ideal/u25/28.jpg",
+"c": "#7d6247"
+},
+{
+"t": "341 Alder",
+"ph": "/img/ideal/u25/29.jpg",
+"c": "#574735"
+},
+{
+"t": "346 Mahogany",
+"ph": "/img/ideal/u25/30.jpg",
+"c": "#45342e"
+},
+{
+"t": "351 Chestnut",
+"ph": "/img/ideal/u25/31.jpg",
+"c": "#352e24"
+},
+{
+"t": "415 palena oak",
+"ph": "/img/ideal/u25/32.jpg",
+"c": "#c1b7a7"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/u25.jpg"
+},
+{
+"code": "У30",
+"cat": "Corner profiles",
+"sub": "Corner 30 × 30 mm",
+"photo": "/img/ideal/u30/00.jpg",
+"fit": "w",
+"desc": "IDEAL 30 × 30 mm PVC corner profile that covers and protects outer and inner corners of walls, reveals and panels. 2.7 m long, 33 colours.",
+"specs": [
+[
+"model",
+"У30"
+],
+[
+"group",
+"Corner profiles"
+],
+[
+"size",
+"30 × 30",
+"mm"
+],
+[
+"len",
+"2700",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"33"
+]
+],
+"q": "у30 u30 corner 30 × 30 mm ideal идеал 30 × 30 001 white 002 light grey 005 grey 007 black 008 ivory 081 silver 093 graphite 201 oak 203 bleached oak 206 cognac oak 208 mocha oak 210 ash grey oak 212 light oak 213 nordic oak 217 dark oak 230 iceberg oak 231 beech 241 cherry 251 ash 252 white ash 253 grey ash 261 maple 263 nordic maple 267 white maple 291 walnut 293 dark walnut 301 wenge 302 black wenge 331 kempas 341 alder 346 mahogany 351 chestnut 415 palena oak",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/u30/00.jpg",
+"c": "#e9e9e9"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/u30/01.jpg",
+"c": "#c9c9c9"
+},
+{
+"t": "005 Grey",
+"ph": "/img/ideal/u30/02.jpg",
+"c": "#8e8c8d"
+},
+{
+"t": "007 Black",
+"ph": "/img/ideal/u30/03.jpg",
+"c": "#090909"
+},
+{
+"t": "008 Ivory",
+"ph": "/img/ideal/u30/04.jpg",
+"c": "#eee2c9"
+},
+{
+"t": "081 Silver",
+"ph": "/img/ideal/u30/05.jpg",
+"c": "#b0b0b0"
+},
+{
+"t": "093 Graphite",
+"ph": "/img/ideal/u30/06.jpg",
+"c": "#5c5b5b"
+},
+{
+"t": "201 Oak",
+"ph": "/img/ideal/u30/07.jpg",
+"c": "#b09a74"
+},
+{
+"t": "203 bleached oak",
+"ph": "/img/ideal/u30/08.jpg",
+"c": "#bbaa9f"
+},
+{
+"t": "206 cognac oak",
+"ph": "/img/ideal/u30/09.jpg",
+"c": "#856c5b"
+},
+{
+"t": "208 mocha oak",
+"ph": "/img/ideal/u30/10.jpg",
+"c": "#918677"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/u30/11.jpg",
+"c": "#7a7776"
+},
+{
+"t": "212 light oak",
+"ph": "/img/ideal/u30/12.jpg",
+"c": "#c2ab7c"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/u30/13.jpg",
+"c": "#c7baa1"
+},
+{
+"t": "217 dark oak",
+"ph": "/img/ideal/u30/14.jpg",
+"c": "#8b7a5c"
+},
+{
+"t": "230 iceberg oak",
+"ph": "/img/ideal/u30/15.jpg",
+"c": "#c7c0bb"
+},
+{
+"t": "231 Beech",
+"ph": "/img/ideal/u30/16.jpg",
+"c": "#997d56"
+},
+{
+"t": "241 Cherry",
+"ph": "/img/ideal/u30/17.jpg",
+"c": "#a48863"
+},
+{
+"t": "251 Ash",
+"ph": "/img/ideal/u30/18.jpg",
+"c": "#cbc2bc"
+},
+{
+"t": "252 white ash",
+"ph": "/img/ideal/u30/19.jpg",
+"c": "#e3e1d7"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/u30/20.jpg",
+"c": "#d2cfcd"
+},
+{
+"t": "261 Maple",
+"ph": "/img/ideal/u30/21.jpg",
+"c": "#c8b094"
+},
+{
+"t": "263 nordic maple",
+"ph": "/img/ideal/u30/22.jpg",
+"c": "#c4bda5"
+},
+{
+"t": "267 white maple",
+"ph": "/img/ideal/u30/23.jpg",
+"c": "#d4d1cb"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/u30/24.jpg",
+"c": "#4f4633"
+},
+{
+"t": "293 dark walnut",
+"ph": "/img/ideal/u30/25.jpg",
+"c": "#4d3f31"
+},
+{
+"t": "301 Wenge",
+"ph": "/img/ideal/u30/26.jpg",
+"c": "#312b27"
+},
+{
+"t": "302 black wenge",
+"ph": "/img/ideal/u30/27.jpg",
+"c": "#252625"
+},
+{
+"t": "331 Kempas",
+"ph": "/img/ideal/u30/28.jpg",
+"c": "#7d6247"
+},
+{
+"t": "341 Alder",
+"ph": "/img/ideal/u30/29.jpg",
+"c": "#584736"
+},
+{
+"t": "346 Mahogany",
+"ph": "/img/ideal/u30/30.jpg",
+"c": "#45342f"
+},
+{
+"t": "351 Chestnut",
+"ph": "/img/ideal/u30/31.jpg",
+"c": "#362e25"
+},
+{
+"t": "415 palena oak",
+"ph": "/img/ideal/u30/32.jpg",
+"c": "#c1b7a7"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/u30.jpg"
+},
+{
+"code": "ДУ15",
+"cat": "Corner profiles",
+"sub": "Corner Deconika 15 × 15 mm",
+"photo": "/img/ideal/du15/00.jpg",
+"fit": "w",
+"desc": "Deconika 15 × 15 mm corner profile with a wear- and fade-resistant coating, suitable for damp rooms too. 2.7 m long, 22 colours including gloss.",
+"specs": [
+[
+"model",
+"ДУ15"
+],
+[
+"group",
+"Corner profiles"
+],
+[
+"size",
+"15 × 15",
+"mm"
+],
+[
+"len",
+"2700",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"22"
+]
+],
+"q": "ду15 du15 corner deconika 15 × 15 mm ideal идеал deconika 15 × 15 001-0 white gloss 001 white 034-0 light слоновая gloss 034 light слоновая 011-0 light beige gloss 011 light beige 002-0 light grey gloss 002 light grey 007-0 black gloss 007 black 186 aluminium 187 dark aluminium 549 light beige loft 547 light grey loft 253 grey ash 265 patina maple 274 nordic pine 294 antique walnut 213 nordic oak 211 rustic oak 291 walnut 303 dark wenge",
+"opts": [
+{
+"t": "001-0 White Gloss",
+"ph": "/img/ideal/du15/00.jpg",
+"c": "#e9e9e9"
+},
+{
+"t": "001 White",
+"ph": "/img/ideal/du15/01.jpg",
+"c": "#dedede"
+},
+{
+"t": "034-0 Light слоновая Gloss",
+"ph": "/img/ideal/du15/02.jpg",
+"c": "#f1eae3"
+},
+{
+"t": "034 Light слоновая",
+"ph": "/img/ideal/du15/03.jpg",
+"c": "#f7eee5"
+},
+{
+"t": "011-0 Light beige Gloss",
+"ph": "/img/ideal/du15/04.jpg",
+"c": "#e3d7c4"
+},
+{
+"t": "011 Light beige",
+"ph": "/img/ideal/du15/05.jpg",
+"c": "#e4d5bc"
+},
+{
+"t": "002-0 Light grey Gloss",
+"ph": "/img/ideal/du15/06.jpg",
+"c": "#c8c7c4"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/du15/07.jpg",
+"c": "#c0bebb"
+},
+{
+"t": "007-0 Black Gloss",
+"ph": "/img/ideal/du15/08.jpg",
+"c": "#3a3a3a"
+},
+{
+"t": "007 Black",
+"ph": "/img/ideal/du15/09.jpg",
+"c": "#262626"
+},
+{
+"t": "186 Aluminium",
+"ph": "/img/ideal/du15/10.jpg",
+"c": "#cbc9c8"
+},
+{
+"t": "187 dark aluminium",
+"ph": "/img/ideal/du15/11.jpg",
+"c": "#737170"
+},
+{
+"t": "549 light beige loft",
+"ph": "/img/ideal/du15/12.jpg",
+"c": "#c6b9b1"
+},
+{
+"t": "547 light grey loft",
+"ph": "/img/ideal/du15/13.jpg",
+"c": "#9e978e"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/du15/14.jpg",
+"c": "#d3cbc4"
+},
+{
+"t": "265 patina maple",
+"ph": "/img/ideal/du15/15.jpg",
+"c": "#dad1c9"
+},
+{
+"t": "274 nordic pine",
+"ph": "/img/ideal/du15/16.jpg",
+"c": "#e0cebf"
+},
+{
+"t": "294 antique walnut",
+"ph": "/img/ideal/du15/17.jpg",
+"c": "#c6b8aa"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/du15/18.jpg",
+"c": "#bea98e"
+},
+{
+"t": "211 rustic oak",
+"ph": "/img/ideal/du15/19.jpg",
+"c": "#9a8166"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/du15/20.jpg",
+"c": "#62493b"
+},
+{
+"t": "303 dark wenge",
+"ph": "/img/ideal/du15/21.jpg",
+"c": "#241f1e"
+}
+],
+"opt_label": "o_color"
+},
+{
+"code": "ДУ22",
+"cat": "Corner profiles",
+"sub": "Corner Deconika 22 × 22 mm",
+"photo": "/img/ideal/du22/00.jpg",
+"fit": "w",
+"desc": "Deconika 22 × 22 mm corner profile with a wear- and fade-resistant coating, suitable for damp rooms too. 2.7 m long, 22 colours including gloss.",
+"specs": [
+[
+"model",
+"ДУ22"
+],
+[
+"group",
+"Corner profiles"
+],
+[
+"size",
+"22 × 22",
+"mm"
+],
+[
+"len",
+"2700",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"22"
+]
+],
+"q": "ду22 du22 corner deconika 22 × 22 mm ideal идеал deconika 22 × 22 001-0 white gloss 001 white 034-0 light слоновая gloss 034 light слоновая 011-0 light beige gloss 011 light beige 002-0 light grey gloss 002 light grey 007-0 black gloss 007 black 186 aluminium 187 dark aluminium 549 light beige loft 547 light grey loft 253 grey ash 265 patina maple 274 nordic pine 294 antique walnut 213 nordic oak 211 rustic oak 291 walnut 303 dark wenge",
+"opts": [
+{
+"t": "001-0 White Gloss",
+"ph": "/img/ideal/du22/00.jpg",
+"c": "#dfdfdf"
+},
+{
+"t": "001 White",
+"ph": "/img/ideal/du22/01.jpg",
+"c": "#cdcdcd"
+},
+{
+"t": "034-0 Light слоновая Gloss",
+"ph": "/img/ideal/du22/02.jpg",
+"c": "#f2eae3"
+},
+{
+"t": "034 Light слоновая",
+"ph": "/img/ideal/du22/03.jpg",
+"c": "#f5ece4"
+},
+{
+"t": "011-0 Light beige Gloss",
+"ph": "/img/ideal/du22/04.jpg",
+"c": "#e3d6c2"
+},
+{
+"t": "011 Light beige",
+"ph": "/img/ideal/du22/05.jpg",
+"c": "#e3d3b9"
+},
+{
+"t": "002-0 Light grey Gloss",
+"ph": "/img/ideal/du22/06.jpg",
+"c": "#c5c4c1"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/du22/07.jpg",
+"c": "#bebcb8"
+},
+{
+"t": "007-0 Black Gloss",
+"ph": "/img/ideal/du22/08.jpg",
+"c": "#353535"
+},
+{
+"t": "007 Black",
+"ph": "/img/ideal/du22/09.jpg",
+"c": "#232323"
+},
+{
+"t": "186 Aluminium",
+"ph": "/img/ideal/du22/10.jpg",
+"c": "#cac8c6"
+},
+{
+"t": "187 dark aluminium",
+"ph": "/img/ideal/du22/11.jpg",
+"c": "#72706f"
+},
+{
+"t": "549 light beige loft",
+"ph": "/img/ideal/du22/12.jpg",
+"c": "#c4b6af"
+},
+{
+"t": "547 light grey loft",
+"ph": "/img/ideal/du22/13.jpg",
+"c": "#9b948c"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/du22/14.jpg",
+"c": "#d1cac2"
+},
+{
+"t": "265 patina maple",
+"ph": "/img/ideal/du22/15.jpg",
+"c": "#d9cfc7"
+},
+{
+"t": "274 nordic pine",
+"ph": "/img/ideal/du22/16.jpg",
+"c": "#dfcdbd"
+},
+{
+"t": "294 antique walnut",
+"ph": "/img/ideal/du22/17.jpg",
+"c": "#c3b6a7"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/du22/18.jpg",
+"c": "#bca68b"
+},
+{
+"t": "211 rustic oak",
+"ph": "/img/ideal/du22/19.jpg",
+"c": "#987e65"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/du22/20.jpg",
+"c": "#61483a"
+},
+{
+"t": "303 dark wenge",
+"ph": "/img/ideal/du22/21.jpg",
+"c": "#231e1d"
+}
+],
+"opt_label": "o_color"
+},
+{
+"code": "ДУ30",
+"cat": "Corner profiles",
+"sub": "Corner Deconika 30 × 30 mm",
+"photo": "/img/ideal/du30/00.jpg",
+"fit": "w",
+"desc": "Deconika 30 × 30 mm corner profile with a wear- and fade-resistant coating, suitable for damp rooms too. 2.7 m long, 22 colours including gloss.",
+"specs": [
+[
+"model",
+"ДУ30"
+],
+[
+"group",
+"Corner profiles"
+],
+[
+"size",
+"30 × 30",
+"mm"
+],
+[
+"len",
+"2700",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"22"
+]
+],
+"q": "ду30 du30 corner deconika 30 × 30 mm ideal идеал deconika 30 × 30 001-0 white gloss 001 white 034-0 light слоновая gloss 034 light слоновая 011-0 light beige gloss 011 light beige 002-0 light grey gloss 002 light grey 007-0 black gloss 007 black 186 aluminium 187 dark aluminium 549 light beige loft 547 light grey loft 253 grey ash 265 patina maple 274 nordic pine 294 antique walnut 213 nordic oak 211 rustic oak 291 walnut 303 dark wenge",
+"opts": [
+{
+"t": "001-0 White Gloss",
+"ph": "/img/ideal/du30/00.jpg",
+"c": "#d7d7d7"
+},
+{
+"t": "001 White",
+"ph": "/img/ideal/du30/01.jpg",
+"c": "#cbcbcb"
+},
+{
+"t": "034-0 Light слоновая Gloss",
+"ph": "/img/ideal/du30/02.jpg",
+"c": "#f0e9e2"
+},
+{
+"t": "034 Light слоновая",
+"ph": "/img/ideal/du30/03.jpg",
+"c": "#f3eae2"
+},
+{
+"t": "011-0 Light beige Gloss",
+"ph": "/img/ideal/du30/04.jpg",
+"c": "#e2d4bf"
+},
+{
+"t": "011 Light beige",
+"ph": "/img/ideal/du30/05.jpg",
+"c": "#e2d1b8"
+},
+{
+"t": "002-0 Light grey Gloss",
+"ph": "/img/ideal/du30/06.jpg",
+"c": "#c3c1be"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/du30/07.jpg",
+"c": "#bcbbb7"
+},
+{
+"t": "007-0 Black Gloss",
+"ph": "/img/ideal/du30/08.jpg",
+"c": "#333333"
+},
+{
+"t": "007 Black",
+"ph": "/img/ideal/du30/09.jpg",
+"c": "#242424"
+},
+{
+"t": "186 Aluminium",
+"ph": "/img/ideal/du30/10.jpg",
+"c": "#c8c6c5"
+},
+{
+"t": "187 dark aluminium",
+"ph": "/img/ideal/du30/11.jpg",
+"c": "#747271"
+},
+{
+"t": "549 light beige loft",
+"ph": "/img/ideal/du30/12.jpg",
+"c": "#c3b5ad"
+},
+{
+"t": "547 light grey loft",
+"ph": "/img/ideal/du30/13.jpg",
+"c": "#9b948c"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/du30/14.jpg",
+"c": "#d0c8c0"
+},
+{
+"t": "265 patina maple",
+"ph": "/img/ideal/du30/15.jpg",
+"c": "#d7cec5"
+},
+{
+"t": "274 nordic pine",
+"ph": "/img/ideal/du30/16.jpg",
+"c": "#ddcbbb"
+},
+{
+"t": "294 antique walnut",
+"ph": "/img/ideal/du30/17.jpg",
+"c": "#c2b5a7"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/du30/18.jpg",
+"c": "#bba58b"
+},
+{
+"t": "211 rustic oak",
+"ph": "/img/ideal/du30/19.jpg",
+"c": "#977f66"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/du30/20.jpg",
+"c": "#634b3d"
+},
+{
+"t": "303 dark wenge",
+"ph": "/img/ideal/du30/21.jpg",
+"c": "#25201f"
+}
+],
+"opt_label": "o_color"
+},
+{
+"code": "А20",
+"cat": "Corner profiles",
+"sub": "Corner arch 20 × 12 mm",
+"photo": "/img/ideal/a20/00.jpg",
+"fit": "w",
+"desc": "IDEAL 20 × 12 mm arch corner — a flexible corner profile for arches and rounded corners. 2.7 m long, 33 colours.",
+"specs": [
+[
+"model",
+"А20"
+],
+[
+"group",
+"Corner profiles"
+],
+[
+"size",
+"20 × 12",
+"mm"
+],
+[
+"len",
+"2700",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"33"
+]
+],
+"q": "а20 а20 corner arch 20 × 12 mm ideal идеал arch 20 × 12 001 white 002 light grey 005 grey 007 black 008 ivory 081 silver 093 graphite 201 oak 203 bleached oak 206 cognac oak 208 mocha oak 210 ash grey oak 212 light oak 213 nordic oak 217 dark oak 230 iceberg oak 231 beech 241 cherry 251 ash 252 white ash 253 grey ash 261 maple 263 nordic maple 267 white maple 291 walnut 293 dark walnut 301 wenge 302 black wenge 331 kempas 341 alder 346 mahogany 351 chestnut 415 palena oak",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/a20/00.jpg",
+"c": "#dedede"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/a20/01.jpg",
+"c": "#c7c7c7"
+},
+{
+"t": "005 Grey",
+"ph": "/img/ideal/a20/02.jpg",
+"c": "#8a8888"
+},
+{
+"t": "007 Black",
+"ph": "/img/ideal/a20/03.jpg",
+"c": "#1a1a1a"
+},
+{
+"t": "008 Ivory",
+"ph": "/img/ideal/a20/04.jpg",
+"c": "#e8e0ca"
+},
+{
+"t": "081 Silver",
+"ph": "/img/ideal/a20/05.jpg",
+"c": "#b3b3b3"
+},
+{
+"t": "093 Graphite",
+"ph": "/img/ideal/a20/06.jpg",
+"c": "#545253"
+},
+{
+"t": "201 Oak",
+"ph": "/img/ideal/a20/07.jpg",
+"c": "#af976f"
+},
+{
+"t": "203 bleached oak",
+"ph": "/img/ideal/a20/08.jpg",
+"c": "#bba99d"
+},
+{
+"t": "206 cognac oak",
+"ph": "/img/ideal/a20/09.jpg",
+"c": "#816754"
+},
+{
+"t": "208 mocha oak",
+"ph": "/img/ideal/a20/10.jpg",
+"c": "#908374"
+},
+{
+"t": "210 ash grey oak",
+"ph": "/img/ideal/a20/11.jpg",
+"c": "#757271"
+},
+{
+"t": "212 light oak",
+"ph": "/img/ideal/a20/12.jpg",
+"c": "#c2a977"
+},
+{
+"t": "213 nordic oak",
+"ph": "/img/ideal/a20/13.jpg",
+"c": "#c8b99e"
+},
+{
+"t": "217 dark oak",
+"ph": "/img/ideal/a20/14.jpg",
+"c": "#877656"
+},
+{
+"t": "230 iceberg oak",
+"ph": "/img/ideal/a20/15.jpg",
+"c": "#c9c2bd"
+},
+{
+"t": "231 Beech",
+"ph": "/img/ideal/a20/16.jpg",
+"c": "#96784f"
+},
+{
+"t": "241 Cherry",
+"ph": "/img/ideal/a20/17.jpg",
+"c": "#a2845d"
+},
+{
+"t": "251 Ash",
+"ph": "/img/ideal/a20/18.jpg",
+"c": "#cbc2bc"
+},
+{
+"t": "252 white ash",
+"ph": "/img/ideal/a20/19.jpg",
+"c": "#e6e3da"
+},
+{
+"t": "253 grey ash",
+"ph": "/img/ideal/a20/20.jpg",
+"c": "#d3d1cf"
+},
+{
+"t": "261 Maple",
+"ph": "/img/ideal/a20/21.jpg",
+"c": "#c8af90"
+},
+{
+"t": "263 nordic maple",
+"ph": "/img/ideal/a20/22.jpg",
+"c": "#c4bca3"
+},
+{
+"t": "267 white maple",
+"ph": "/img/ideal/a20/23.jpg",
+"c": "#d6d3cd"
+},
+{
+"t": "291 Walnut",
+"ph": "/img/ideal/a20/24.jpg",
+"c": "#493f2d"
+},
+{
+"t": "293 dark walnut",
+"ph": "/img/ideal/a20/25.jpg",
+"c": "#47372a"
+},
+{
+"t": "301 Wenge",
+"ph": "/img/ideal/a20/26.jpg",
+"c": "#2a231f"
+},
+{
+"t": "302 black wenge",
+"ph": "/img/ideal/a20/27.jpg",
+"c": "#1f1f1f"
+},
+{
+"t": "331 Kempas",
+"ph": "/img/ideal/a20/28.jpg",
+"c": "#785c40"
+},
+{
+"t": "341 Alder",
+"ph": "/img/ideal/a20/29.jpg",
+"c": "#51402f"
+},
+{
+"t": "346 Mahogany",
+"ph": "/img/ideal/a20/30.jpg",
+"c": "#3e2e27"
+},
+{
+"t": "351 Chestnut",
+"ph": "/img/ideal/a20/31.jpg",
+"c": "#2f271e"
+},
+{
+"t": "415 palena oak",
+"ph": "/img/ideal/a20/32.jpg",
+"c": "#c0b6a5"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/a20.jpg"
+},
+{
+"code": "ГФ16",
+"cat": "Corrugated conduits",
+"sub": "Conduit Ø16 mm",
+"photo": "/img/ideal/gf16/00.jpg",
+"fit": "w",
+"desc": "IDEAL Ø16 mm corrugated conduit with draw wire for power and low-voltage cables. Light grey PVC (self-extinguishing) or black HDPE. Coil of 100 m.",
+"specs": [
+[
+"model",
+"ГФ16"
+],
+[
+"group",
+"Corrugated conduits"
+],
+[
+"len",
+"100 m"
+],
+[
+"material",
+"PVC / HDPE"
+],
+[
+"colors",
+"2"
+]
+],
+"q": "гф16 гф16 conduit ø16 mm ideal идеал ø16 002 light grey (pvc) 007 black (hdpe)",
+"opts": [
+{
+"t": "002 Light grey (PVC)",
+"ph": "/img/ideal/gf16/00.jpg",
+"c": "#bababa"
+},
+{
+"t": "007 Black (HDPE)",
+"ph": "/img/ideal/gf16/01.jpg",
+"c": "#4c4c4c"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/gf16.jpg"
+},
+{
+"code": "ГФ20",
+"cat": "Corrugated conduits",
+"sub": "Conduit Ø20 mm",
+"photo": "/img/ideal/gf20/00.jpg",
+"fit": "w",
+"desc": "IDEAL Ø20 mm corrugated conduit with draw wire for power and low-voltage cables. Light grey PVC (self-extinguishing) or black HDPE. Coil of 100 m.",
+"specs": [
+[
+"model",
+"ГФ20"
+],
+[
+"group",
+"Corrugated conduits"
+],
+[
+"len",
+"100 m"
+],
+[
+"material",
+"PVC / HDPE"
+],
+[
+"colors",
+"2"
+]
+],
+"q": "гф20 гф20 conduit ø20 mm ideal идеал ø20 002 light grey (pvc) 007 black (hdpe)",
+"opts": [
+{
+"t": "002 Light grey (PVC)",
+"ph": "/img/ideal/gf20/00.jpg",
+"c": "#b7b7b7"
+},
+{
+"t": "007 Black (HDPE)",
+"ph": "/img/ideal/gf20/01.jpg",
+"c": "#424242"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/gf20.jpg"
+},
+{
+"code": "ГФ25",
+"cat": "Corrugated conduits",
+"sub": "Conduit Ø25 mm",
+"photo": "/img/ideal/gf25/00.jpg",
+"fit": "w",
+"desc": "IDEAL Ø25 mm corrugated conduit with draw wire for power and low-voltage cables. Light grey PVC (self-extinguishing) or black HDPE. Coil of 50 m.",
+"specs": [
+[
+"model",
+"ГФ25"
+],
+[
+"group",
+"Corrugated conduits"
+],
+[
+"len",
+"50 m"
+],
+[
+"material",
+"PVC / HDPE"
+],
+[
+"colors",
+"2"
+]
+],
+"q": "гф25 гф25 conduit ø25 mm ideal идеал ø25 002 light grey (pvc) 007 black (hdpe)",
+"opts": [
+{
+"t": "002 Light grey (PVC)",
+"ph": "/img/ideal/gf25/00.jpg",
+"c": "#b4b4b4"
+},
+{
+"t": "007 Black (HDPE)",
+"ph": "/img/ideal/gf25/01.jpg",
+"c": "#3b3b3b"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/gf25.jpg"
+},
+{
+"code": "ГФ32",
+"cat": "Corrugated conduits",
+"sub": "Conduit Ø32 mm",
+"photo": "/img/ideal/gf32/00.jpg",
+"fit": "w",
+"desc": "IDEAL Ø32 mm corrugated conduit with draw wire for power and low-voltage cables. Light grey PVC (self-extinguishing) or black HDPE. Coil of 25 m.",
+"specs": [
+[
+"model",
+"ГФ32"
+],
+[
+"group",
+"Corrugated conduits"
+],
+[
+"len",
+"25 m"
+],
+[
+"material",
+"PVC / HDPE"
+],
+[
+"colors",
+"2"
+]
+],
+"q": "гф32 гф32 conduit ø32 mm ideal идеал ø32 002 light grey (pvc) 007 black (hdpe)",
+"opts": [
+{
+"t": "002 Light grey (PVC)",
+"ph": "/img/ideal/gf32/00.jpg",
+"c": "#b1b1b1"
+},
+{
+"t": "007 Black (HDPE)",
+"ph": "/img/ideal/gf32/01.jpg",
+"c": "#363636"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/gf32.jpg"
+}
+],
+"n_vars": 479
+}

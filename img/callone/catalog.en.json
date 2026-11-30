@@ -830,6 +830,161 @@
     ]
    ],
    "q": "fl-85n fl85n callone fancoil фанкойл fankoyl 4,5"
+  },
+  {
+   "code": "FL-34N Slim",
+   "cat": "Fan coils",
+   "sub": "Ventara Slim · 190 mm",
+   "desc": "CALLONE Ventara Slim FL-34N slim fan coil — 1.8 kW, only 190 mm deep, 220 V / 50 Hz. Heats and cools a room from a boiler or chiller; fits neatly under a window.",
+   "specs": [
+    [
+     "model",
+     "FL-34N Slim"
+    ],
+    [
+     "group",
+     "Fan coils"
+    ],
+    [
+     "power",
+     "1.8",
+     "kw"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Hz"
+    ]
+   ],
+   "q": "fl-34n slim fl34n slim callone вентара слим ventara slim fancoil фанкойл fankoyl 1,8"
+  },
+  {
+   "code": "FL-51N Slim",
+   "cat": "Fan coils",
+   "sub": "Ventara Slim · 190 mm",
+   "desc": "CALLONE Ventara Slim FL-51N slim fan coil — 2.7 kW, only 190 mm deep, 220 V / 50 Hz. Heats and cools a room from a boiler or chiller; fits neatly under a window.",
+   "specs": [
+    [
+     "model",
+     "FL-51N Slim"
+    ],
+    [
+     "group",
+     "Fan coils"
+    ],
+    [
+     "power",
+     "2.7",
+     "kw"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Hz"
+    ]
+   ],
+   "q": "fl-51n slim fl51n slim callone вентара слим ventara slim fancoil фанкойл fankoyl 2,7"
+  },
+  {
+   "code": "FL-68N Slim",
+   "cat": "Fan coils",
+   "sub": "Ventara Slim · 190 mm",
+   "desc": "CALLONE Ventara Slim FL-68N slim fan coil — 3.5 kW, only 190 mm deep, 220 V / 50 Hz. Heats and cools a room from a boiler or chiller; fits neatly under a window.",
+   "specs": [
+    [
+     "model",
+     "FL-68N Slim"
+    ],
+    [
+     "group",
+     "Fan coils"
+    ],
+    [
+     "power",
+     "3.5",
+     "kw"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Hz"
+    ]
+   ],
+   "q": "fl-68n slim fl68n slim callone вентара слим ventara slim fancoil фанкойл fankoyl 3,5"
+  },
+  {
+   "code": "M2 Slim",
+   "cat": "Fan coils",
+   "sub": "Ventara Slim · 140 mm",
+   "desc": "CALLONE Ventara Slim M2 slim fan coil — 1.6 kW, only 140 mm deep, 220 V / 50 Hz. Heats and cools a room from a boiler or chiller; fits neatly under a window.",
+   "specs": [
+    [
+     "model",
+     "M2 Slim"
+    ],
+    [
+     "group",
+     "Fan coils"
+    ],
+    [
+     "power",
+     "1.6",
+     "kw"
+    ],
+    [
+     "depth",
+     "140",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Hz"
+    ]
+   ],
+   "q": "m2 slim m2 slim callone вентара слим ventara slim fancoil фанкойл fankoyl 1,6"
+  },
+  {
+   "code": "M3 Slim",
+   "cat": "Fan coils",
+   "sub": "Ventara Slim · 140 mm",
+   "desc": "CALLONE Ventara Slim M3 slim fan coil — 2.7 kW, only 140 mm deep, 220 V / 50 Hz. Heats and cools a room from a boiler or chiller; fits neatly under a window.",
+   "specs": [
+    [
+     "model",
+     "M3 Slim"
+    ],
+    [
+     "group",
+     "Fan coils"
+    ],
+    [
+     "power",
+     "2.7",
+     "kw"
+    ],
+    [
+     "depth",
+     "140",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Hz"
+    ]
+   ],
+   "q": "m3 slim m3 slim callone вентара слим ventara slim fancoil фанкойл fankoyl 2,7"
   }
  ]
 }

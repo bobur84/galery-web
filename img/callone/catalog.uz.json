@@ -830,6 +830,161 @@
     ]
    ],
    "q": "fl-85n fl85n callone fancoil фанкойл fankoyl 4,5"
+  },
+  {
+   "code": "FL-34N Slim",
+   "cat": "Fankoyllar",
+   "sub": "Ventara Slim · 190 mm",
+   "desc": "CALLONE «Ventara Slim» FL-34N yupqa fankoyli — 1,8 kVt, korpus chuqurligi atigi 190 mm, 220 V / 50 Gs. Qozon yoki chiller orqali xonani isitadi va sovutadi, deraza ostiga qulay.",
+   "specs": [
+    [
+     "model",
+     "FL-34N Slim"
+    ],
+    [
+     "group",
+     "Fankoyllar"
+    ],
+    [
+     "power",
+     "1,8",
+     "kw"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Gs"
+    ]
+   ],
+   "q": "fl-34n slim fl34n slim callone вентара слим ventara slim fancoil фанкойл fankoyl 1,8"
+  },
+  {
+   "code": "FL-51N Slim",
+   "cat": "Fankoyllar",
+   "sub": "Ventara Slim · 190 mm",
+   "desc": "CALLONE «Ventara Slim» FL-51N yupqa fankoyli — 2,7 kVt, korpus chuqurligi atigi 190 mm, 220 V / 50 Gs. Qozon yoki chiller orqali xonani isitadi va sovutadi, deraza ostiga qulay.",
+   "specs": [
+    [
+     "model",
+     "FL-51N Slim"
+    ],
+    [
+     "group",
+     "Fankoyllar"
+    ],
+    [
+     "power",
+     "2,7",
+     "kw"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Gs"
+    ]
+   ],
+   "q": "fl-51n slim fl51n slim callone вентара слим ventara slim fancoil фанкойл fankoyl 2,7"
+  },
+  {
+   "code": "FL-68N Slim",
+   "cat": "Fankoyllar",
+   "sub": "Ventara Slim · 190 mm",
+   "desc": "CALLONE «Ventara Slim» FL-68N yupqa fankoyli — 3,5 kVt, korpus chuqurligi atigi 190 mm, 220 V / 50 Gs. Qozon yoki chiller orqali xonani isitadi va sovutadi, deraza ostiga qulay.",
+   "specs": [
+    [
+     "model",
+     "FL-68N Slim"
+    ],
+    [
+     "group",
+     "Fankoyllar"
+    ],
+    [
+     "power",
+     "3,5",
+     "kw"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Gs"
+    ]
+   ],
+   "q": "fl-68n slim fl68n slim callone вентара слим ventara slim fancoil фанкойл fankoyl 3,5"
+  },
+  {
+   "code": "M2 Slim",
+   "cat": "Fankoyllar",
+   "sub": "Ventara Slim · 140 mm",
+   "desc": "CALLONE «Ventara Slim» M2 yupqa fankoyli — 1,6 kVt, korpus chuqurligi atigi 140 mm, 220 V / 50 Gs. Qozon yoki chiller orqali xonani isitadi va sovutadi, deraza ostiga qulay.",
+   "specs": [
+    [
+     "model",
+     "M2 Slim"
+    ],
+    [
+     "group",
+     "Fankoyllar"
+    ],
+    [
+     "power",
+     "1,6",
+     "kw"
+    ],
+    [
+     "depth",
+     "140",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Gs"
+    ]
+   ],
+   "q": "m2 slim m2 slim callone вентара слим ventara slim fancoil фанкойл fankoyl 1,6"
+  },
+  {
+   "code": "M3 Slim",
+   "cat": "Fankoyllar",
+   "sub": "Ventara Slim · 140 mm",
+   "desc": "CALLONE «Ventara Slim» M3 yupqa fankoyli — 2,7 kVt, korpus chuqurligi atigi 140 mm, 220 V / 50 Gs. Qozon yoki chiller orqali xonani isitadi va sovutadi, deraza ostiga qulay.",
+   "specs": [
+    [
+     "model",
+     "M3 Slim"
+    ],
+    [
+     "group",
+     "Fankoyllar"
+    ],
+    [
+     "power",
+     "2,7",
+     "kw"
+    ],
+    [
+     "depth",
+     "140",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Gs"
+    ]
+   ],
+   "q": "m3 slim m3 slim callone вентара слим ventara slim fancoil фанкойл fankoyl 2,7"
   }
  ]
 }
