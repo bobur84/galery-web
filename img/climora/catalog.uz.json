@@ -1,0 +1,327 @@
+{
+ "brand": "CLIMORA",
+ "mosaic": false,
+ "groups": [
+  "Slim 190 fankoyllari"
+ ],
+ "items": [
+  {
+   "code": "HF-34",
+   "cat": "Slim 190 fankoyllari",
+   "sub": "Slim 190 fankoyllari",
+   "photo": "/img/climora/climora-slim-190.jpg",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "Ochiq oʻrnatiladigan CLIMORA Slim vertikal pol fankoyli: 1,8 kVt, 340 m³/soat, uzunligi 790 mm, balandligi 645 mm, chuqurligi atigi 190 mm — deraza ostiga sigʻadi va deyarli joy egallamaydi. Qozondan issiq suv — isitadi, chillerdan sovuq suv — sovutadi; havo yuqoriga chiqadi. Shovqinsiz DC dvigatel, 220 V / 50 Gs.",
+   "specs": [
+    [
+     "model",
+     "HF-34"
+    ],
+    [
+     "power",
+     "1,8",
+     "kw"
+    ],
+    [
+     "air",
+     "340",
+     "m3h"
+    ],
+    [
+     "len",
+     "790",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Gs"
+    ],
+    [
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
+    ]
+   ],
+   "q": "hf-34 hf34 climora климора fancoil фанкойл fankoyl slim 190 1,8"
+  },
+  {
+   "code": "HF-51",
+   "cat": "Slim 190 fankoyllari",
+   "sub": "Slim 190 fankoyllari",
+   "photo": "/img/climora/climora-slim-190.jpg",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "Ochiq oʻrnatiladigan CLIMORA Slim vertikal pol fankoyli: 2,7 kVt, 510 m³/soat, uzunligi 940 mm, balandligi 645 mm, chuqurligi atigi 190 mm — deraza ostiga sigʻadi va deyarli joy egallamaydi. Qozondan issiq suv — isitadi, chillerdan sovuq suv — sovutadi; havo yuqoriga chiqadi. Shovqinsiz DC dvigatel, 220 V / 50 Gs.",
+   "specs": [
+    [
+     "model",
+     "HF-51"
+    ],
+    [
+     "power",
+     "2,7",
+     "kw"
+    ],
+    [
+     "air",
+     "510",
+     "m3h"
+    ],
+    [
+     "len",
+     "940",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Gs"
+    ],
+    [
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
+    ]
+   ],
+   "q": "hf-51 hf51 climora климора fancoil фанкойл fankoyl slim 190 2,7"
+  },
+  {
+   "code": "HF-68",
+   "cat": "Slim 190 fankoyllari",
+   "sub": "Slim 190 fankoyllari",
+   "photo": "/img/climora/climora-slim-190.jpg",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "Ochiq oʻrnatiladigan CLIMORA Slim vertikal pol fankoyli: 3,6 kVt, 680 m³/soat, uzunligi 980 mm, balandligi 645 mm, chuqurligi atigi 190 mm — deraza ostiga sigʻadi va deyarli joy egallamaydi. Qozondan issiq suv — isitadi, chillerdan sovuq suv — sovutadi; havo yuqoriga chiqadi. Shovqinsiz DC dvigatel, 220 V / 50 Gs.",
+   "specs": [
+    [
+     "model",
+     "HF-68"
+    ],
+    [
+     "power",
+     "3,6",
+     "kw"
+    ],
+    [
+     "air",
+     "680",
+     "m3h"
+    ],
+    [
+     "len",
+     "980",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Gs"
+    ],
+    [
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
+    ]
+   ],
+   "q": "hf-68 hf68 climora климора fancoil фанкойл fankoyl slim 190 3,6"
+  },
+  {
+   "code": "HF-85",
+   "cat": "Slim 190 fankoyllari",
+   "sub": "Slim 190 fankoyllari",
+   "photo": "/img/climora/climora-slim-190.jpg",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "Ochiq oʻrnatiladigan CLIMORA Slim vertikal pol fankoyli: 4,5 kVt, 850 m³/soat, uzunligi 1100 mm, balandligi 645 mm, chuqurligi atigi 190 mm — deraza ostiga sigʻadi va deyarli joy egallamaydi. Qozondan issiq suv — isitadi, chillerdan sovuq suv — sovutadi; havo yuqoriga chiqadi. Shovqinsiz DC dvigatel, 220 V / 50 Gs.",
+   "specs": [
+    [
+     "model",
+     "HF-85"
+    ],
+    [
+     "power",
+     "4,5",
+     "kw"
+    ],
+    [
+     "air",
+     "850",
+     "m3h"
+    ],
+    [
+     "len",
+     "1100",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Gs"
+    ],
+    [
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
+    ]
+   ],
+   "q": "hf-85 hf85 climora климора fancoil фанкойл fankoyl slim 190 4,5"
+  },
+  {
+   "code": "HF-102",
+   "cat": "Slim 190 fankoyllari",
+   "sub": "Slim 190 fankoyllari",
+   "photo": "/img/climora/climora-slim-190.jpg",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "Ochiq oʻrnatiladigan CLIMORA Slim vertikal pol fankoyli: 5,4 kVt, 1 020 m³/soat, uzunligi 1260 mm, balandligi 645 mm, chuqurligi atigi 190 mm — deraza ostiga sigʻadi va deyarli joy egallamaydi. Qozondan issiq suv — isitadi, chillerdan sovuq suv — sovutadi; havo yuqoriga chiqadi. Shovqinsiz DC dvigatel, 220 V / 50 Gs.",
+   "specs": [
+    [
+     "model",
+     "HF-102"
+    ],
+    [
+     "power",
+     "5,4",
+     "kw"
+    ],
+    [
+     "air",
+     "1 020",
+     "m3h"
+    ],
+    [
+     "len",
+     "1260",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Gs"
+    ],
+    [
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
+    ]
+   ],
+   "q": "hf-102 hf102 climora климора fancoil фанкойл fankoyl slim 190 5,4"
+  },
+  {
+   "code": "HF-170",
+   "cat": "Slim 190 fankoyllari",
+   "sub": "Slim 190 fankoyllari",
+   "photo": "/img/climora/climora-slim-190.jpg",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "Ochiq oʻrnatiladigan CLIMORA Slim vertikal pol fankoyli: 9,0 kVt, 1 700 m³/soat, uzunligi 1680 mm, balandligi 645 mm, chuqurligi atigi 190 mm — deraza ostiga sigʻadi va deyarli joy egallamaydi. Qozondan issiq suv — isitadi, chillerdan sovuq suv — sovutadi; havo yuqoriga chiqadi. Shovqinsiz DC dvigatel, 220 V / 50 Gs.",
+   "specs": [
+    [
+     "model",
+     "HF-170"
+    ],
+    [
+     "power",
+     "9,0",
+     "kw"
+    ],
+    [
+     "air",
+     "1 700",
+     "m3h"
+    ],
+    [
+     "len",
+     "1680",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Gs"
+    ],
+    [
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
+    ]
+   ],
+   "q": "hf-170 hf170 climora климора fancoil фанкойл fankoyl slim 190 9,0"
+  }
+ ]
+}
