@@ -383,12 +383,13 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 /* ---------- каталог бренда (TRIMLINE) ---------- */
 .bk-hero{background:var(--band)}
 /* шапка каталога бренда — только текст, по центру */
-.bk-hero-txt{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:900px;margin:0 auto;padding:80px 40px 76px}
+.bk-hero-txt{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:900px;margin:0 auto;padding:40px 40px 34px}
 .bk-hero .crumbs,.bk-hero .eyebrow{justify-content:center}
-.bk-hero h1{font-size:clamp(48px,6vw,88px);letter-spacing:.1em;margin-bottom:16px}
+.bk-hero .crumbs{margin-bottom:12px}.bk-hero .eyebrow{margin-bottom:8px}.bk-hero .bk-stats+.btn{margin-top:22px}
+.bk-hero h1{font-size:clamp(40px,4.6vw,64px);letter-spacing:.1em;margin-bottom:10px}
 .bk-hero .lead{max-width:600px;color:var(--text)}
-.bk-stats{display:flex;justify-content:center;gap:56px;margin:34px 0;padding-top:26px;border-top:1px solid rgba(0,0,0,.15);align-self:stretch}
-.bk-stats b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.15;color:var(--ink)}
+.bk-stats{display:flex;justify-content:center;gap:56px;margin:20px 0 0;padding-top:16px;border-top:1px solid rgba(0,0,0,.15);align-self:stretch}
+.bk-stats b{display:block;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.15;color:var(--ink)}
 .bk-stats span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .bk-bar{border-bottom:1px solid var(--line);background:var(--bg)}
 .bk-bar-in{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
@@ -528,7 +529,7 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
   .strip-3d{border-left:0;padding:14px 0 4px}
   .home .nav.open .strip{background:transparent}
   .about-grid .mosaic{order:0}
-  .bk-hero-txt{padding:56px 24px}
+  .bk-hero-txt{padding:30px 20px 26px}
   .about-grid{gap:48px}
   .tiles,.tiles-4{grid-template-columns:repeat(2,1fr)}
   .tiles.tiles-5{grid-template-columns:none;grid-auto-columns:calc((100% - 24px)/2)}
