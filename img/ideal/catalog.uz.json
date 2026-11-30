@@ -1142,16 +1142,16 @@
 "opt_label": "o_color"
 },
 {
-"code": "ИД80",
+"code": "ИД-ПФ80",
 "cat": "Plintuslar",
-"sub": "Dyura · 80 mm",
+"sub": "Dyura figurali · 80 mm",
 "photo": "/img/ideal/id80/00.jpg",
 "fit": "w",
-"desc": "IDEAL «Dyura» 80 mm figurali plintus — qattiqlik qovurgʻali va yumshoq qirrali yaxlit PVX profil. Profil: figurali, yumaloq yoki toʻgʻri burchakli, uzunligi 2,2 m.",
+"desc": "IDEAL «Dyura» 80 mm plintus — qattiqlik qovurgʻali va yumshoq qirrali yaxlit PVX profil. Uzunligi 2,2 m, ranglar: 6. 80 mm — figurali, yumaloq va toʻgʻri burchakli profil; 100 mm — figurali va toʻgʻri burchakli.",
 "specs": [
 [
 "model",
-"ИД80"
+"ИД-ПФ80"
 ],
 [
 "group",
@@ -1173,116 +1173,198 @@
 ],
 [
 "colors",
-"18"
+"6"
 ]
 ],
-"q": "ид80 иd80 dyura · 80 mm ideal идеал dyura figurali · 001 oq figurali · 037 sutrang oq figurali · 033 krem-oq figurali · 002 och kulrang figurali · 036 platina kulrang figurali · 093 grafit yumaloq · 001 oq yumaloq · 037 sutrang oq yumaloq · 033 krem-oq yumaloq · 002 och kulrang yumaloq · 036 platina kulrang yumaloq · 093 grafit toʻgʻri burchakli · 001 oq toʻgʻri burchakli · 037 sutrang oq toʻgʻri burchakli · 033 krem-oq toʻgʻri burchakli · 002 och kulrang toʻgʻri burchakli · 036 platina kulrang toʻgʻri burchakli · 093 grafit",
+"q": "ид-пф80 иd-пф80 dyura figurali · 80 mm ideal идеал dyura figurali 001 oq 037 sutrang oq 033 krem-oq 002 och kulrang 036 platina kulrang 093 grafit",
 "opts": [
 {
-"t": "figurali · 001 Oq",
+"t": "001 Oq",
 "ph": "/img/ideal/id80/00.jpg",
 "c": "#e3e3e3"
 },
 {
-"t": "figurali · 037 Sutrang oq",
+"t": "037 Sutrang oq",
 "ph": "/img/ideal/id80/01.jpg",
 "c": "#ebe9e5"
 },
 {
-"t": "figurali · 033 Krem-oq",
+"t": "033 Krem-oq",
 "ph": "/img/ideal/id80/02.jpg",
 "c": "#e7e0d8"
 },
 {
-"t": "figurali · 002 Och kulrang",
+"t": "002 Och kulrang",
 "ph": "/img/ideal/id80/03.jpg",
 "c": "#bcbab9"
 },
 {
-"t": "figurali · 036 Platina kulrang",
+"t": "036 Platina kulrang",
 "ph": "/img/ideal/id80/04.jpg",
 "c": "#867e77"
 },
 {
-"t": "figurali · 093 Grafit",
+"t": "093 Grafit",
 "ph": "/img/ideal/id80/05.jpg",
 "c": "#4c4c4c"
-},
-{
-"t": "yumaloq · 001 Oq",
-"ph": "/img/ideal/id80/06.jpg",
-"c": "#e3e3e3"
-},
-{
-"t": "yumaloq · 037 Sutrang oq",
-"ph": "/img/ideal/id80/07.jpg",
-"c": "#ebe9e5"
-},
-{
-"t": "yumaloq · 033 Krem-oq",
-"ph": "/img/ideal/id80/08.jpg",
-"c": "#e6dfd6"
-},
-{
-"t": "yumaloq · 002 Och kulrang",
-"ph": "/img/ideal/id80/09.jpg",
-"c": "#bab9b8"
-},
-{
-"t": "yumaloq · 036 Platina kulrang",
-"ph": "/img/ideal/id80/10.jpg",
-"c": "#857d76"
-},
-{
-"t": "yumaloq · 093 Grafit",
-"ph": "/img/ideal/id80/11.jpg",
-"c": "#4b4b4b"
-},
-{
-"t": "toʻgʻri burchakli · 001 Oq",
-"ph": "/img/ideal/id80/12.jpg",
-"c": "#e3e3e3"
-},
-{
-"t": "toʻgʻri burchakli · 037 Sutrang oq",
-"ph": "/img/ideal/id80/13.jpg",
-"c": "#ebe9e5"
-},
-{
-"t": "toʻgʻri burchakli · 033 Krem-oq",
-"ph": "/img/ideal/id80/14.jpg",
-"c": "#e6dfd6"
-},
-{
-"t": "toʻgʻri burchakli · 002 Och kulrang",
-"ph": "/img/ideal/id80/15.jpg",
-"c": "#b8b7b6"
-},
-{
-"t": "toʻgʻri burchakli · 036 Platina kulrang",
-"ph": "/img/ideal/id80/16.jpg",
-"c": "#847c74"
-},
-{
-"t": "toʻgʻri burchakli · 093 Grafit",
-"ph": "/img/ideal/id80/17.jpg",
-"c": "#4a4a4a"
 }
 ],
 "opt_label": "o_color",
 "draw": "/img/ideal/draw/id80.jpg"
 },
 {
-"code": "ИД100",
+"code": "ИД-ПО80",
 "cat": "Plintuslar",
-"sub": "Dyura · 100 mm",
-"photo": "/img/ideal/id100/00.jpg",
+"sub": "Dyura yumaloq · 80 mm",
+"photo": "/img/ideal/id80/06.jpg",
 "fit": "w",
-"desc": "IDEAL «Dyura» 100 mm figurali plintus — qattiqlik qovurgʻali va yumshoq qirrali yaxlit PVX profil. Profil: figurali, yumaloq yoki toʻgʻri burchakli, uzunligi 2,2 m.",
+"desc": "IDEAL «Dyura» 80 mm plintus — qattiqlik qovurgʻali va yumshoq qirrali yaxlit PVX profil. Uzunligi 2,2 m, ranglar: 6. 80 mm — figurali, yumaloq va toʻgʻri burchakli profil; 100 mm — figurali va toʻgʻri burchakli.",
 "specs": [
 [
 "model",
-"ИД100"
+"ИД-ПО80"
+],
+[
+"group",
+"Plintuslar"
+],
+[
+"height",
+"80",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVX"
+],
+[
+"colors",
+"6"
+]
+],
+"q": "ид-по80 иd-по80 dyura yumaloq · 80 mm ideal идеал dyura yumaloq 001 oq 037 sutrang oq 033 krem-oq 002 och kulrang 036 platina kulrang 093 grafit",
+"opts": [
+{
+"t": "001 Oq",
+"ph": "/img/ideal/id80/06.jpg",
+"c": "#e3e3e3"
+},
+{
+"t": "037 Sutrang oq",
+"ph": "/img/ideal/id80/07.jpg",
+"c": "#ebe9e5"
+},
+{
+"t": "033 Krem-oq",
+"ph": "/img/ideal/id80/08.jpg",
+"c": "#e6dfd6"
+},
+{
+"t": "002 Och kulrang",
+"ph": "/img/ideal/id80/09.jpg",
+"c": "#bab9b8"
+},
+{
+"t": "036 Platina kulrang",
+"ph": "/img/ideal/id80/10.jpg",
+"c": "#857d76"
+},
+{
+"t": "093 Grafit",
+"ph": "/img/ideal/id80/11.jpg",
+"c": "#4b4b4b"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/id80b.jpg"
+},
+{
+"code": "ИД-ПП80",
+"cat": "Plintuslar",
+"sub": "Dyura toʻgʻri burchakli · 80 mm",
+"photo": "/img/ideal/id80/12.jpg",
+"fit": "w",
+"desc": "IDEAL «Dyura» 80 mm plintus — qattiqlik qovurgʻali va yumshoq qirrali yaxlit PVX profil. Uzunligi 2,2 m, ranglar: 6. 80 mm — figurali, yumaloq va toʻgʻri burchakli profil; 100 mm — figurali va toʻgʻri burchakli.",
+"specs": [
+[
+"model",
+"ИД-ПП80"
+],
+[
+"group",
+"Plintuslar"
+],
+[
+"height",
+"80",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVX"
+],
+[
+"colors",
+"6"
+]
+],
+"q": "ид-пп80 иd-пп80 dyura toʻgʻri burchakli · 80 mm ideal идеал dyura toʻgʻri burchakli 001 oq 037 sutrang oq 033 krem-oq 002 och kulrang 036 platina kulrang 093 grafit",
+"opts": [
+{
+"t": "001 Oq",
+"ph": "/img/ideal/id80/12.jpg",
+"c": "#e3e3e3"
+},
+{
+"t": "037 Sutrang oq",
+"ph": "/img/ideal/id80/13.jpg",
+"c": "#ebe9e5"
+},
+{
+"t": "033 Krem-oq",
+"ph": "/img/ideal/id80/14.jpg",
+"c": "#e6dfd6"
+},
+{
+"t": "002 Och kulrang",
+"ph": "/img/ideal/id80/15.jpg",
+"c": "#b8b7b6"
+},
+{
+"t": "036 Platina kulrang",
+"ph": "/img/ideal/id80/16.jpg",
+"c": "#847c74"
+},
+{
+"t": "093 Grafit",
+"ph": "/img/ideal/id80/17.jpg",
+"c": "#4a4a4a"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/id80c.jpg"
+},
+{
+"code": "ИД-ПФ100",
+"cat": "Plintuslar",
+"sub": "Dyura figurali · 100 mm",
+"photo": "/img/ideal/id100/00.jpg",
+"fit": "w",
+"desc": "IDEAL «Dyura» 100 mm plintus — qattiqlik qovurgʻali va yumshoq qirrali yaxlit PVX profil. Uzunligi 2,2 m, ranglar: 1. 80 mm — figurali, yumaloq va toʻgʻri burchakli profil; 100 mm — figurali va toʻgʻri burchakli.",
+"specs": [
+[
+"model",
+"ИД-ПФ100"
 ],
 [
 "group",
@@ -1304,24 +1386,49 @@
 ],
 [
 "colors",
-"2"
+"1"
 ]
 ],
-"q": "ид100 иd100 dyura · 100 mm ideal идеал dyura figurali · 001 oq toʻgʻri burchakli · 001 oq",
-"opts": [
-{
-"t": "figurali · 001 Oq",
-"ph": "/img/ideal/id100/00.jpg",
-"c": "#ececec"
+"q": "ид-пф100 иd-пф100 dyura figurali · 100 mm ideal идеал dyura figurali 001 oq",
+"draw": "/img/ideal/draw/id100.jpg"
 },
 {
-"t": "toʻgʻri burchakli · 001 Oq",
-"ph": "/img/ideal/id100/01.jpg",
-"c": "#e3e3e3"
-}
+"code": "ИД-ПП100",
+"cat": "Plintuslar",
+"sub": "Dyura toʻgʻri burchakli · 100 mm",
+"photo": "/img/ideal/id100/01.jpg",
+"fit": "w",
+"desc": "IDEAL «Dyura» 100 mm plintus — qattiqlik qovurgʻali va yumshoq qirrali yaxlit PVX profil. Uzunligi 2,2 m, ranglar: 1. 80 mm — figurali, yumaloq va toʻgʻri burchakli profil; 100 mm — figurali va toʻgʻri burchakli.",
+"specs": [
+[
+"model",
+"ИД-ПП100"
 ],
-"opt_label": "o_color",
-"draw": "/img/ideal/draw/id100.jpg"
+[
+"group",
+"Plintuslar"
+],
+[
+"height",
+"100",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVX"
+],
+[
+"colors",
+"1"
+]
+],
+"q": "ид-пп100 иd-пп100 dyura toʻgʻri burchakli · 100 mm ideal идеал dyura toʻgʻri burchakli 001 oq",
+"draw": "/img/ideal/draw/id100b.jpg"
 },
 {
 "code": "СТ80",

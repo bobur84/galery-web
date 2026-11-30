@@ -1142,16 +1142,16 @@
 "opt_label": "o_color"
 },
 {
-"code": "ИД80",
+"code": "ИД-ПФ80",
 "cat": "Skirting boards",
-"sub": "Dura · 80 mm",
+"sub": "Dura shaped · 80 mm",
 "photo": "/img/ideal/id80/00.jpg",
 "fit": "w",
-"desc": "IDEAL Dura 80 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. Shaped, rounded or square profile, 2.2 m long.",
+"desc": "IDEAL Dura 80 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. 2.2 m long, colours: 6. 80 mm comes in shaped, rounded and square profiles; 100 mm in shaped and square.",
 "specs": [
 [
 "model",
-"ИД80"
+"ИД-ПФ80"
 ],
 [
 "group",
@@ -1173,116 +1173,198 @@
 ],
 [
 "colors",
-"18"
+"6"
 ]
 ],
-"q": "ид80 иd80 dura · 80 mm ideal идеал dura shaped · 001 white shaped · 037 milk white shaped · 033 cream white shaped · 002 light grey shaped · 036 platinum grey shaped · 093 graphite rounded · 001 white rounded · 037 milk white rounded · 033 cream white rounded · 002 light grey rounded · 036 platinum grey rounded · 093 graphite square · 001 white square · 037 milk white square · 033 cream white square · 002 light grey square · 036 platinum grey square · 093 graphite",
+"q": "ид-пф80 иd-пф80 dura shaped · 80 mm ideal идеал dura shaped 001 white 037 milk white 033 cream white 002 light grey 036 platinum grey 093 graphite",
 "opts": [
 {
-"t": "shaped · 001 White",
+"t": "001 White",
 "ph": "/img/ideal/id80/00.jpg",
 "c": "#e3e3e3"
 },
 {
-"t": "shaped · 037 Milk white",
+"t": "037 Milk white",
 "ph": "/img/ideal/id80/01.jpg",
 "c": "#ebe9e5"
 },
 {
-"t": "shaped · 033 Cream white",
+"t": "033 Cream white",
 "ph": "/img/ideal/id80/02.jpg",
 "c": "#e7e0d8"
 },
 {
-"t": "shaped · 002 Light grey",
+"t": "002 Light grey",
 "ph": "/img/ideal/id80/03.jpg",
 "c": "#bcbab9"
 },
 {
-"t": "shaped · 036 Platinum grey",
+"t": "036 Platinum grey",
 "ph": "/img/ideal/id80/04.jpg",
 "c": "#867e77"
 },
 {
-"t": "shaped · 093 Graphite",
+"t": "093 Graphite",
 "ph": "/img/ideal/id80/05.jpg",
 "c": "#4c4c4c"
-},
-{
-"t": "rounded · 001 White",
-"ph": "/img/ideal/id80/06.jpg",
-"c": "#e3e3e3"
-},
-{
-"t": "rounded · 037 Milk white",
-"ph": "/img/ideal/id80/07.jpg",
-"c": "#ebe9e5"
-},
-{
-"t": "rounded · 033 Cream white",
-"ph": "/img/ideal/id80/08.jpg",
-"c": "#e6dfd6"
-},
-{
-"t": "rounded · 002 Light grey",
-"ph": "/img/ideal/id80/09.jpg",
-"c": "#bab9b8"
-},
-{
-"t": "rounded · 036 Platinum grey",
-"ph": "/img/ideal/id80/10.jpg",
-"c": "#857d76"
-},
-{
-"t": "rounded · 093 Graphite",
-"ph": "/img/ideal/id80/11.jpg",
-"c": "#4b4b4b"
-},
-{
-"t": "square · 001 White",
-"ph": "/img/ideal/id80/12.jpg",
-"c": "#e3e3e3"
-},
-{
-"t": "square · 037 Milk white",
-"ph": "/img/ideal/id80/13.jpg",
-"c": "#ebe9e5"
-},
-{
-"t": "square · 033 Cream white",
-"ph": "/img/ideal/id80/14.jpg",
-"c": "#e6dfd6"
-},
-{
-"t": "square · 002 Light grey",
-"ph": "/img/ideal/id80/15.jpg",
-"c": "#b8b7b6"
-},
-{
-"t": "square · 036 Platinum grey",
-"ph": "/img/ideal/id80/16.jpg",
-"c": "#847c74"
-},
-{
-"t": "square · 093 Graphite",
-"ph": "/img/ideal/id80/17.jpg",
-"c": "#4a4a4a"
 }
 ],
 "opt_label": "o_color",
 "draw": "/img/ideal/draw/id80.jpg"
 },
 {
-"code": "ИД100",
+"code": "ИД-ПО80",
 "cat": "Skirting boards",
-"sub": "Dura · 100 mm",
-"photo": "/img/ideal/id100/00.jpg",
+"sub": "Dura rounded · 80 mm",
+"photo": "/img/ideal/id80/06.jpg",
 "fit": "w",
-"desc": "IDEAL Dura 100 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. Shaped, rounded or square profile, 2.2 m long.",
+"desc": "IDEAL Dura 80 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. 2.2 m long, colours: 6. 80 mm comes in shaped, rounded and square profiles; 100 mm in shaped and square.",
 "specs": [
 [
 "model",
-"ИД100"
+"ИД-ПО80"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"80",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"6"
+]
+],
+"q": "ид-по80 иd-по80 dura rounded · 80 mm ideal идеал dura rounded 001 white 037 milk white 033 cream white 002 light grey 036 platinum grey 093 graphite",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/id80/06.jpg",
+"c": "#e3e3e3"
+},
+{
+"t": "037 Milk white",
+"ph": "/img/ideal/id80/07.jpg",
+"c": "#ebe9e5"
+},
+{
+"t": "033 Cream white",
+"ph": "/img/ideal/id80/08.jpg",
+"c": "#e6dfd6"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/id80/09.jpg",
+"c": "#bab9b8"
+},
+{
+"t": "036 Platinum grey",
+"ph": "/img/ideal/id80/10.jpg",
+"c": "#857d76"
+},
+{
+"t": "093 Graphite",
+"ph": "/img/ideal/id80/11.jpg",
+"c": "#4b4b4b"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/id80b.jpg"
+},
+{
+"code": "ИД-ПП80",
+"cat": "Skirting boards",
+"sub": "Dura square · 80 mm",
+"photo": "/img/ideal/id80/12.jpg",
+"fit": "w",
+"desc": "IDEAL Dura 80 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. 2.2 m long, colours: 6. 80 mm comes in shaped, rounded and square profiles; 100 mm in shaped and square.",
+"specs": [
+[
+"model",
+"ИД-ПП80"
+],
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"80",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"6"
+]
+],
+"q": "ид-пп80 иd-пп80 dura square · 80 mm ideal идеал dura square 001 white 037 milk white 033 cream white 002 light grey 036 platinum grey 093 graphite",
+"opts": [
+{
+"t": "001 White",
+"ph": "/img/ideal/id80/12.jpg",
+"c": "#e3e3e3"
+},
+{
+"t": "037 Milk white",
+"ph": "/img/ideal/id80/13.jpg",
+"c": "#ebe9e5"
+},
+{
+"t": "033 Cream white",
+"ph": "/img/ideal/id80/14.jpg",
+"c": "#e6dfd6"
+},
+{
+"t": "002 Light grey",
+"ph": "/img/ideal/id80/15.jpg",
+"c": "#b8b7b6"
+},
+{
+"t": "036 Platinum grey",
+"ph": "/img/ideal/id80/16.jpg",
+"c": "#847c74"
+},
+{
+"t": "093 Graphite",
+"ph": "/img/ideal/id80/17.jpg",
+"c": "#4a4a4a"
+}
+],
+"opt_label": "o_color",
+"draw": "/img/ideal/draw/id80c.jpg"
+},
+{
+"code": "ИД-ПФ100",
+"cat": "Skirting boards",
+"sub": "Dura shaped · 100 mm",
+"photo": "/img/ideal/id100/00.jpg",
+"fit": "w",
+"desc": "IDEAL Dura 100 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. 2.2 m long, colours: 1. 80 mm comes in shaped, rounded and square profiles; 100 mm in shaped and square.",
+"specs": [
+[
+"model",
+"ИД-ПФ100"
 ],
 [
 "group",
@@ -1304,24 +1386,49 @@
 ],
 [
 "colors",
-"2"
+"1"
 ]
 ],
-"q": "ид100 иd100 dura · 100 mm ideal идеал dura shaped · 001 white square · 001 white",
-"opts": [
-{
-"t": "shaped · 001 White",
-"ph": "/img/ideal/id100/00.jpg",
-"c": "#ececec"
+"q": "ид-пф100 иd-пф100 dura shaped · 100 mm ideal идеал dura shaped 001 white",
+"draw": "/img/ideal/draw/id100.jpg"
 },
 {
-"t": "square · 001 White",
-"ph": "/img/ideal/id100/01.jpg",
-"c": "#e3e3e3"
-}
+"code": "ИД-ПП100",
+"cat": "Skirting boards",
+"sub": "Dura square · 100 mm",
+"photo": "/img/ideal/id100/01.jpg",
+"fit": "w",
+"desc": "IDEAL Dura 100 mm skirting — a solid PVC profile with stiffening ribs and soft edges for a statement floor finish. 2.2 m long, colours: 1. 80 mm comes in shaped, rounded and square profiles; 100 mm in shaped and square.",
+"specs": [
+[
+"model",
+"ИД-ПП100"
 ],
-"opt_label": "o_color",
-"draw": "/img/ideal/draw/id100.jpg"
+[
+"group",
+"Skirting boards"
+],
+[
+"height",
+"100",
+"mm"
+],
+[
+"len",
+"2200",
+"mm"
+],
+[
+"material",
+"PVC"
+],
+[
+"colors",
+"1"
+]
+],
+"q": "ид-пп100 иd-пп100 dura square · 100 mm ideal идеал dura square 001 white",
+"draw": "/img/ideal/draw/id100b.jpg"
 },
 {
 "code": "СТ80",
