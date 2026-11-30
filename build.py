@@ -177,7 +177,7 @@ DIRECTIONS = [
     {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", "artfloor")]},
     {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("{{bc.bambuk_name}}", "bambuk")]},
     {"slug": "santehnika", "key": "c5", "brands": [
-        ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim"), ("CLIMORA", "climora")]},
+        ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim"), ("CLIMORA", "climora"), ("CALLONE", "callone")]},
     {"slug": "dveri",      "key": "c6", "brands": [("UNICADOORS", "unicadoors")]},
 ]
 
@@ -212,6 +212,10 @@ CATALOGS = [
     {"slug": "unicadoors", "name": "UNICADOORS", "dir": 4, "search": "bc.search_model",
      "feed": "/img/unicadoors/catalog.{lang}.json",
      "stats": [("all", "bc.s_models"), ("groups", "bc.s_colls"), ("vars", "bc.s_vers")]},
+    # Котлы и фанкойлы CALLONE: список моделей на сайте (img/callone/), фото пока нет.
+    {"slug": "callone", "name": "CALLONE", "dir": 3, "search": "bc.search_model",
+     "feed": "/img/callone/catalog.{lang}.json",
+     "stats": [("all", "bc.s_models"), ("groups", "bc.s_colls_c"), ("=4–65 {{unit.kw}}", "bc.s_power")]},
     # Фанкойлы CLIMORA Slim 190: список моделей и фото на сайте (img/climora/).
     {"slug": "climora", "name": "CLIMORA", "dir": 3, "search": "bc.search_model",
      "feed": "/img/climora/catalog.{lang}.json",
@@ -231,7 +235,7 @@ CATALOG_LABELS = {
     "in": "bk.in", "out": "bk.out", "st_in": "bk.st_in", "st_out": "bk.st_out", "hit": "bk.hit",
     "all": "bk.all", "empty": "bk.empty", "photo": "bk.photo", "draw": "bk.draw",
     "n_items": "bc.n_items", "n_sizes": "bc.n_sizes", "tap_row": "bc.tap_row",
-    "unit_mm": "unit.mm", "unit_kw": "unit.kw", "f_power": "bc.f_power", "f_volt": "bc.f_volt", "f_depth": "bc.f_depth", "f_air": "bc.f_air", "f_height": "bc.f_height", "f_motor": "bc.f_motor", "f_pipe": "bc.f_pipe", "unit_m3h": "unit.m3h", "unit_l": "unit.l", "v_xps": "bc.v_xps",
+    "unit_mm": "unit.mm", "unit_kw": "unit.kw", "f_power": "bc.f_power", "f_volt": "bc.f_volt", "f_depth": "bc.f_depth", "f_air": "bc.f_air", "f_height": "bc.f_height", "f_motor": "bc.f_motor", "f_pipe": "bc.f_pipe", "f_circuit": "bc.f_circuit", "f_flue": "bc.f_flue", "unit_m3h": "unit.m3h", "unit_l": "unit.l", "v_xps": "bc.v_xps",
     "f_code": "bk.f_code", "f_name": "bk.f_name", "f_len": "bk.f_len", "f_stock": "bk.f_stock",
     "f_type": "bc.f_type", "f_size_hw": "bc.f_size_hw", "f_material": "bc.f_material",
     "f_model": "bc.f_model", "f_brand": "bc.f_brand", "f_series": "bc.f_series",

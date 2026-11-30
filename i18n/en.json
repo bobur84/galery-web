@@ -277,5 +277,11 @@
   "bc.f_height": "Height",
   "bc.f_motor": "Motor",
   "bc.f_pipe": "Water connection / drain",
-  "unit.m3h": "m³/h"
+  "unit.m3h": "m³/h",
+  "bc.f_circuit": "Circuits",
+  "bc.f_flue": "Flue",
+  "bc.s_colls_c": "product groups",
+  "bc.callone_lead": "CALLONE — boilers and fan coils for home heating: electric boilers from 4 to 24 kW, wall-hung gas boilers from 16 to 65 kW with flue included, and floor fan coils.",
+  "bc.callone_desc": "CALLONE boilers and fan coils at Galereya Best: EB electric boilers 4–24 kW, L1P and GQ gas boilers 16–65 kW with flue, FL floor fan coils.",
+  "bc.callone_note": "Product photos are coming soon. Ask a manager to choose a boiler for your home and about availability and price."
 }

@@ -86,7 +86,8 @@
   /* окно товара */
   var modal = $('modal'), last = null;
   function showPhoto(src, alt, fit){
-    $('m-photo').innerHTML = (src ? img(src, alt, fitCls(fit)) : '') + '<span>' + esc(L.photo) + '</span>';
+    $('m-photo').innerHTML = src ? img(src, alt, fitCls(fit)) + '<span>' + esc(L.photo) + '</span>'
+                                : '<b class="bc-noph">' + esc(alt) + '</b>';   // фото ещё нет — крупный код
   }
   function open(it){
     $('m-t').textContent = tr(it.code);

@@ -656,3 +656,5 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 }
 /* есть блок интерьера — фото листа не «липнет», чтобы не наезжать на интерьер */
 .bc .bk-box:has(.bc-roomsec:not([hidden])) .bk-pics{position:relative}
+/* окно товара без фото: по центру крупный код модели */
+.bc .bk-pic .bc-noph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 clamp(40px,5vw,64px)/1 "Playfair Display",Georgia,serif;color:#1a1714;font-variant-numeric:lining-nums}
