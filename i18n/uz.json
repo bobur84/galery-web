@@ -263,5 +263,14 @@
   "bc.o_type": "Variant",
   "bc.o_view": "Foto",
   "bc.room": "Interyerda",
-  "bc.room_hint": "Pastga suring — interyerdagi foto"
+  "bc.room_hint": "Pastga suring — interyerdagi foto",
+  "unit.kw": "kVt",
+  "bc.f_power": "Quvvat",
+  "bc.f_volt": "Elektr taʼminoti",
+  "bc.f_depth": "Korpus chuqurligi",
+  "bc.s_power": "quvvat",
+  "bc.s_depth": "korpus chuqurligi",
+  "bc.climora_lead": "CLIMORA Slim fankoyllari — chuqurligi atigi 190 mm boʻlgan ingichka pol fankoyllari, quvvati 1,8 dan 9 kVt gacha boʻlgan oltita model. Shovqinsiz DC dvigatel, 220 V.",
+  "bc.climora_desc": "Galereya Best’da CLIMORA Slim 190 fankoyllari: HF-34 — HF-170 pol modellari, quvvati 1,8–9 kVt, korpus chuqurligi 190 mm, DC dvigatel.",
+  "bc.climora_note": "Xona maydoniga mos modelni tanlash, mavjudligi va narxini menejerdan aniqlang."
 }
