@@ -175,7 +175,7 @@ DIRECTIONS = [
         ("IDEAL", "ideal"), ("NMC", "nmc"), ("PRIME DECOR", "primedecor"),
         ("TRIMLINE", "trimline"), ("MARBET", "marbet")]},
     {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", "artfloor")]},
-    {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("{{bc.bambuk_name}}", "bambuk")]},
+    {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("BAMBOO PANELS", "bambuk")]},
     {"slug": "santehnika", "key": "c5", "brands": [
         ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim"), ("CLIMORA", "climora"), ("CALLONE", "callone"), ("HIESER", "hieser")]},
     {"slug": "dveri",      "key": "c6", "brands": [("UNICADOORS", "unicadoors")]},
@@ -210,7 +210,7 @@ CATALOGS = [
      "stats": [("all", "bc.s_models"), ("vars", "bc.s_colors"), ("groups", "bc.s_colls_c")]},
     # Бамбуковые панели: своего каталога в базе нет — список декоров лежит на сайте
     # (img/bambuk/catalog.<язык>.json, фото там же). feed — откуда скрипт берёт товары.
-    {"slug": "bambuk", "name": "{{bc.bambuk_name}}", "dir": 2, "search": "bc.search_model",
+    {"slug": "bambuk", "name": "BAMBOO PANELS", "dir": 2, "search": "bc.search_model",
      "feed": "/img/bambuk/catalog.{lang}.json",
      "stats": [("vars", "bc.s_decors"), ("vars_in", "bc.s_rails"), ("=4.8 {{unit.mm}}", "bc.s_thick")]},
     # Межкомнатные двери UNICADOORS: коллекции «Эмаль» и «a-La Doors», фото на сайте (img/unicadoors/).
