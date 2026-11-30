@@ -1,0 +1,332 @@
+{
+ "brand": "HIESER",
+ "mosaic": false,
+ "groups": [
+  "Gas boilers",
+  "Electric boilers"
+ ],
+ "items": [
+  {
+   "code": "18H",
+   "cat": "Gas boilers",
+   "sub": "Gas boilers",
+   "desc": "HIESER 18H wall-hung gas boiler — 18 kW, double-circuit. Flue included.",
+   "specs": [
+    [
+     "model",
+     "18H"
+    ],
+    [
+     "group",
+     "Gas boilers"
+    ],
+    [
+     "power",
+     "18",
+     "kw"
+    ],
+    [
+     "circuit",
+     "double-circuit"
+    ],
+    [
+     "flue",
+     "included"
+    ]
+   ],
+   "q": "18h hieser хизер хайзер котел котёл qozon boiler 18 газ gaz"
+  },
+  {
+   "code": "24H",
+   "cat": "Gas boilers",
+   "sub": "Gas boilers",
+   "desc": "HIESER 24H wall-hung gas boiler — 24 kW, double-circuit. Flue included.",
+   "specs": [
+    [
+     "model",
+     "24H"
+    ],
+    [
+     "group",
+     "Gas boilers"
+    ],
+    [
+     "power",
+     "24",
+     "kw"
+    ],
+    [
+     "circuit",
+     "double-circuit"
+    ],
+    [
+     "flue",
+     "included"
+    ]
+   ],
+   "q": "24h hieser хизер хайзер котел котёл qozon boiler 24 газ gaz"
+  },
+  {
+   "code": "32H",
+   "cat": "Gas boilers",
+   "sub": "Gas boilers",
+   "desc": "HIESER 32H wall-hung gas boiler — 32 kW, double-circuit. Flue included.",
+   "specs": [
+    [
+     "model",
+     "32H"
+    ],
+    [
+     "group",
+     "Gas boilers"
+    ],
+    [
+     "power",
+     "32",
+     "kw"
+    ],
+    [
+     "circuit",
+     "double-circuit"
+    ],
+    [
+     "flue",
+     "included"
+    ]
+   ],
+   "q": "32h hieser хизер хайзер котел котёл qozon boiler 32 газ gaz"
+  },
+  {
+   "code": "36H",
+   "cat": "Gas boilers",
+   "sub": "Gas boilers",
+   "desc": "HIESER 36H wall-hung gas boiler — 36 kW, single-circuit, hot-water cylinder outlet. Flue included.",
+   "specs": [
+    [
+     "model",
+     "36H"
+    ],
+    [
+     "group",
+     "Gas boilers"
+    ],
+    [
+     "power",
+     "36",
+     "kw"
+    ],
+    [
+     "circuit",
+     "single-circuit, hot-water cylinder outlet"
+    ],
+    [
+     "flue",
+     "included"
+    ]
+   ],
+   "q": "36h hieser хизер хайзер котел котёл qozon boiler 36 газ gaz"
+  },
+  {
+   "code": "L16",
+   "cat": "Gas boilers",
+   "sub": "Gas boilers",
+   "desc": "HIESER L16 wall-hung gas boiler — 16 kW, double-circuit. Flue included.",
+   "specs": [
+    [
+     "model",
+     "L16"
+    ],
+    [
+     "group",
+     "Gas boilers"
+    ],
+    [
+     "power",
+     "16",
+     "kw"
+    ],
+    [
+     "circuit",
+     "double-circuit"
+    ],
+    [
+     "flue",
+     "included"
+    ]
+   ],
+   "q": "l16 hieser хизер хайзер котел котёл qozon boiler 16 газ gaz"
+  },
+  {
+   "code": "L24",
+   "cat": "Gas boilers",
+   "sub": "Gas boilers",
+   "desc": "HIESER L24 wall-hung gas boiler — 24 kW, double-circuit. Flue included.",
+   "specs": [
+    [
+     "model",
+     "L24"
+    ],
+    [
+     "group",
+     "Gas boilers"
+    ],
+    [
+     "power",
+     "24",
+     "kw"
+    ],
+    [
+     "circuit",
+     "double-circuit"
+    ],
+    [
+     "flue",
+     "included"
+    ]
+   ],
+   "q": "l24 hieser хизер хайзер котел котёл qozon boiler 24 газ gaz"
+  },
+  {
+   "code": "L28",
+   "cat": "Gas boilers",
+   "sub": "Gas boilers",
+   "desc": "HIESER L28 wall-hung gas boiler — 28 kW, double-circuit. Flue included.",
+   "specs": [
+    [
+     "model",
+     "L28"
+    ],
+    [
+     "group",
+     "Gas boilers"
+    ],
+    [
+     "power",
+     "28",
+     "kw"
+    ],
+    [
+     "circuit",
+     "double-circuit"
+    ],
+    [
+     "flue",
+     "included"
+    ]
+   ],
+   "q": "l28 hieser хизер хайзер котел котёл qozon boiler 28 газ gaz"
+  },
+  {
+   "code": "S28",
+   "cat": "Gas boilers",
+   "sub": "Gas boilers",
+   "desc": "HIESER S28 wall-hung gas boiler — 28 kW, single-circuit, hot-water cylinder outlet, condensing. Flue included.",
+   "specs": [
+    [
+     "model",
+     "S28"
+    ],
+    [
+     "group",
+     "Gas boilers"
+    ],
+    [
+     "power",
+     "28",
+     "kw"
+    ],
+    [
+     "circuit",
+     "single-circuit, hot-water cylinder outlet, condensing"
+    ],
+    [
+     "flue",
+     "included"
+    ]
+   ],
+   "q": "s28 hieser хизер хайзер котел котёл qozon boiler 28 газ gaz"
+  },
+  {
+   "code": "S36",
+   "cat": "Gas boilers",
+   "sub": "Gas boilers",
+   "desc": "HIESER S36 wall-hung gas boiler — 36 kW, single-circuit, hot-water cylinder outlet, condensing. Flue included.",
+   "specs": [
+    [
+     "model",
+     "S36"
+    ],
+    [
+     "group",
+     "Gas boilers"
+    ],
+    [
+     "power",
+     "36",
+     "kw"
+    ],
+    [
+     "circuit",
+     "single-circuit, hot-water cylinder outlet, condensing"
+    ],
+    [
+     "flue",
+     "included"
+    ]
+   ],
+   "q": "s36 hieser хизер хайзер котел котёл qozon boiler 36 газ gaz"
+  },
+  {
+   "code": "EB6",
+   "cat": "Electric boilers",
+   "sub": "Electric boilers",
+   "desc": "HIESER EB6 electric boiler — 6 kW, single-circuit, hot-water cylinder outlet. Heating without gas: compact, quiet, no flue needed.",
+   "specs": [
+    [
+     "model",
+     "EB6"
+    ],
+    [
+     "group",
+     "Electric boilers"
+    ],
+    [
+     "power",
+     "6",
+     "kw"
+    ],
+    [
+     "circuit",
+     "single-circuit, hot-water cylinder outlet"
+    ]
+   ],
+   "q": "eb6 hieser хизер хайзер котел котёл qozon boiler 6 электро elektr"
+  },
+  {
+   "code": "EB10",
+   "cat": "Electric boilers",
+   "sub": "Electric boilers",
+   "desc": "HIESER EB10 electric boiler — 10 kW, single-circuit, hot-water cylinder outlet. Heating without gas: compact, quiet, no flue needed.",
+   "specs": [
+    [
+     "model",
+     "EB10"
+    ],
+    [
+     "group",
+     "Electric boilers"
+    ],
+    [
+     "power",
+     "10",
+     "kw"
+    ],
+    [
+     "circuit",
+     "single-circuit, hot-water cylinder outlet"
+    ]
+   ],
+   "q": "eb10 hieser хизер хайзер котел котёл qozon boiler 10 электро elektr"
+  }
+ ]
+}

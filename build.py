@@ -177,7 +177,7 @@ DIRECTIONS = [
     {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", "artfloor")]},
     {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("{{bc.bambuk_name}}", "bambuk")]},
     {"slug": "santehnika", "key": "c5", "brands": [
-        ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim"), ("CLIMORA", "climora"), ("CALLONE", "callone")]},
+        ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim"), ("CLIMORA", "climora"), ("CALLONE", "callone"), ("HIESER", "hieser")]},
     {"slug": "dveri",      "key": "c6", "brands": [("UNICADOORS", "unicadoors")]},
 ]
 
@@ -216,6 +216,10 @@ CATALOGS = [
     {"slug": "callone", "name": "CALLONE", "dir": 3, "search": "bc.search_model",
      "feed": "/img/callone/catalog.{lang}.json",
      "stats": [("all", "bc.s_models"), ("groups", "bc.s_colls_c"), ("=4–65 {{unit.kw}}", "bc.s_power")]},
+    # Котлы HIESER: список моделей на сайте (img/hieser/), фото пока нет.
+    {"slug": "hieser", "name": "HIESER", "dir": 3, "search": "bc.search_model",
+     "feed": "/img/hieser/catalog.{lang}.json",
+     "stats": [("all", "bc.s_models"), ("groups", "bc.s_colls_c"), ("=6–36 {{unit.kw}}", "bc.s_power")]},
     # Фанкойлы CLIMORA Slim 190: список моделей и фото на сайте (img/climora/).
     {"slug": "climora", "name": "CLIMORA", "dir": 3, "search": "bc.search_model",
      "feed": "/img/climora/catalog.{lang}.json",

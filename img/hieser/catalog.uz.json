@@ -1,0 +1,332 @@
+{
+ "brand": "HIESER",
+ "mosaic": false,
+ "groups": [
+  "Gaz qozonlar",
+  "Elektr qozonlar"
+ ],
+ "items": [
+  {
+   "code": "18H",
+   "cat": "Gaz qozonlar",
+   "sub": "Gaz qozonlar",
+   "desc": "HIESER 18H devorga osiladigan gaz qozoni — 18 kVt, ikki konturli. Mo‘ri komplektda.",
+   "specs": [
+    [
+     "model",
+     "18H"
+    ],
+    [
+     "group",
+     "Gaz qozonlar"
+    ],
+    [
+     "power",
+     "18",
+     "kw"
+    ],
+    [
+     "circuit",
+     "ikki konturli"
+    ],
+    [
+     "flue",
+     "komplektda"
+    ]
+   ],
+   "q": "18h hieser хизер хайзер котел котёл qozon boiler 18 газ gaz"
+  },
+  {
+   "code": "24H",
+   "cat": "Gaz qozonlar",
+   "sub": "Gaz qozonlar",
+   "desc": "HIESER 24H devorga osiladigan gaz qozoni — 24 kVt, ikki konturli. Mo‘ri komplektda.",
+   "specs": [
+    [
+     "model",
+     "24H"
+    ],
+    [
+     "group",
+     "Gaz qozonlar"
+    ],
+    [
+     "power",
+     "24",
+     "kw"
+    ],
+    [
+     "circuit",
+     "ikki konturli"
+    ],
+    [
+     "flue",
+     "komplektda"
+    ]
+   ],
+   "q": "24h hieser хизер хайзер котел котёл qozon boiler 24 газ gaz"
+  },
+  {
+   "code": "32H",
+   "cat": "Gaz qozonlar",
+   "sub": "Gaz qozonlar",
+   "desc": "HIESER 32H devorga osiladigan gaz qozoni — 32 kVt, ikki konturli. Mo‘ri komplektda.",
+   "specs": [
+    [
+     "model",
+     "32H"
+    ],
+    [
+     "group",
+     "Gaz qozonlar"
+    ],
+    [
+     "power",
+     "32",
+     "kw"
+    ],
+    [
+     "circuit",
+     "ikki konturli"
+    ],
+    [
+     "flue",
+     "komplektda"
+    ]
+   ],
+   "q": "32h hieser хизер хайзер котел котёл qozon boiler 32 газ gaz"
+  },
+  {
+   "code": "36H",
+   "cat": "Gaz qozonlar",
+   "sub": "Gaz qozonlar",
+   "desc": "HIESER 36H devorga osiladigan gaz qozoni — 36 kVt, bir konturli, boyler chiqishi. Mo‘ri komplektda.",
+   "specs": [
+    [
+     "model",
+     "36H"
+    ],
+    [
+     "group",
+     "Gaz qozonlar"
+    ],
+    [
+     "power",
+     "36",
+     "kw"
+    ],
+    [
+     "circuit",
+     "bir konturli, boyler chiqishi"
+    ],
+    [
+     "flue",
+     "komplektda"
+    ]
+   ],
+   "q": "36h hieser хизер хайзер котел котёл qozon boiler 36 газ gaz"
+  },
+  {
+   "code": "L16",
+   "cat": "Gaz qozonlar",
+   "sub": "Gaz qozonlar",
+   "desc": "HIESER L16 devorga osiladigan gaz qozoni — 16 kVt, ikki konturli. Mo‘ri komplektda.",
+   "specs": [
+    [
+     "model",
+     "L16"
+    ],
+    [
+     "group",
+     "Gaz qozonlar"
+    ],
+    [
+     "power",
+     "16",
+     "kw"
+    ],
+    [
+     "circuit",
+     "ikki konturli"
+    ],
+    [
+     "flue",
+     "komplektda"
+    ]
+   ],
+   "q": "l16 hieser хизер хайзер котел котёл qozon boiler 16 газ gaz"
+  },
+  {
+   "code": "L24",
+   "cat": "Gaz qozonlar",
+   "sub": "Gaz qozonlar",
+   "desc": "HIESER L24 devorga osiladigan gaz qozoni — 24 kVt, ikki konturli. Mo‘ri komplektda.",
+   "specs": [
+    [
+     "model",
+     "L24"
+    ],
+    [
+     "group",
+     "Gaz qozonlar"
+    ],
+    [
+     "power",
+     "24",
+     "kw"
+    ],
+    [
+     "circuit",
+     "ikki konturli"
+    ],
+    [
+     "flue",
+     "komplektda"
+    ]
+   ],
+   "q": "l24 hieser хизер хайзер котел котёл qozon boiler 24 газ gaz"
+  },
+  {
+   "code": "L28",
+   "cat": "Gaz qozonlar",
+   "sub": "Gaz qozonlar",
+   "desc": "HIESER L28 devorga osiladigan gaz qozoni — 28 kVt, ikki konturli. Mo‘ri komplektda.",
+   "specs": [
+    [
+     "model",
+     "L28"
+    ],
+    [
+     "group",
+     "Gaz qozonlar"
+    ],
+    [
+     "power",
+     "28",
+     "kw"
+    ],
+    [
+     "circuit",
+     "ikki konturli"
+    ],
+    [
+     "flue",
+     "komplektda"
+    ]
+   ],
+   "q": "l28 hieser хизер хайзер котел котёл qozon boiler 28 газ gaz"
+  },
+  {
+   "code": "S28",
+   "cat": "Gaz qozonlar",
+   "sub": "Gaz qozonlar",
+   "desc": "HIESER S28 devorga osiladigan gaz qozoni — 28 kVt, bir konturli, boyler chiqishi, kondensatsion. Mo‘ri komplektda.",
+   "specs": [
+    [
+     "model",
+     "S28"
+    ],
+    [
+     "group",
+     "Gaz qozonlar"
+    ],
+    [
+     "power",
+     "28",
+     "kw"
+    ],
+    [
+     "circuit",
+     "bir konturli, boyler chiqishi, kondensatsion"
+    ],
+    [
+     "flue",
+     "komplektda"
+    ]
+   ],
+   "q": "s28 hieser хизер хайзер котел котёл qozon boiler 28 газ gaz"
+  },
+  {
+   "code": "S36",
+   "cat": "Gaz qozonlar",
+   "sub": "Gaz qozonlar",
+   "desc": "HIESER S36 devorga osiladigan gaz qozoni — 36 kVt, bir konturli, boyler chiqishi, kondensatsion. Mo‘ri komplektda.",
+   "specs": [
+    [
+     "model",
+     "S36"
+    ],
+    [
+     "group",
+     "Gaz qozonlar"
+    ],
+    [
+     "power",
+     "36",
+     "kw"
+    ],
+    [
+     "circuit",
+     "bir konturli, boyler chiqishi, kondensatsion"
+    ],
+    [
+     "flue",
+     "komplektda"
+    ]
+   ],
+   "q": "s36 hieser хизер хайзер котел котёл qozon boiler 36 газ gaz"
+  },
+  {
+   "code": "EB6",
+   "cat": "Elektr qozonlar",
+   "sub": "Elektr qozonlar",
+   "desc": "HIESER EB6 elektr qozoni — 6 kVt, bir konturli, boyler chiqishi. Gazsiz isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
+   "specs": [
+    [
+     "model",
+     "EB6"
+    ],
+    [
+     "group",
+     "Elektr qozonlar"
+    ],
+    [
+     "power",
+     "6",
+     "kw"
+    ],
+    [
+     "circuit",
+     "bir konturli, boyler chiqishi"
+    ]
+   ],
+   "q": "eb6 hieser хизер хайзер котел котёл qozon boiler 6 электро elektr"
+  },
+  {
+   "code": "EB10",
+   "cat": "Elektr qozonlar",
+   "sub": "Elektr qozonlar",
+   "desc": "HIESER EB10 elektr qozoni — 10 kVt, bir konturli, boyler chiqishi. Gazsiz isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
+   "specs": [
+    [
+     "model",
+     "EB10"
+    ],
+    [
+     "group",
+     "Elektr qozonlar"
+    ],
+    [
+     "power",
+     "10",
+     "kw"
+    ],
+    [
+     "circuit",
+     "bir konturli, boyler chiqishi"
+    ]
+   ],
+   "q": "eb10 hieser хизер хайзер котел котёл qozon boiler 10 электро elektr"
+  }
+ ]
+}
