@@ -175,7 +175,7 @@ DIRECTIONS = [
         ("IDEAL", "ideal"), ("NMC", "nmc"), ("PRIME DECOR", "primedecor"),
         ("TRIMLINE", "trimline"), ("MARBET", "marbet")]},
     {"slug": "laminat",    "key": "c2", "brands": [("ART FLOOR", "artfloor")]},
-    {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("{{bc.bambuk_name}}", "bambuk")]},
+    {"slug": "paneli",     "key": "c3", "brands": [("DELUX", "delux"), ("BAMBOO PANELS", "bambuk")]},
     {"slug": "santehnika", "key": "c5", "brands": [
         ("WASSERMANN", "wassermann"), ("RVK", "rvk"), ("TIM", "tim"), ("CLIMORA", "climora"), ("CALLONE", "callone"), ("HIESER", "hieser")]},
     {"slug": "dveri",      "key": "c6", "brands": [("UNICADOORS", "unicadoors")]},
@@ -210,7 +210,7 @@ CATALOGS = [
      "stats": [("all", "bc.s_models"), ("vars", "bc.s_colors"), ("groups", "bc.s_colls_c")]},
     # Бамбуковые панели: своего каталога в базе нет — список декоров лежит на сайте
     # (img/bambuk/catalog.<язык>.json, фото там же). feed — откуда скрипт берёт товары.
-    {"slug": "bambuk", "name": "{{bc.bambuk_name}}", "dir": 2, "search": "bc.search_model",
+    {"slug": "bambuk", "name": "BAMBOO PANELS", "dir": 2, "search": "bc.search_model",
      "feed": "/img/bambuk/catalog.{lang}.json",
      "stats": [("vars", "bc.s_decors"), ("vars_in", "bc.s_rails"), ("=4.8 {{unit.mm}}", "bc.s_thick")]},
     # Межкомнатные двери UNICADOORS: коллекции «Эмаль» и «a-La Doors», фото на сайте (img/unicadoors/).
@@ -279,7 +279,7 @@ GENERATED = {"lang", "canonical", "alternates", "lang_switch", "legal_body",
              "dir.n", "dir.cls", "dir.t", "dir.d", "dir.tags", "dir.brand_list",
              "dir.others_list", "dir.extra", "dir.gallery", "dir.photo",
              "site_header", "site_footer", "dir_strip", "foot_dirs", "dir_tiles", "products",
-             "bk_items", "showcase",
+             "bk_items", "showcase", "search_feeds",
              "cb.name", "cb.crumb", "cb.eye", "cb.lead", "cb.note", "cb.search", "cb.stats", "cb.json"}
 # Заполняются вручную в company.json; пока не заполнены — сборка предупреждает.
 UNSET = "— уточнить —"
@@ -367,6 +367,17 @@ def dir_strip(lang, active):
     return ('<div class="strip-dirs">%s</div><a class="strip-3d%s" href="%s">'
             '<span class="strip-3d-i" aria-hidden="true">3D</span>{{bk.showroom}}</a>'
             % (dir_links(lang, active), " on" if active == "3d" else "", path(lang, "3d")))
+
+
+def search_feeds(lang):
+    """Для поиска на главной: откуда брать товары всех брендов (slug|название|файл).
+    Товары подгружаются в браузере только когда человек начал искать."""
+    out = []
+    for c in CATALOGS:
+        feed = c["feed"].replace("{lang}", lang) if "feed" in c else "/%s/catalog.json" % c["slug"]
+        out.append("%s|%s|%s" % (c["slug"], c["name"], feed))
+    out.append("trimline|TRIMLINE|" + path(lang, "trimline"))
+    return html.escape(";".join(out), quote=True)
 
 
 def dir_tiles(lang, skip=None):
@@ -529,6 +540,7 @@ def render(page, lang, words, templates):
         "products": products_row(lang),
         "showcase": showcase(lang),
         "bk_items": bk_items(),
+        "search_feeds": search_feeds(lang),
     })
 
     used = set()

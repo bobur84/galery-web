@@ -177,6 +177,11 @@
       // у каталога без данных о наличии (бамбук) галочка «только в наличии» не нужна
       if (ITEMS.every(function(x){ return x.stock == null; })) $('only').parentNode.hidden = true;
       tabs(); stats(feed); mosaic(feed); render();
+      // ?open=КОД (из поиска на главной) — сразу открыть окно этого товара
+      var o0 = new URLSearchParams(location.search).get('open');
+      if (o0) { var hit = ITEMS.filter(function(x){ return x.code === o0; })[0]; if (hit) open(hit);
+        var c0 = new URLSearchParams(location.search).get('c');   // и сразу нужный цвет (&c=номер)
+        var ob = c0 != null && document.querySelector('#m-opts .bc-opt[data-i="' + (+c0) + '"]'); if (ob) ob.click(); }
     })
     .catch(function(){ EMPTY.textContent = EMPTY.dataset.err; EMPTY.style.display = 'block'; });
 })();
