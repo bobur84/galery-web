@@ -270,7 +270,12 @@
   "bc.f_depth": "Casing depth",
   "bc.s_power": "power",
   "bc.s_depth": "casing depth",
-  "bc.climora_lead": "CLIMORA Slim fan coils — slim floor-standing units only 190 mm deep, six models from 1.8 to 9 kW. Quiet DC motor, 220 V supply.",
+  "bc.climora_lead": "CLIMORA Slim vertical floor fan coils: a casing only 190 mm deep and 645 mm high. Six models from 1.8 to 9 kW, 790 to 1680 mm long. Cooling and heating, quiet DC motor, 220 V supply.",
   "bc.climora_desc": "CLIMORA Slim 190 fan coils at Galereya Best: floor models HF-34 to HF-170, 1.8–9 kW, 190 mm casing, DC motor.",
-  "bc.climora_note": "Ask a manager to choose the model for your room size and about availability and price."
+  "bc.climora_note": "Ask a manager to choose the model for your room size and about availability and price.",
+  "bc.f_air": "Air flow",
+  "bc.f_height": "Height",
+  "bc.f_motor": "Motor",
+  "bc.f_pipe": "Water connection / drain",
+  "unit.m3h": "m³/h"
 }

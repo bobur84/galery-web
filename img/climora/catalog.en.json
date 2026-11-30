@@ -10,15 +10,13 @@
    "cat": "Slim 190 fan coils",
    "sub": "Slim 190 fan coils",
    "photo": "/img/climora/climora-slim-190.jpg",
-   "desc": "CLIMORA Slim floor fan coil, 190 mm deep — 1.8 kW, quiet DC motor, 220 V / 50 Hz supply. The slim casing fits under a window or along a wall and heats or cools the room from the heating system or a chiller.",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "CLIMORA Slim vertical floor fan coil for open installation: 1.8 kW, 340 m³/h, 790 mm long, 645 mm high and only 190 mm deep — fits under a window and takes almost no space. Hot water from the boiler heats, chilled water from a chiller cools; air is blown upwards. Quiet DC motor, 220 V / 50 Hz.",
    "specs": [
     [
      "model",
      "HF-34"
-    ],
-    [
-     "group",
-     "Slim 190 fan coils"
     ],
     [
      "power",
@@ -26,13 +24,36 @@
      "kw"
     ],
     [
-     "volt",
-     "220 V / 50 Hz"
+     "air",
+     "340",
+     "m3h"
+    ],
+    [
+     "len",
+     "790",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
     ],
     [
      "depth",
      "190",
      "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Hz"
+    ],
+    [
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
     ]
    ],
    "q": "hf-34 hf34 climora климора fancoil фанкойл fankoyl slim 190 1,8"
@@ -42,15 +63,13 @@
    "cat": "Slim 190 fan coils",
    "sub": "Slim 190 fan coils",
    "photo": "/img/climora/climora-slim-190.jpg",
-   "desc": "CLIMORA Slim floor fan coil, 190 mm deep — 2.7 kW, quiet DC motor, 220 V / 50 Hz supply. The slim casing fits under a window or along a wall and heats or cools the room from the heating system or a chiller.",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "CLIMORA Slim vertical floor fan coil for open installation: 2.7 kW, 510 m³/h, 940 mm long, 645 mm high and only 190 mm deep — fits under a window and takes almost no space. Hot water from the boiler heats, chilled water from a chiller cools; air is blown upwards. Quiet DC motor, 220 V / 50 Hz.",
    "specs": [
     [
      "model",
      "HF-51"
-    ],
-    [
-     "group",
-     "Slim 190 fan coils"
     ],
     [
      "power",
@@ -58,13 +77,36 @@
      "kw"
     ],
     [
-     "volt",
-     "220 V / 50 Hz"
+     "air",
+     "510",
+     "m3h"
+    ],
+    [
+     "len",
+     "940",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
     ],
     [
      "depth",
      "190",
      "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Hz"
+    ],
+    [
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
     ]
    ],
    "q": "hf-51 hf51 climora климора fancoil фанкойл fankoyl slim 190 2,7"
@@ -74,15 +116,13 @@
    "cat": "Slim 190 fan coils",
    "sub": "Slim 190 fan coils",
    "photo": "/img/climora/climora-slim-190.jpg",
-   "desc": "CLIMORA Slim floor fan coil, 190 mm deep — 3.6 kW, quiet DC motor, 220 V / 50 Hz supply. The slim casing fits under a window or along a wall and heats or cools the room from the heating system or a chiller.",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "CLIMORA Slim vertical floor fan coil for open installation: 3.6 kW, 680 m³/h, 980 mm long, 645 mm high and only 190 mm deep — fits under a window and takes almost no space. Hot water from the boiler heats, chilled water from a chiller cools; air is blown upwards. Quiet DC motor, 220 V / 50 Hz.",
    "specs": [
     [
      "model",
      "HF-68"
-    ],
-    [
-     "group",
-     "Slim 190 fan coils"
     ],
     [
      "power",
@@ -90,13 +130,36 @@
      "kw"
     ],
     [
-     "volt",
-     "220 V / 50 Hz"
+     "air",
+     "680",
+     "m3h"
+    ],
+    [
+     "len",
+     "980",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
     ],
     [
      "depth",
      "190",
      "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Hz"
+    ],
+    [
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
     ]
    ],
    "q": "hf-68 hf68 climora климора fancoil фанкойл fankoyl slim 190 3,6"
@@ -106,15 +169,13 @@
    "cat": "Slim 190 fan coils",
    "sub": "Slim 190 fan coils",
    "photo": "/img/climora/climora-slim-190.jpg",
-   "desc": "CLIMORA Slim floor fan coil, 190 mm deep — 4.5 kW, quiet DC motor, 220 V / 50 Hz supply. The slim casing fits under a window or along a wall and heats or cools the room from the heating system or a chiller.",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "CLIMORA Slim vertical floor fan coil for open installation: 4.5 kW, 850 m³/h, 1100 mm long, 645 mm high and only 190 mm deep — fits under a window and takes almost no space. Hot water from the boiler heats, chilled water from a chiller cools; air is blown upwards. Quiet DC motor, 220 V / 50 Hz.",
    "specs": [
     [
      "model",
      "HF-85"
-    ],
-    [
-     "group",
-     "Slim 190 fan coils"
     ],
     [
      "power",
@@ -122,13 +183,36 @@
      "kw"
     ],
     [
-     "volt",
-     "220 V / 50 Hz"
+     "air",
+     "850",
+     "m3h"
+    ],
+    [
+     "len",
+     "1100",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
     ],
     [
      "depth",
      "190",
      "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Hz"
+    ],
+    [
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
     ]
    ],
    "q": "hf-85 hf85 climora климора fancoil фанкойл fankoyl slim 190 4,5"
@@ -138,15 +222,13 @@
    "cat": "Slim 190 fan coils",
    "sub": "Slim 190 fan coils",
    "photo": "/img/climora/climora-slim-190.jpg",
-   "desc": "CLIMORA Slim floor fan coil, 190 mm deep — 5.4 kW, quiet DC motor, 220 V / 50 Hz supply. The slim casing fits under a window or along a wall and heats or cools the room from the heating system or a chiller.",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "CLIMORA Slim vertical floor fan coil for open installation: 5.4 kW, 1 020 m³/h, 1260 mm long, 645 mm high and only 190 mm deep — fits under a window and takes almost no space. Hot water from the boiler heats, chilled water from a chiller cools; air is blown upwards. Quiet DC motor, 220 V / 50 Hz.",
    "specs": [
     [
      "model",
      "HF-102"
-    ],
-    [
-     "group",
-     "Slim 190 fan coils"
     ],
     [
      "power",
@@ -154,13 +236,36 @@
      "kw"
     ],
     [
-     "volt",
-     "220 V / 50 Hz"
+     "air",
+     "1 020",
+     "m3h"
+    ],
+    [
+     "len",
+     "1260",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
     ],
     [
      "depth",
      "190",
      "mm"
+    ],
+    [
+     "volt",
+     "220 V / 50 Hz"
+    ],
+    [
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
     ]
    ],
    "q": "hf-102 hf102 climora климора fancoil фанкойл fankoyl slim 190 5,4"
@@ -170,32 +275,53 @@
    "cat": "Slim 190 fan coils",
    "sub": "Slim 190 fan coils",
    "photo": "/img/climora/climora-slim-190.jpg",
-   "desc": "CLIMORA Slim floor fan coil, 190 mm deep — 9 kW, quiet DC motor, 220 V / 50 Hz supply. The slim casing fits under a window or along a wall and heats or cools the room from the heating system or a chiller.",
+   "fit": true,
+   "draw": "/img/climora/razmery.png",
+   "desc": "CLIMORA Slim vertical floor fan coil for open installation: 9.0 kW, 1 700 m³/h, 1680 mm long, 645 mm high and only 190 mm deep — fits under a window and takes almost no space. Hot water from the boiler heats, chilled water from a chiller cools; air is blown upwards. Quiet DC motor, 220 V / 50 Hz.",
    "specs": [
     [
      "model",
      "HF-170"
     ],
     [
-     "group",
-     "Slim 190 fan coils"
+     "power",
+     "9.0",
+     "kw"
     ],
     [
-     "power",
-     "9",
-     "kw"
+     "air",
+     "1 700",
+     "m3h"
+    ],
+    [
+     "len",
+     "1680",
+     "mm"
+    ],
+    [
+     "height",
+     "645",
+     "mm"
+    ],
+    [
+     "depth",
+     "190",
+     "mm"
     ],
     [
      "volt",
      "220 V / 50 Hz"
     ],
     [
-     "depth",
-     "190",
-     "mm"
+     "motor",
+     "DC"
+    ],
+    [
+     "pipe",
+     "Rc 3/4″ · DN20"
     ]
    ],
-   "q": "hf-170 hf170 climora климора fancoil фанкойл fankoyl slim 190 9"
+   "q": "hf-170 hf170 climora климора fancoil фанкойл fankoyl slim 190 9,0"
   }
  ]
 }
