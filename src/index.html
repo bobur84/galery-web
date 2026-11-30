@@ -67,11 +67,11 @@
       {{dir_tiles}}
     </div>
 
-    <!-- поиск: направления, бренды и коды TRIMLINE; без JS — поиск в каталоге TRIMLINE -->
+    <!-- поиск: направления, бренды и все товары всех брендов (js/site.js); без JS — поиск в каталоге TRIMLINE -->
     <form class="search" id="search" role="search" action="/{{lang}}/trimline/" data-empty="{{bk.empty}}"
-          data-codes="M11 M12 M13 M21 M22 M23 M31 M32 M33 M41 M42 M43 M51 M52 M53 M54 M55 M56 W1 W2 W3 W4 W5 W6 W7 W8 W9 W10 P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 C-1 C-2 C-3">
+          data-feeds="{{search_feeds}}">
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
-      <input name="q" type="search" placeholder="{{bk.search}}" aria-label="{{bk.search}}" autocomplete="off">
+      <input name="q" type="search" placeholder="{{home.search}}" aria-label="{{home.search}}" autocomplete="off">
       <button class="btn btn-dark btn-sm" type="submit">→</button>
       <div class="search-res" id="searchRes" hidden></div>
     </form>

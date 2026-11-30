@@ -279,7 +279,7 @@ GENERATED = {"lang", "canonical", "alternates", "lang_switch", "legal_body",
              "dir.n", "dir.cls", "dir.t", "dir.d", "dir.tags", "dir.brand_list",
              "dir.others_list", "dir.extra", "dir.gallery", "dir.photo",
              "site_header", "site_footer", "dir_strip", "foot_dirs", "dir_tiles", "products",
-             "bk_items", "showcase",
+             "bk_items", "showcase", "search_feeds",
              "cb.name", "cb.crumb", "cb.eye", "cb.lead", "cb.note", "cb.search", "cb.stats", "cb.json"}
 # Заполняются вручную в company.json; пока не заполнены — сборка предупреждает.
 UNSET = "— уточнить —"
@@ -367,6 +367,17 @@ def dir_strip(lang, active):
     return ('<div class="strip-dirs">%s</div><a class="strip-3d%s" href="%s">'
             '<span class="strip-3d-i" aria-hidden="true">3D</span>{{bk.showroom}}</a>'
             % (dir_links(lang, active), " on" if active == "3d" else "", path(lang, "3d")))
+
+
+def search_feeds(lang):
+    """Для поиска на главной: откуда брать товары всех брендов (slug|название|файл).
+    Товары подгружаются в браузере только когда человек начал искать."""
+    out = []
+    for c in CATALOGS:
+        feed = c["feed"].replace("{lang}", lang) if "feed" in c else "/%s/catalog.json" % c["slug"]
+        out.append("%s|%s|%s" % (c["slug"], c["name"], feed))
+    out.append("trimline|TRIMLINE|" + path(lang, "trimline"))
+    return html.escape(";".join(out), quote=True)
 
 
 def dir_tiles(lang, skip=None):
@@ -529,6 +540,7 @@ def render(page, lang, words, templates):
         "products": products_row(lang),
         "showcase": showcase(lang),
         "bk_items": bk_items(),
+        "search_feeds": search_feeds(lang),
     })
 
     used = set()
