@@ -669,6 +669,8 @@ def main():
     # galereya-report из снимков базы (web/<бренд>/snapshot.py) и кладёт в
     # /opt/report-web. nginx отдаёт их оттуда, а всё остальное — отсюда.
 
+    # Иконка сайта: /favicon.ico в корне — его ищут браузеры и Google (в выдаче рядом с адресом)
+    shutil.copy(HERE / "img" / "icon" / "favicon.ico", out / "favicon.ico")
     (out / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
     (out / "robots.txt").write_text(
         "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % SITE, encoding="utf-8")
