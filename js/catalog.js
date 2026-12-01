@@ -44,6 +44,7 @@
           (it.hit ? '<span class="pc-hit">' + esc(L.hit) + '</span>' : '') + '</div>' +
         '<div class="pc-b"><span class="pc-code">' + esc(tr(it.code)) + (KIND ? '<i>|</i>' + esc(KIND) : '') + '</span>' +
           '<span class="bc-sub">' + esc(subTxt(it)) + '</span>' +
+          colors(it) +
           (it.size ? '<span class="pc-size">' + size(it) + '</span>' : '') +
           (it.stock == null ? '' : '<span class="pc-stock ' + (it.stock ? 'in' : 'out') + '">' + esc(stockTxt(it.stock)) + '</span>') +
         '</div></button>';
@@ -52,6 +53,23 @@
     c.textContent = c.dataset.of.replace('{n}', list.length).replace('{m}', ITEMS.length);
     EMPTY.textContent = L.empty;
     EMPTY.style.display = list.length ? 'none' : 'block';
+  }
+
+  // «47 цветов» и кружки цветов на плитке — чтобы было видно, что белый плинтус бывает и в других цветах
+  function colors(it){
+    var o = it.opts || [];
+    if (o.length < 2 || (it.opt_label && it.opt_label !== 'o_color')) return '';
+    // 6 разных по тону кружков: от светлого до тёмного, а не первые шесть (там почти одни белые)
+    var seen = {}, all = [], dots = [];
+    o.forEach(function(x){ if (x.c && !seen[x.c]) { seen[x.c] = 1; all.push(x.c); } });
+    var lum = function(h){ var v = parseInt(h.slice(1), 16); return (v >> 16) * .3 + (v >> 8 & 255) * .59 + (v & 255) * .11; };
+    all.sort(function(a, b){ return lum(b) - lum(a); });
+    var k = Math.min(6, all.length);
+    for (var i = 0; i < k; i++) dots.push(all[Math.round(i * (all.length - 1) / Math.max(1, k - 1))]);
+    var n = o.length, m10 = n % 10, m100 = n % 100;
+    var w = (m10 === 1 && m100 !== 11) ? L.col1 : (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) ? L.col2 : L.col5;
+    return '<span class="pc-cols">' + dots.map(function(c){ return '<i style="background:' + esc(c) + '"></i>'; }).join('') +
+      '<b>' + n + ' ' + esc(w) + '</b></span>';
   }
 
   function tabs(){
