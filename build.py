@@ -470,7 +470,7 @@ def direction_words(i, lang, words):
         elif href:
             cls = "brand-card brand-ext"
         if href:
-            cards.append('<a class="%s" href="%s"><span>%s</span><i aria-hidden="true">→</i></a>'
+            cards.append('<a class="%s" href="%s"><span>%s</span><small>{{dir.open}} <i aria-hidden="true">→</i></small></a>'
                          % (cls, href, esc(name)))
         else:
             cards.append('<div class="brand-card"><span>%s</span><i aria-hidden="true">·</i></div>' % esc(name))
