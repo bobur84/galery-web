@@ -3246,10 +3246,10 @@
 {
 "code": "ГФ16",
 "cat": "Corrugated conduits",
-"sub": "Conduit Ø16 mm",
+"sub": "Conduit Ø16 mm · grey",
 "photo": "/img/ideal/gf16/00.jpg",
 "fit": "w",
-"desc": "IDEAL Ø16 mm corrugated conduit with draw wire for power and low-voltage cables. Light grey PVC (self-extinguishing) or black HDPE. Coil of 100 m.",
+"desc": "IDEAL Ø16 mm light grey PVC corrugated conduit with draw wire, for power and low-voltage cables inside buildings. Fire-safe: does not support combustion (self-extinguishing). Coil of 100 m.",
 "specs": [
 [
 "model",
@@ -3265,36 +3265,23 @@
 ],
 [
 "material",
-"PVC / HDPE"
+"PVC, light grey"
 ],
 [
-"colors",
-"2"
+"fire",
+"fire-safe — does not support combustion"
 ]
 ],
-"q": "гф16 гф16 conduit ø16 mm ideal идеал ø16 002 light grey (pvc) 007 black (hdpe)",
-"opts": [
-{
-"t": "002 Light grey (PVC)",
-"ph": "/img/ideal/gf16/00.jpg",
-"c": "#bababa"
-},
-{
-"t": "007 Black (HDPE)",
-"ph": "/img/ideal/gf16/01.jpg",
-"c": "#4c4c4c"
-}
-],
-"opt_label": "o_color",
+"q": "гф16 гф16 conduit ø16 mm · grey ideal идеал ø16 002 light grey (pvc)",
 "draw": "/img/ideal/draw/gf16.jpg"
 },
 {
 "code": "ГФ20",
 "cat": "Corrugated conduits",
-"sub": "Conduit Ø20 mm",
+"sub": "Conduit Ø20 mm · grey",
 "photo": "/img/ideal/gf20/00.jpg",
 "fit": "w",
-"desc": "IDEAL Ø20 mm corrugated conduit with draw wire for power and low-voltage cables. Light grey PVC (self-extinguishing) or black HDPE. Coil of 100 m.",
+"desc": "IDEAL Ø20 mm light grey PVC corrugated conduit with draw wire, for power and low-voltage cables inside buildings. Fire-safe: does not support combustion (self-extinguishing). Coil of 100 m.",
 "specs": [
 [
 "model",
@@ -3310,36 +3297,23 @@
 ],
 [
 "material",
-"PVC / HDPE"
+"PVC, light grey"
 ],
 [
-"colors",
-"2"
+"fire",
+"fire-safe — does not support combustion"
 ]
 ],
-"q": "гф20 гф20 conduit ø20 mm ideal идеал ø20 002 light grey (pvc) 007 black (hdpe)",
-"opts": [
-{
-"t": "002 Light grey (PVC)",
-"ph": "/img/ideal/gf20/00.jpg",
-"c": "#b7b7b7"
-},
-{
-"t": "007 Black (HDPE)",
-"ph": "/img/ideal/gf20/01.jpg",
-"c": "#424242"
-}
-],
-"opt_label": "o_color",
+"q": "гф20 гф20 conduit ø20 mm · grey ideal идеал ø20 002 light grey (pvc)",
 "draw": "/img/ideal/draw/gf20.jpg"
 },
 {
 "code": "ГФ25",
 "cat": "Corrugated conduits",
-"sub": "Conduit Ø25 mm",
+"sub": "Conduit Ø25 mm · grey",
 "photo": "/img/ideal/gf25/00.jpg",
 "fit": "w",
-"desc": "IDEAL Ø25 mm corrugated conduit with draw wire for power and low-voltage cables. Light grey PVC (self-extinguishing) or black HDPE. Coil of 50 m.",
+"desc": "IDEAL Ø25 mm light grey PVC corrugated conduit with draw wire, for power and low-voltage cables inside buildings. Fire-safe: does not support combustion (self-extinguishing). Coil of 50 m.",
 "specs": [
 [
 "model",
@@ -3355,36 +3329,23 @@
 ],
 [
 "material",
-"PVC / HDPE"
+"PVC, light grey"
 ],
 [
-"colors",
-"2"
+"fire",
+"fire-safe — does not support combustion"
 ]
 ],
-"q": "гф25 гф25 conduit ø25 mm ideal идеал ø25 002 light grey (pvc) 007 black (hdpe)",
-"opts": [
-{
-"t": "002 Light grey (PVC)",
-"ph": "/img/ideal/gf25/00.jpg",
-"c": "#b4b4b4"
-},
-{
-"t": "007 Black (HDPE)",
-"ph": "/img/ideal/gf25/01.jpg",
-"c": "#3b3b3b"
-}
-],
-"opt_label": "o_color",
+"q": "гф25 гф25 conduit ø25 mm · grey ideal идеал ø25 002 light grey (pvc)",
 "draw": "/img/ideal/draw/gf25.jpg"
 },
 {
 "code": "ГФ32",
 "cat": "Corrugated conduits",
-"sub": "Conduit Ø32 mm",
+"sub": "Conduit Ø32 mm · grey",
 "photo": "/img/ideal/gf32/00.jpg",
 "fit": "w",
-"desc": "IDEAL Ø32 mm corrugated conduit with draw wire for power and low-voltage cables. Light grey PVC (self-extinguishing) or black HDPE. Coil of 25 m.",
+"desc": "IDEAL Ø32 mm light grey PVC corrugated conduit with draw wire, for power and low-voltage cables inside buildings. Fire-safe: does not support combustion (self-extinguishing). Coil of 25 m.",
 "specs": [
 [
 "model",
@@ -3400,27 +3361,126 @@
 ],
 [
 "material",
-"PVC / HDPE"
+"PVC, light grey"
 ],
 [
-"colors",
-"2"
+"fire",
+"fire-safe — does not support combustion"
 ]
 ],
-"q": "гф32 гф32 conduit ø32 mm ideal идеал ø32 002 light grey (pvc) 007 black (hdpe)",
-"opts": [
-{
-"t": "002 Light grey (PVC)",
-"ph": "/img/ideal/gf32/00.jpg",
-"c": "#b1b1b1"
+"q": "гф32 гф32 conduit ø32 mm · grey ideal идеал ø32 002 light grey (pvc)",
+"draw": "/img/ideal/draw/gf32.jpg"
 },
 {
-"t": "007 Black (HDPE)",
-"ph": "/img/ideal/gf32/01.jpg",
-"c": "#363636"
-}
+"code": "ГФ16 ПНД",
+"cat": "Corrugated conduits",
+"sub": "Conduit Ø16 mm · black",
+"photo": "/img/ideal/gf16/01.jpg",
+"fit": "w",
+"desc": "IDEAL Ø16 mm black HDPE corrugated conduit with draw wire, for power and low-voltage cables. Coil of 100 m.",
+"specs": [
+[
+"model",
+"ГФ16 ПНД"
 ],
-"opt_label": "o_color",
+[
+"group",
+"Corrugated conduits"
+],
+[
+"len",
+"100 m"
+],
+[
+"material",
+"HDPE, black"
+]
+],
+"q": "гф16 пнд гф16 пнd conduit ø16 mm · black ideal идеал ø16 007 black (hdpe)",
+"draw": "/img/ideal/draw/gf16.jpg"
+},
+{
+"code": "ГФ20 ПНД",
+"cat": "Corrugated conduits",
+"sub": "Conduit Ø20 mm · black",
+"photo": "/img/ideal/gf20/01.jpg",
+"fit": "w",
+"desc": "IDEAL Ø20 mm black HDPE corrugated conduit with draw wire, for power and low-voltage cables. Coil of 100 m.",
+"specs": [
+[
+"model",
+"ГФ20 ПНД"
+],
+[
+"group",
+"Corrugated conduits"
+],
+[
+"len",
+"100 m"
+],
+[
+"material",
+"HDPE, black"
+]
+],
+"q": "гф20 пнд гф20 пнd conduit ø20 mm · black ideal идеал ø20 007 black (hdpe)",
+"draw": "/img/ideal/draw/gf20.jpg"
+},
+{
+"code": "ГФ25 ПНД",
+"cat": "Corrugated conduits",
+"sub": "Conduit Ø25 mm · black",
+"photo": "/img/ideal/gf25/01.jpg",
+"fit": "w",
+"desc": "IDEAL Ø25 mm black HDPE corrugated conduit with draw wire, for power and low-voltage cables. Coil of 50 m.",
+"specs": [
+[
+"model",
+"ГФ25 ПНД"
+],
+[
+"group",
+"Corrugated conduits"
+],
+[
+"len",
+"50 m"
+],
+[
+"material",
+"HDPE, black"
+]
+],
+"q": "гф25 пнд гф25 пнd conduit ø25 mm · black ideal идеал ø25 007 black (hdpe)",
+"draw": "/img/ideal/draw/gf25.jpg"
+},
+{
+"code": "ГФ32 ПНД",
+"cat": "Corrugated conduits",
+"sub": "Conduit Ø32 mm · black",
+"photo": "/img/ideal/gf32/01.jpg",
+"fit": "w",
+"desc": "IDEAL Ø32 mm black HDPE corrugated conduit with draw wire, for power and low-voltage cables. Coil of 25 m.",
+"specs": [
+[
+"model",
+"ГФ32 ПНД"
+],
+[
+"group",
+"Corrugated conduits"
+],
+[
+"len",
+"25 m"
+],
+[
+"material",
+"HDPE, black"
+]
+],
+"q": "гф32 пнд гф32 пнd conduit ø32 mm · black ideal идеал ø32 007 black (hdpe)",
 "draw": "/img/ideal/draw/gf32.jpg"
 }
 ],

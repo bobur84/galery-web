@@ -467,6 +467,98 @@
    "room": "/img/delux/room/297.jpg"
   },
   {
+   "code": "007",
+   "cat": "Bir rangli",
+   "sub": "Bir rangli",
+   "photo": "/img/delux/007.jpg",
+   "fit": true,
+   "desc": "Chuqur toʻq koʻk rangli, matoviy yuzali bir rangli DELUX paneli — mehmonxona, yotoqxona yoki kabinet uchun yorqin urgʻu, ayniqsa och rangli mebel bilan. List 2800 × 690 mm, qalinligi 8 mm, yelimga yoki karkasga oʻrnatiladi. Rangiga mos dekorativ reyka 2800 × 144 × 8 mm.",
+   "specs": [
+    [
+     "model",
+     "007"
+    ],
+    [
+     "group",
+     "Bir rangli"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
+    ]
+   ],
+   "q": "007 bir rangli mdf мдф delux decor dekor декор рейка toʻq koʻk",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/007.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/delux/dekor/007.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/007.jpg"
+  },
+  {
+   "code": "295",
+   "cat": "Bir rangli",
+   "sub": "Bir rangli",
+   "photo": "/img/delux/295.jpg",
+   "fit": true,
+   "desc": "Toʻyingan bordo rangli, matoviy yuzali bir rangli DELUX paneli — mehmonxona, yotoqxona yoki restoran uchun iliq va nafis devor. List 2800 × 690 mm, qalinligi 8 mm, yelimga yoki karkasga oʻrnatiladi. Rangiga mos dekorativ reyka 2800 × 144 × 8 mm.",
+   "specs": [
+    [
+     "model",
+     "295"
+    ],
+    [
+     "group",
+     "Bir rangli"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
+    ]
+   ],
+   "q": "295 bir rangli mdf мдф delux decor dekor декор рейка bordo",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/295.jpg"
+    },
+    {
+     "t": "Dekor",
+     "ph": "/img/delux/dekor/295.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/295.jpg"
+  },
+  {
    "code": "298",
    "cat": "Bir rangli",
    "sub": "Bir rangli",

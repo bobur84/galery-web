@@ -467,6 +467,98 @@
    "room": "/img/delux/room/297.jpg"
   },
   {
+   "code": "007",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/007.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel in deep dark navy with a matte surface — a bold accent for a living room, bedroom or study, especially with light furniture. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
+   "specs": [
+    [
+     "model",
+     "007"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
+    ]
+   ],
+   "q": "007 solid colours mdf мдф delux decor dekor декор рейка dark navy",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/007.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/007.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/007.jpg"
+  },
+  {
+   "code": "295",
+   "cat": "Solid colours",
+   "sub": "Solid colours",
+   "photo": "/img/delux/295.jpg",
+   "fit": true,
+   "desc": "A solid-colour DELUX panel in rich burgundy with a matte surface — a warm, elegant wall for a living room, bedroom or restaurant. 2800 × 690 mm sheet, 8 mm thick, fixed with adhesive or on battens. Comes with a matching decorative slat 2800 × 144 × 8 mm.",
+   "specs": [
+    [
+     "model",
+     "295"
+    ],
+    [
+     "group",
+     "Solid colours"
+    ],
+    [
+     "size",
+     "2800 × 690",
+     "mm"
+    ],
+    [
+     "thick",
+     "8",
+     "mm"
+    ],
+    [
+     "decor",
+     "2800 × 144 × 8",
+     "mm"
+    ]
+   ],
+   "q": "295 solid colours mdf мдф delux decor dekor декор рейка burgundy",
+   "opts": [
+    {
+     "t": "Panel",
+     "ph": "/img/delux/295.jpg"
+    },
+    {
+     "t": "Decor",
+     "ph": "/img/delux/dekor/295.jpg"
+    }
+   ],
+   "opt_label": "o_view",
+   "room": "/img/delux/room/295.jpg"
+  },
+  {
    "code": "298",
    "cat": "Solid colours",
    "sub": "Solid colours",

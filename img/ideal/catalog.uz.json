@@ -3246,10 +3246,10 @@
 {
 "code": "ГФ16",
 "cat": "Gofrirlangan quvurlar",
-"sub": "Gofra quvur Ø16 mm",
+"sub": "Gofra quvur Ø16 mm · kulrang",
 "photo": "/img/ideal/gf16/00.jpg",
 "fit": "w",
-"desc": "IDEAL Ø16 mm zondli gofrirlangan quvur — kuch va past kuchlanishli kabellarni oʻtkazish uchun. Och kulrang PVX (yonmaydi) yoki qora PND. Oʻram 100 m.",
+"desc": "IDEAL Ø16 mm PVX gofrirlangan quvur, och kulrang, zondli — bino ichida kuch va past kuchlanishli kabellarni oʻtkazish uchun. Yongʻinga chidamli: yonishni davom ettirmaydi (oʻzi soʻnadi). Oʻram 100 m.",
 "specs": [
 [
 "model",
@@ -3265,36 +3265,23 @@
 ],
 [
 "material",
-"PVX / PND"
+"PVX, och kulrang"
 ],
 [
-"colors",
-"2"
+"fire",
+"yongʻinga chidamli — yonishni davom ettirmaydi"
 ]
 ],
-"q": "гф16 гф16 gofra quvur ø16 mm ideal идеал ø16 002 och kulrang (pvx) 007 qora (pnd)",
-"opts": [
-{
-"t": "002 Och kulrang (PVX)",
-"ph": "/img/ideal/gf16/00.jpg",
-"c": "#bababa"
-},
-{
-"t": "007 Qora (PND)",
-"ph": "/img/ideal/gf16/01.jpg",
-"c": "#4c4c4c"
-}
-],
-"opt_label": "o_color",
+"q": "гф16 гф16 gofra quvur ø16 mm · kulrang ideal идеал ø16 002 och kulrang (pvx)",
 "draw": "/img/ideal/draw/gf16.jpg"
 },
 {
 "code": "ГФ20",
 "cat": "Gofrirlangan quvurlar",
-"sub": "Gofra quvur Ø20 mm",
+"sub": "Gofra quvur Ø20 mm · kulrang",
 "photo": "/img/ideal/gf20/00.jpg",
 "fit": "w",
-"desc": "IDEAL Ø20 mm zondli gofrirlangan quvur — kuch va past kuchlanishli kabellarni oʻtkazish uchun. Och kulrang PVX (yonmaydi) yoki qora PND. Oʻram 100 m.",
+"desc": "IDEAL Ø20 mm PVX gofrirlangan quvur, och kulrang, zondli — bino ichida kuch va past kuchlanishli kabellarni oʻtkazish uchun. Yongʻinga chidamli: yonishni davom ettirmaydi (oʻzi soʻnadi). Oʻram 100 m.",
 "specs": [
 [
 "model",
@@ -3310,36 +3297,23 @@
 ],
 [
 "material",
-"PVX / PND"
+"PVX, och kulrang"
 ],
 [
-"colors",
-"2"
+"fire",
+"yongʻinga chidamli — yonishni davom ettirmaydi"
 ]
 ],
-"q": "гф20 гф20 gofra quvur ø20 mm ideal идеал ø20 002 och kulrang (pvx) 007 qora (pnd)",
-"opts": [
-{
-"t": "002 Och kulrang (PVX)",
-"ph": "/img/ideal/gf20/00.jpg",
-"c": "#b7b7b7"
-},
-{
-"t": "007 Qora (PND)",
-"ph": "/img/ideal/gf20/01.jpg",
-"c": "#424242"
-}
-],
-"opt_label": "o_color",
+"q": "гф20 гф20 gofra quvur ø20 mm · kulrang ideal идеал ø20 002 och kulrang (pvx)",
 "draw": "/img/ideal/draw/gf20.jpg"
 },
 {
 "code": "ГФ25",
 "cat": "Gofrirlangan quvurlar",
-"sub": "Gofra quvur Ø25 mm",
+"sub": "Gofra quvur Ø25 mm · kulrang",
 "photo": "/img/ideal/gf25/00.jpg",
 "fit": "w",
-"desc": "IDEAL Ø25 mm zondli gofrirlangan quvur — kuch va past kuchlanishli kabellarni oʻtkazish uchun. Och kulrang PVX (yonmaydi) yoki qora PND. Oʻram 50 m.",
+"desc": "IDEAL Ø25 mm PVX gofrirlangan quvur, och kulrang, zondli — bino ichida kuch va past kuchlanishli kabellarni oʻtkazish uchun. Yongʻinga chidamli: yonishni davom ettirmaydi (oʻzi soʻnadi). Oʻram 50 m.",
 "specs": [
 [
 "model",
@@ -3355,36 +3329,23 @@
 ],
 [
 "material",
-"PVX / PND"
+"PVX, och kulrang"
 ],
 [
-"colors",
-"2"
+"fire",
+"yongʻinga chidamli — yonishni davom ettirmaydi"
 ]
 ],
-"q": "гф25 гф25 gofra quvur ø25 mm ideal идеал ø25 002 och kulrang (pvx) 007 qora (pnd)",
-"opts": [
-{
-"t": "002 Och kulrang (PVX)",
-"ph": "/img/ideal/gf25/00.jpg",
-"c": "#b4b4b4"
-},
-{
-"t": "007 Qora (PND)",
-"ph": "/img/ideal/gf25/01.jpg",
-"c": "#3b3b3b"
-}
-],
-"opt_label": "o_color",
+"q": "гф25 гф25 gofra quvur ø25 mm · kulrang ideal идеал ø25 002 och kulrang (pvx)",
 "draw": "/img/ideal/draw/gf25.jpg"
 },
 {
 "code": "ГФ32",
 "cat": "Gofrirlangan quvurlar",
-"sub": "Gofra quvur Ø32 mm",
+"sub": "Gofra quvur Ø32 mm · kulrang",
 "photo": "/img/ideal/gf32/00.jpg",
 "fit": "w",
-"desc": "IDEAL Ø32 mm zondli gofrirlangan quvur — kuch va past kuchlanishli kabellarni oʻtkazish uchun. Och kulrang PVX (yonmaydi) yoki qora PND. Oʻram 25 m.",
+"desc": "IDEAL Ø32 mm PVX gofrirlangan quvur, och kulrang, zondli — bino ichida kuch va past kuchlanishli kabellarni oʻtkazish uchun. Yongʻinga chidamli: yonishni davom ettirmaydi (oʻzi soʻnadi). Oʻram 25 m.",
 "specs": [
 [
 "model",
@@ -3400,27 +3361,126 @@
 ],
 [
 "material",
-"PVX / PND"
+"PVX, och kulrang"
 ],
 [
-"colors",
-"2"
+"fire",
+"yongʻinga chidamli — yonishni davom ettirmaydi"
 ]
 ],
-"q": "гф32 гф32 gofra quvur ø32 mm ideal идеал ø32 002 och kulrang (pvx) 007 qora (pnd)",
-"opts": [
-{
-"t": "002 Och kulrang (PVX)",
-"ph": "/img/ideal/gf32/00.jpg",
-"c": "#b1b1b1"
+"q": "гф32 гф32 gofra quvur ø32 mm · kulrang ideal идеал ø32 002 och kulrang (pvx)",
+"draw": "/img/ideal/draw/gf32.jpg"
 },
 {
-"t": "007 Qora (PND)",
-"ph": "/img/ideal/gf32/01.jpg",
-"c": "#363636"
-}
+"code": "ГФ16 ПНД",
+"cat": "Gofrirlangan quvurlar",
+"sub": "Gofra quvur Ø16 mm · qora",
+"photo": "/img/ideal/gf16/01.jpg",
+"fit": "w",
+"desc": "IDEAL Ø16 mm PND gofrirlangan quvur, qora, zondli — kuch va past kuchlanishli kabellarni oʻtkazish uchun. Oʻram 100 m.",
+"specs": [
+[
+"model",
+"ГФ16 ПНД"
 ],
-"opt_label": "o_color",
+[
+"group",
+"Gofrirlangan quvurlar"
+],
+[
+"len",
+"100 m"
+],
+[
+"material",
+"PND, qora"
+]
+],
+"q": "гф16 пнд гф16 пнd gofra quvur ø16 mm · qora ideal идеал ø16 007 qora (pnd)",
+"draw": "/img/ideal/draw/gf16.jpg"
+},
+{
+"code": "ГФ20 ПНД",
+"cat": "Gofrirlangan quvurlar",
+"sub": "Gofra quvur Ø20 mm · qora",
+"photo": "/img/ideal/gf20/01.jpg",
+"fit": "w",
+"desc": "IDEAL Ø20 mm PND gofrirlangan quvur, qora, zondli — kuch va past kuchlanishli kabellarni oʻtkazish uchun. Oʻram 100 m.",
+"specs": [
+[
+"model",
+"ГФ20 ПНД"
+],
+[
+"group",
+"Gofrirlangan quvurlar"
+],
+[
+"len",
+"100 m"
+],
+[
+"material",
+"PND, qora"
+]
+],
+"q": "гф20 пнд гф20 пнd gofra quvur ø20 mm · qora ideal идеал ø20 007 qora (pnd)",
+"draw": "/img/ideal/draw/gf20.jpg"
+},
+{
+"code": "ГФ25 ПНД",
+"cat": "Gofrirlangan quvurlar",
+"sub": "Gofra quvur Ø25 mm · qora",
+"photo": "/img/ideal/gf25/01.jpg",
+"fit": "w",
+"desc": "IDEAL Ø25 mm PND gofrirlangan quvur, qora, zondli — kuch va past kuchlanishli kabellarni oʻtkazish uchun. Oʻram 50 m.",
+"specs": [
+[
+"model",
+"ГФ25 ПНД"
+],
+[
+"group",
+"Gofrirlangan quvurlar"
+],
+[
+"len",
+"50 m"
+],
+[
+"material",
+"PND, qora"
+]
+],
+"q": "гф25 пнд гф25 пнd gofra quvur ø25 mm · qora ideal идеал ø25 007 qora (pnd)",
+"draw": "/img/ideal/draw/gf25.jpg"
+},
+{
+"code": "ГФ32 ПНД",
+"cat": "Gofrirlangan quvurlar",
+"sub": "Gofra quvur Ø32 mm · qora",
+"photo": "/img/ideal/gf32/01.jpg",
+"fit": "w",
+"desc": "IDEAL Ø32 mm PND gofrirlangan quvur, qora, zondli — kuch va past kuchlanishli kabellarni oʻtkazish uchun. Oʻram 25 m.",
+"specs": [
+[
+"model",
+"ГФ32 ПНД"
+],
+[
+"group",
+"Gofrirlangan quvurlar"
+],
+[
+"len",
+"25 m"
+],
+[
+"material",
+"PND, qora"
+]
+],
+"q": "гф32 пнд гф32 пнd gofra quvur ø32 mm · qora ideal идеал ø32 007 qora (pnd)",
 "draw": "/img/ideal/draw/gf32.jpg"
 }
 ],

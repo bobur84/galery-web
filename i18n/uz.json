@@ -242,7 +242,7 @@
   "bc.bambuk_desc": "Galereya Best’da bambuk devor panellari: 30 ta dekor — bir rangli, yogʻoch naqshli (archa, R-L, toʻgʻri naqsh) va marmar naqshli, hamda panel rangidagi 2900 × 145 × 8 mm dekorativ reykalar.",
   "bc.bambuk_note": "Dekorlar ishlab chiqaruvchi katalogi boʻyicha koʻrsatilgan, ekrandagi rang namunadan biroz farq qilishi mumkin. Mavjudligi, namunalar va narxni menejerdan soʻrang.",
   "bc.delux_lead": "DELUX MDF panellari — 2800 × 690 mm, qalinligi 8 mm boʻlgan listlar: bir rangli va yogʻoch naqshli, hamda har bir panel rangidagi 2800 × 144 × 8 mm dekorativ reykalar. Yelimga yoki karkasga oʻrnatiladi.",
-  "bc.delux_desc": "Galereya Best’da DELUX MDF devor panellari: 29 ta dekor — bir rangli va yogʻoch naqshli, 2800 × 690 × 8 mm listlar va panel rangidagi 2800 × 144 × 8 mm reykalar.",
+  "bc.delux_desc": "Galereya Best’da DELUX MDF devor panellari: 31 ta dekor — bir rangli va yogʻoch naqshli, 2800 × 690 × 8 mm listlar va panel rangidagi 2800 × 144 × 8 mm reykalar.",
   "bc.delux_note": "Dekorlar ishlab chiqaruvchi katalogi boʻyicha koʻrsatilgan, ekrandagi rang namunadan biroz farq qilishi mumkin. Mavjudligi, namunalar va narxni menejerdan aniqlang.",
   "bc.artfloor_lead": "ART FLOOR laminati: 600 × 100 mm, 12 mm «archa» va 1228 × 199 mm, 7 mm keng toʻgʻri taxta — och kulrangdan toʻq yogʻochgacha.",
   "bc.artfloor_desc": "Galereya Best’da ART FLOOR laminati: 12 ta «archa» dekori (H11, H22, 12 mm) va 6 ta 7 mm toʻgʻri taxta dekori.",
@@ -291,5 +291,10 @@
   "bc.ideal_lead": "IDEAL — PVX pol plintuslari, ostonalar, burchak profillari va gofrirlangan quvurlar. «Klassik», «Dekonika», «Dyura» va «Standart» seriyalari laminat va parketga mos oʻnlab ranglarda.",
   "bc.ideal_desc": "Galereya Best’da IDEAL plintuslari: «Klassik» 55–85 mm, «Dekonika» 55–100 mm, «Dyura», «Standart», 42 mm montaj kanalli ostona, 10–30 mm burchaklar va arka burchagi, gofrirlangan quvurlar.",
   "bc.ideal_note": "Fotosuratdagi ranglar haqiqiysidan biroz farq qilishi mumkin. Rang mavjudligi va narxini menejerdan aniqlang.",
-  "home.search": "Qidiruv: mahsulot, kod, rang yoki brend"
+  "home.search": "Qidiruv: mahsulot, kod, rang yoki brend",
+  "bc.f_fire": "Yongʻin xavfsizligi",
+  "bc.col1": "ta rang",
+  "bc.col2": "ta rang",
+  "bc.col5": "ta rang",
+  "dir.open": "Katalogni ochish"
 }

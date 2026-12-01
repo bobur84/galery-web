@@ -242,7 +242,7 @@
   "bc.bambuk_desc": "Bamboo wall panels at Galereya Best: 30 decors — solid colours, wood look (herringbone, R-L, straight grain) and marble look — plus 2900 × 145 × 8 mm decorative slats in the panel colours.",
   "bc.bambuk_note": "Decors are shown as in the manufacturer’s catalogue; on-screen colour may differ slightly from the sample. Please check availability, samples and price with a manager.",
   "bc.delux_lead": "DELUX MDF panels — 2800 × 690 mm sheets, 8 mm thick, in solid colours and wood look, plus 2800 × 144 × 8 mm decorative slats in the colour of each panel. Fixed with adhesive or on battens.",
-  "bc.delux_desc": "DELUX MDF wall panels at Galereya Best: 29 decors in solid colours and wood look, 2800 × 690 × 8 mm sheets, and 2800 × 144 × 8 mm slats to match.",
+  "bc.delux_desc": "DELUX MDF wall panels at Galereya Best: 31 decors in solid colours and wood look, 2800 × 690 × 8 mm sheets, and 2800 × 144 × 8 mm slats to match.",
   "bc.delux_note": "Decors are shown from the manufacturer’s catalogue; on-screen colour may differ slightly from the sample. Ask a manager about availability, samples and prices.",
   "bc.artfloor_lead": "ART FLOOR laminate: 600 × 100 mm herringbone, 12 mm thick, and wide 1228 × 199 mm straight planks, 7 mm thick — from light grey to dark wood.",
   "bc.artfloor_desc": "ART FLOOR laminate at Galereya Best: 12 herringbone decors (H11, H22, 12 mm) and 6 straight 7 mm plank decors.",
@@ -291,5 +291,10 @@
   "bc.ideal_lead": "IDEAL — PVC skirting boards, thresholds, corner profiles and corrugated conduits. Classic, Deconika, Dura and Standard series in dozens of colours to match laminate and parquet.",
   "bc.ideal_desc": "IDEAL skirting at Galereya Best: Classic 55–85 mm, Deconika 55–100 mm, Dura, Standard, 42 mm mounting-channel threshold, 10–30 mm corners and arch corner, corrugated conduits.",
   "bc.ideal_note": "Colours in photos may differ slightly from the real product. Ask a manager about availability and price.",
-  "home.search": "Search: product, code, colour or brand"
+  "home.search": "Search: product, code, colour or brand",
+  "bc.f_fire": "Fire safety",
+  "bc.col1": "colour",
+  "bc.col2": "colours",
+  "bc.col5": "colours",
+  "dir.open": "Open catalogue"
 }
