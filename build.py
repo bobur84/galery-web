@@ -248,7 +248,7 @@ CATALOG_LABELS = {
     "f_code": "bk.f_code", "f_name": "bk.f_name", "f_len": "bk.f_len", "f_stock": "bk.f_stock",
     "f_type": "bc.f_type", "f_size_hw": "bc.f_size_hw", "f_material": "bc.f_material",
     "f_model": "bc.f_model", "f_brand": "bc.f_brand", "f_series": "bc.f_series",
-    "f_sizes_n": "bc.f_sizes_n", "f_group": "bc.f_group", "f_colors": "bc.f_colors",
+    "f_sizes_n": "bc.f_sizes_n", "f_group": "bc.f_group", "f_colors": "bc.f_colors", "f_fire": "bc.f_fire",
     "c_size": "bc.c_size", "c_name": "bc.c_name",
     "f_size": "bk.f_size", "f_thick": "bc.f_thick", "f_decor": "bc.f_decor", "f_fits": "bc.f_fits", "o_color": "bc.o_color", "o_type": "bc.o_type", "o_view": "bc.o_view", "room": "bc.room", "room_hint": "bc.room_hint",
 }
