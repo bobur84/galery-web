@@ -671,6 +671,12 @@ def main():
 
     # Иконка сайта: /favicon.ico в корне — его ищут браузеры и Google (в выдаче рядом с адресом)
     shutil.copy(HERE / "img" / "icon" / "favicon.ico", out / "favicon.ico")
+    # Файлы подтверждения сайта (Google Search Console и т. п.) — из verify/ в корень сайта
+    # и в /ru/ /uz/ /en/: какой адрес ни укажут в Google как ресурс, файл там найдётся.
+    for f in sorted((HERE / "verify").glob("*")) if (HERE / "verify").is_dir() else []:
+        for sub in ("", "ru", "uz", "en"):
+            (out / sub).mkdir(parents=True, exist_ok=True)
+            shutil.copy(f, out / sub / f.name)
     (out / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
     (out / "robots.txt").write_text(
         "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % SITE, encoding="utf-8")
