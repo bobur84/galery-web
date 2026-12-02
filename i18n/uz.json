@@ -351,5 +351,18 @@
   "calc.len_trim": "Perimetr uzunligi",
   "calc.copy": "Hisobni nusxalash",
   "calc.copied": "Nusxalandi ✓",
-  "calc.plan": "Xona sxemasi"
+  "calc.plan": "Xona sxemasi",
+  "calc.s4": "Dekorativ reykalar",
+  "calc.d_none": "Reykasiz",
+  "calc.d_none_d": "faqat panellar",
+  "calc.d_each": "Har bir ulashda",
+  "calc.d_each_d": "panel — reyka — panel",
+  "calc.d_two": "Har 2 paneldan keyin",
+  "calc.d_two_d": "siyrakroq ritm",
+  "calc.d_zone": "Aksent zona",
+  "calc.d_zone_d": "devorning reykali qismi",
+  "calc.zone": "Zona eni, m",
+  "calc.d_note": "Reyka panel rangida: DELUX 2800 × 144 × 8 mm, BAMBOO PANELS 2900 × 145 × 8 mm.",
+  "calc.n_rails": "reyka",
+  "calc.m_rail": "reyka"
 }

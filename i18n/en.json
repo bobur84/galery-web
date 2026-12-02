@@ -351,5 +351,18 @@
   "calc.len_trim": "Perimeter length",
   "calc.copy": "Copy the estimate",
   "calc.copied": "Copied ✓",
-  "calc.plan": "Room diagram"
+  "calc.plan": "Room diagram",
+  "calc.s4": "Decorative slats",
+  "calc.d_none": "No slats",
+  "calc.d_none_d": "panels only",
+  "calc.d_each": "At every joint",
+  "calc.d_each_d": "panel — slat — panel",
+  "calc.d_two": "Every 2 panels",
+  "calc.d_two_d": "a calmer rhythm",
+  "calc.d_zone": "Accent zone",
+  "calc.d_zone_d": "a slatted section of wall",
+  "calc.zone": "Zone width, m",
+  "calc.d_note": "Slats match the panel colour: DELUX 2800 × 144 × 8 mm, BAMBOO PANELS 2900 × 145 × 8 mm.",
+  "calc.n_rails": "slats",
+  "calc.m_rail": "slat"
 }
