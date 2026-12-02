@@ -153,7 +153,7 @@
             </div>
             <div class="cx-chips">
               <em>{{calc.reserve}}:</em>
-              <button type="button" class="cx-chip" data-r="5">5%</button><button type="button" class="cx-chip" data-r="7">7%</button><button type="button" class="cx-chip on" data-r="10">10%</button><button type="button" class="cx-chip" data-r="15">15%</button>
+              <button type="button" class="cx-chip" data-r="0">{{calc.r_none}}</button><button type="button" class="cx-chip" data-r="5">5%</button><button type="button" class="cx-chip" data-r="7">7%</button><button type="button" class="cx-chip on" data-r="10">10%</button><button type="button" class="cx-chip" data-r="15">15%</button>
             </div>
           </div>
 
@@ -243,7 +243,7 @@
       var ba=mat.floor[0]*mat.floor[1];name=mat.floor[2];base=L*W;
       n=ba?Math.ceil(base*(1+r)/ba):0;res=fmt(base*(1+r),1)+' '+d.uM2;unit=d.nFloor;
     }else{
-      var pc=piece==='custom'?num('tCustom'):+piece;name=piece==='custom'?'':brand;bu=d.uM;
+      var pc=piece==='custom'?num('tCustom'):+piece;name=brand;bu=d.uM;
       base=Math.max(0,P-(kind==='plinth'?D*0.9:0));
       n=pc?Math.ceil(base*(1+r)/pc):0;res=fmt(base*(1+r),1)+' '+d.uM;unit=d.nTrim;corn=one?0:4;
     }
@@ -337,6 +337,19 @@
     var b=this,t0=b.textContent;
     try{navigator.clipboard.writeText(summary+' — galery.uz').then(function(){b.textContent=d.copied;setTimeout(function(){b.textContent=t0},1600)},function(){})}catch(e){}
   });
+  /* ссылки из окна товара и со страниц направлений: ?t=wall|floor|trim &m=delux|bambuk|straight|herr &k=plinth|cornice|molding &l=2.4 &b=БРЕНД */
+  (function(){
+    var u=new URLSearchParams(location.search),t=u.get('t');
+    if(['wall','floor','trim'].indexOf(t)<0)return;
+    tab=t;setR(t==='floor'?7:10);
+    var mm={delux:'wall|0.69',bambuk:'wall|1.22',straight:'floor|0.199',herr:'floor|0.1'}[u.get('m')];
+    if(mm){var mb=root.querySelector('[data-mat^="'+mm+'|"]');if(mb){var v=mb.dataset.mat.split('|');mat[v[0]]=[+v[1],+v[2],v[4]];setR(+v[3]);sel(root.querySelectorAll('[data-mat^="'+v[0]+'|"]'),mb)}}
+    var kb=root.querySelector('[data-kind="'+u.get('k')+'"]');if(kb){kind=kb.dataset.kind;sel(root.querySelectorAll('[data-kind]'),kb)}
+    var l=parseFloat(u.get('l'));
+    if(l>0){var pb=root.querySelector('[data-piece="'+l+'"]');
+      if(pb){piece=pb.dataset.piece;brand=pb.dataset.brand}else{piece='custom';brand='';$('tCustom').value=l;pb=root.querySelector('[data-piece="custom"]')}
+      if(u.get('b'))brand=u.get('b');sel(root.querySelectorAll('[data-piece]'),pb)}
+  })();
   var res=document.querySelector('.cx-res'),bar=$('cxBar');
   bar.addEventListener('click',function(){res.scrollIntoView({behavior:'smooth',block:'start'})});
   if('IntersectionObserver' in window)new IntersectionObserver(function(en){bar.classList.toggle('off',en[0].isIntersecting)}).observe(res);

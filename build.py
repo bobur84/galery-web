@@ -512,7 +512,7 @@ def catalog_words(c, lang, words):
         stats.append('<div><b%s>%s</b><span>{{%s}}</span></div>' % (attr, value, label))
     words["cb.stats"] = "".join(stats)
     feed = c["feed"].replace("{lang}", lang) if "feed" in c else "/%s/catalog.json" % slug
-    data = {"feed": feed,
+    data = {"feed": feed, "slug": slug, "calc": path(lang, "kalkulyator"),
             "labels": {k: words[v] for k, v in CATALOG_LABELS.items()},
             "terms": {} if lang == "ru" else {ru: t[lang] for ru, t in TERMS.items() if t.get(lang)}}
     # </script> внутри данных закрыл бы тег раньше времени
