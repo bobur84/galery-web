@@ -688,11 +688,7 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
   .dhb-list .brand-card small{font-size:10px;letter-spacing:.1em}
 }
 
-/* Калькулятор материалов: ссылка в окне товара и строка на страницах направлений */
+/* Калькулятор материалов: ссылка в окне товара */
 .bc-calc{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:14px;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px}
 .bc-calc[hidden]{display:none}
 .bc-calc:hover i{transform:translateX(3px)}.bc-calc i{font-style:normal;transition:transform .2s}
-.dp-calc{display:inline-flex;align-items:center;gap:12px;margin-top:18px;padding:12px 20px;background:var(--ink);color:#fff;font-size:14px;letter-spacing:.04em;transition:background .2s}
-.dp-calc b{font-family:var(--serif);font-weight:400;font-size:18px;width:28px;height:28px;border:1px solid rgba(255,255,255,.6);border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
-.dp-calc i{font-style:normal;transition:transform .2s}
-.dp-calc:hover{background:#2c2a28}.dp-calc:hover i{transform:translateX(4px)}
