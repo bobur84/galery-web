@@ -266,6 +266,8 @@ PAGES = [
     {"slug": "3d",      "template": "showroom.html", "doc": None},
     # Каталог бренда TRIMLINE — образец оформления для всех каталогов брендов.
     {"slug": "trimline", "template": "brand.html", "doc": None},
+    # ТЕСТ: калькулятор материалов — не в меню и не в sitemap (noindex).
+    {"slug": "kalkulyator", "template": "calc.html", "doc": None, "test": True},
 ] + [
     {"slug": c["slug"], "template": "catalog.html", "doc": None, "catalog": c}
     for c in CATALOGS
@@ -551,6 +553,9 @@ def render(page, lang, words, templates):
     if page["template"] == "showroom.html":
         words["page.title"] = html.escape("%s — Galereya Best" % words["dir.3d_t"], quote=True)
         words["page.desc"] = html.escape(words["show.sub"], quote=True)
+    if page["template"] == "calc.html":
+        words["page.title"] = html.escape("%s — Galereya Best" % words["calc.title"], quote=True)
+        words["page.desc"] = html.escape(words["calc.sub"], quote=True)
     if page["template"] == "brand.html":
         words["page.title"] = html.escape("TRIMLINE — %s — Galereya Best" % words["bk.title"], quote=True)
         words["page.desc"] = html.escape(words["bk.lead"], quote=True)
@@ -577,7 +582,7 @@ def render(page, lang, words, templates):
 
 def sitemap():
     """Только страницы, которые нужны в поиске: юридические помечены noindex."""
-    slugs = [p["slug"] for p in PAGES if not p["doc"]]
+    slugs = [p["slug"] for p in PAGES if not p["doc"] and not p.get("test")]
     urls = "".join(
         "  <url><loc>%s</loc>%s</url>\n" % (
             url(code, slug),

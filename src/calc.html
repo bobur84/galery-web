@@ -1,0 +1,203 @@
+<!doctype html>
+<!-- Калькулятор материалов — тестовая страница: не в меню и не в sitemap. -->
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{page.title}}</title>
+<meta name="description" content="{{page.desc}}">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="{{canonical}}">
+{{alternates}}
+<link rel="stylesheet" href="/css/home.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/img/icon/favicon-96.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:start}
+.calc-tabs{display:flex;gap:0;border:1px solid var(--line);margin-bottom:28px;background:#fff}
+.calc-tab{flex:1;padding:14px 10px;font:inherit;font-size:13px;letter-spacing:.12em;text-transform:uppercase;background:none;border:0;border-right:1px solid var(--line);color:var(--muted);cursor:pointer}
+.calc-tab:last-child{border-right:0}
+.calc-tab.on{background:var(--ink);color:#fff}
+.calc-box{background:#fff;border:1px solid var(--line);padding:28px}
+.calc-box h3{font-size:20px;margin-bottom:18px}
+.calc-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:18px}
+.calc-row.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.calc-f{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted)}
+.calc-f.wide{margin-bottom:18px}
+.calc-f input,.calc-f select{font:inherit;font-size:16px;color:var(--ink);padding:10px 12px;border:1px solid var(--line);background:var(--bg);border-radius:0;width:100%}
+.calc-f input:focus,.calc-f select:focus{outline:1px solid var(--ink);outline-offset:0}
+.calc-seg{display:flex;gap:8px;margin-bottom:18px}
+.calc-seg button{font:inherit;font-size:13px;padding:8px 14px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.calc-seg button.on{border-color:var(--ink);color:var(--ink)}
+.calc-note{font-size:12.5px;color:var(--muted);margin-top:-8px;margin-bottom:18px}
+.calc-res{position:sticky;top:110px;background:var(--ink);color:#fff;padding:32px}
+.calc-res .eyebrow{color:rgba(255,255,255,.6)}
+.calc-big{font-family:var(--serif);font-size:clamp(48px,6vw,72px);line-height:1;margin:6px 0 4px}
+.calc-big small{font-family:var(--sans);font-size:16px;letter-spacing:.06em;margin-left:8px;color:rgba(255,255,255,.75)}
+.calc-lines{margin:22px 0;border-top:1px solid rgba(255,255,255,.18)}
+.calc-lines div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:14px}
+.calc-lines b{font-weight:400}
+.calc-warn{font-size:13px;color:#f0d9b5;margin-bottom:14px}
+.calc-hint{font-size:13px;color:rgba(255,255,255,.7);margin-bottom:18px}
+.calc-res .btn{background:#fff;color:var(--ink);border-color:#fff}
+.calc-res .btn:hover{background:transparent;color:#fff}
+[hidden]{display:none!important}
+@media (max-width:900px){.calc{grid-template-columns:1fr}.calc-res{position:static}}
+@media (max-width:560px){.calc-row{grid-template-columns:1fr 1fr}.calc-tab{font-size:11px;letter-spacing:.06em;padding:12px 4px}.calc-box{padding:20px}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+{{site_header}}
+
+<main id="main">
+  <section class="section">
+    <div class="wrap">
+      <p class="crumbs"><a href="/{{lang}}/">{{legal.back}}</a><span>/</span>{{calc.title}}</p>
+      <div class="head">
+        <p class="eyebrow">{{calc.eyebrow}}</p>
+        <h1>{{!calc.h1}}</h1>
+        <p class="sub">{{calc.sub}}</p>
+      </div>
+
+      <div class="calc" id="calc"
+           data-u-m2="{{calc.u_m2}}" data-u-m="{{calc.u_m}}" data-u-pcs="{{calc.u_pcs}}"
+           data-l-len="{{calc.len}}" data-l-wall="{{calc.len_wall}}"
+           data-n-wall="{{calc.n_panels}}" data-n-floor="{{calc.n_boards}}" data-n-trim="{{calc.n_pieces}}">
+        <div>
+          <div class="calc-tabs" role="tablist">
+            <button class="calc-tab on" type="button" data-tab="wall">{{calc.tab_wall}}</button>
+            <button class="calc-tab" type="button" data-tab="floor">{{calc.tab_floor}}</button>
+            <button class="calc-tab" type="button" data-tab="trim">{{calc.tab_trim}}</button>
+          </div>
+
+          <div class="calc-box">
+            <h3>{{calc.room}}</h3>
+            <div class="calc-seg" data-only="wall trim">
+              <button type="button" class="on" data-mode="room">{{calc.mode_room}}</button>
+              <button type="button" data-mode="one">{{calc.mode_wall}}</button>
+            </div>
+            <div class="calc-row">
+              <label class="calc-f"><span data-lbl-len>{{calc.len}}</span><input id="cL" inputmode="decimal" value="5"></label>
+              <label class="calc-f" data-room-only><span>{{calc.wid}}</span><input id="cW" inputmode="decimal" value="4"></label>
+              <label class="calc-f" data-only="wall"><span>{{calc.hgt}}</span><input id="cH" inputmode="decimal" value="2.7"></label>
+            </div>
+            <div class="calc-row two" data-only="wall trim">
+              <label class="calc-f"><span>{{calc.doors}}</span><input id="cD" inputmode="numeric" value="1"></label>
+              <label class="calc-f" data-only="wall"><span>{{calc.windows}}</span><input id="cO" inputmode="numeric" value="1"></label>
+            </div>
+            <p class="calc-note" data-only="wall trim">{{calc.open_note}}</p>
+
+            <h3>{{calc.product}}</h3>
+            <label class="calc-f wide" data-only="wall"><span>{{calc.product}}</span>
+              <select id="pWall">
+                <option value="0.69|2.8|10">{{calc.p_delux}}</option>
+                <option value="1.22|2.9|10">{{calc.p_bambuk}}</option>
+              </select></label>
+            <label class="calc-f wide" data-only="floor"><span>{{calc.product}}</span>
+              <select id="pFloor">
+                <option value="0.199|1.228|7">{{calc.p_af_straight}}</option>
+                <option value="0.1|0.6|10">{{calc.p_af_herr}}</option>
+              </select></label>
+            <div class="calc-row two" data-only="trim">
+              <label class="calc-f"><span>{{calc.kind}}</span>
+                <select id="tKind">
+                  <option value="plinth">{{calc.k_plinth}}</option>
+                  <option value="cornice">{{calc.k_cornice}}</option>
+                  <option value="molding">{{calc.k_molding}}</option>
+                </select></label>
+              <label class="calc-f"><span>{{calc.piece}}</span>
+                <select id="tPiece">
+                  <option value="2">{{calc.pc_prime}}</option>
+                  <option value="2.2">{{calc.pc_ideal}}</option>
+                  <option value="2.4">{{calc.pc_trim}}</option>
+                  <option value="custom">{{calc.pc_custom}}</option>
+                </select></label>
+            </div>
+            <label class="calc-f wide" data-only="trim" id="tCustomWrap" hidden><span>{{calc.custom}}</span><input id="tCustom" inputmode="decimal" value="3"></label>
+            <label class="calc-f"><span>{{calc.reserve}}</span>
+              <select id="cR">
+                <option value="5">5%</option><option value="7">7%</option>
+                <option value="10" selected>10%</option><option value="15">15%</option>
+              </select></label>
+          </div>
+        </div>
+
+        <aside class="calc-res" aria-live="polite">
+          <p class="eyebrow">{{calc.r_need}}</p>
+          <p class="calc-big"><span id="rN">—</span><small id="rU"></small></p>
+          <div class="calc-lines">
+            <div><span>{{calc.r_base}}</span><b id="rBase">—</b></div>
+            <div><span>{{calc.r_withres}}</span><b id="rRes">—</b></div>
+            <div id="rCornRow"><span>{{calc.r_corners}}</span><b id="rCorn">—</b></div>
+          </div>
+          <p class="calc-warn" id="rWarn" hidden>{{calc.warn_tall}}</p>
+          <p class="calc-hint">{{calc.hint}}</p>
+          <a class="btn" href="/{{lang}}/#contacts">{{calc.send}}</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+{{site_footer}}
+
+<script src="/js/site.js" defer></script>
+<script>
+(function(){
+  var root=document.getElementById('calc'),tab='wall',mode='room',d=root.dataset;
+  var $=function(id){return document.getElementById(id)};
+  var num=function(id){var v=parseFloat(String($(id).value).replace(',','.'));return isFinite(v)&&v>0?v:0};
+  var fmt=function(v,dp){return v.toLocaleString(document.documentElement.lang==='en'?'en-US':'ru-RU',{maximumFractionDigits:dp,minimumFractionDigits:0})};
+  var defRes={wall:'10',floor:null,trim:'10'};
+  function show(){
+    root.querySelectorAll('.calc-tab').forEach(function(b){b.classList.toggle('on',b.dataset.tab===tab)});
+    root.querySelectorAll('[data-only]').forEach(function(el){el.hidden=el.dataset.only.split(' ').indexOf(tab)<0});
+    root.querySelectorAll('[data-mode]').forEach(function(b){b.classList.toggle('on',b.dataset.mode===mode)});
+    var one=tab!=='floor'&&mode==='one';
+    root.querySelectorAll('[data-room-only]').forEach(function(el){el.hidden=one});
+    root.querySelector('[data-lbl-len]').textContent=one?d.lWall:d.lLen;
+    $('tCustomWrap').hidden=!(tab==='trim'&&$('tPiece').value==='custom');
+    calc();
+  }
+  function calc(){
+    var L=num('cL'),W=num('cW'),H=num('cH'),D=Math.round(num('cD')),O=Math.round(num('cO')),r=num('cR')/100;
+    var one=tab!=='floor'&&mode==='one',P=one?L:2*(L+W),n=0,base='—',res='—',unit='',corn=null,warn=false;
+    if(tab==='wall'){
+      var p=$('pWall').value.split('|').map(Number),w=p[0],len=p[1];
+      var S=Math.max(0,P*H-D*0.9*2.0-O*1.2*1.4),cover=w*Math.min(H,len);
+      n=cover?Math.ceil(S*(1+r)/cover):0;warn=H>len;
+      base=fmt(S,1)+' '+d.uM2;res=fmt(n*w*len,1)+' '+d.uM2;unit=d.nWall;
+    }else if(tab==='floor'){
+      var q=$('pFloor').value.split('|').map(Number),S2=L*W,ba=q[0]*q[1];
+      n=ba?Math.ceil(S2*(1+r)/ba):0;
+      base=fmt(S2,1)+' '+d.uM2;res=fmt(S2*(1+r),1)+' '+d.uM2;unit=d.nFloor;
+    }else{
+      var kind=$('tKind').value,pc=$('tPiece').value==='custom'?num('tCustom'):Number($('tPiece').value);
+      var M=Math.max(0,P-(kind==='plinth'?D*0.9:0));
+      n=pc?Math.ceil(M*(1+r)/pc):0;
+      base=fmt(M,1)+' '+d.uM;res=fmt(M*(1+r),1)+' '+d.uM;unit=d.nTrim;corn=one?0:4;
+    }
+    $('rN').textContent=n?fmt(n,0):'—';$('rU').textContent=n?unit:'';
+    $('rBase').textContent=base;$('rRes').textContent=res;
+    $('rCornRow').hidden=corn===null;if(corn!==null)$('rCorn').textContent=corn+' '+d.uPcs;
+    $('rWarn').hidden=!warn;
+  }
+  root.addEventListener('click',function(e){
+    var t=e.target.closest('[data-tab]'),m=e.target.closest('[data-mode]');
+    if(t){tab=t.dataset.tab;var dr=tab==='floor'?$('pFloor').value.split('|')[2]:defRes[tab];$('cR').value=dr;show()}
+    if(m){mode=m.dataset.mode;show()}
+  });
+  root.addEventListener('input',calc);
+  root.addEventListener('change',function(e){
+    if(e.target.id==='pFloor'||e.target.id==='pWall')$('cR').value=e.target.value.split('|')[2];
+    if(e.target.id==='tPiece')show();else calc();
+  });
+  show();
+})();
+</script>
+</body>
+</html>
