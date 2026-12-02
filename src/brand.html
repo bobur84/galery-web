@@ -87,6 +87,7 @@
         <a class="btn btn-dark" href="/{{lang}}/#contacts">{{bk.req}}</a>
         <a class="btn btn-line" href="/{{lang}}/3d/">{{bk.view3d}}</a>
       </div>
+      <a class="bc-calc" id="m-calc" href="/{{lang}}/kalkulyator/" hidden>{{calc.ask}} <i aria-hidden="true">→</i></a>
       <p class="bk-note">{{bk.note}}</p>
     </div>
   </div>
@@ -163,6 +164,8 @@ G.addEventListener('click',function(e){
   if(it.stock) rows.push([L.stock,it.stock==='1'?L.in:L.out]);
   TB.innerHTML=rows
     .map(function(r){return '<tr><th>'+esc(r[0])+'</th><td>'+esc(r[1])+'</td></tr>'}).join('');
+  var mc=document.getElementById('m-calc'),kk={plinth:'plinth',cornice:'cornice',moulding:'molding'}[it.cat];
+  mc.hidden=!kk; if(kk) mc.href=mc.pathname+'?t=trim&k='+kk+'&l='+(parseFloat(it.len)/1000||2.4)+'&b=TRIMLINE';
   modal.classList.add('open'); document.getElementById('m-x').focus();
 });
 function closeM(){modal.classList.remove('open'); if(last) last.focus();}

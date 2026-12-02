@@ -279,7 +279,7 @@ PLACEHOLDER = re.compile(r"\{\{(!?)([a-z][\w.]*)\}\}")
 GENERATED = {"lang", "canonical", "alternates", "lang_switch", "legal_body",
              "page.title", "page.desc", "page.h1",
              "dir.n", "dir.cls", "dir.t", "dir.d", "dir.tags", "dir.brand_list",
-             "dir.others_list", "dir.extra", "dir.gallery", "dir.photo",
+             "dir.others_list", "dir.extra", "dir.calc", "dir.gallery", "dir.photo",
              "site_header", "site_footer", "dir_strip", "foot_dirs", "dir_tiles", "products",
              "bk_items", "showcase", "search_feeds",
              "cb.name", "cb.crumb", "cb.eye", "cb.lead", "cb.note", "cb.search", "cb.stats", "cb.json"}
@@ -481,6 +481,11 @@ def direction_words(i, lang, words):
 
     words["dir.others_list"] = dir_tiles(lang, skip=i)
 
+    # Калькулятор материалов: заметная строка под плашками брендов (панели, ламинат, плинтусы)
+    tab = {"paneli": "wall", "laminat": "floor", "plintusy": "trim"}.get(d["slug"])
+    words["dir.calc"] = ('<a class="dp-calc" href="%s?t=%s"><b aria-hidden="true">±</b>{{calc.promo}} <i aria-hidden="true">→</i></a>'
+                         % (path(lang, "kalkulyator"), tab)) if tab else ""
+
     # Плинтусы и молдинги: ссылка на 3D-каталог TRIMLINE
     # Плинтусы и молдинги: лента товаров TRIMLINE и ссылка на 3D-каталог
     words["dir.extra"] = ""
@@ -512,7 +517,7 @@ def catalog_words(c, lang, words):
         stats.append('<div><b%s>%s</b><span>{{%s}}</span></div>' % (attr, value, label))
     words["cb.stats"] = "".join(stats)
     feed = c["feed"].replace("{lang}", lang) if "feed" in c else "/%s/catalog.json" % slug
-    data = {"feed": feed,
+    data = {"feed": feed, "slug": slug, "calc": path(lang, "kalkulyator"),
             "labels": {k: words[v] for k, v in CATALOG_LABELS.items()},
             "terms": {} if lang == "ru" else {ru: t[lang] for ru, t in TERMS.items() if t.get(lang)}}
     # </script> внутри данных закрыл бы тег раньше времени

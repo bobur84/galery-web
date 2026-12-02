@@ -298,7 +298,7 @@
   "bc.col5": "ta rang",
   "dir.open": "Katalogni ochish",
   "calc.title": "Materiallar kalkulyatori",
-  "calc.eyebrow": "Kalkulyator · test",
+  "calc.eyebrow": "Materiallar kalkulyatori",
   "calc.h1": "Qancha <em>material</em> kerak",
   "calc.sub": "Xona o‘lchamlarini kiriting — panel, laminat yoki plintus sonini kesishga zaxira bilan hisoblaymiz. Hisob taxminiy, aniq miqdorni menejer aniqlaydi.",
   "calc.mode_room": "Butun xona",
@@ -364,5 +364,8 @@
   "calc.zone": "Zona eni, m",
   "calc.d_note": "Reyka panel rangida: DELUX 2800 × 144 × 8 mm, BAMBOO PANELS 2900 × 145 × 8 mm.",
   "calc.n_rails": "reyka",
-  "calc.m_rail": "reyka"
+  "calc.m_rail": "reyka",
+  "calc.ask": "Qancha kerak? O‘zingiz hisoblang",
+  "calc.promo": "Qancha olishni bilmaysizmi? Bir daqiqada hisoblang",
+  "calc.r_none": "Zaxirasiz"
 }

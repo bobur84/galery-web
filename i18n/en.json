@@ -298,7 +298,7 @@
   "bc.col5": "colours",
   "dir.open": "Open catalogue",
   "calc.title": "Materials calculator",
-  "calc.eyebrow": "Calculator · test",
+  "calc.eyebrow": "Materials calculator",
   "calc.h1": "How much <em>material</em> you need",
   "calc.sub": "Enter the room size and we will count panels, laminate or mouldings with a cutting allowance. This is an estimate; a manager will confirm the exact quantity.",
   "calc.mode_room": "Whole room",
@@ -364,5 +364,8 @@
   "calc.zone": "Zone width, m",
   "calc.d_note": "Slats match the panel colour: DELUX 2800 × 144 × 8 mm, BAMBOO PANELS 2900 × 145 × 8 mm.",
   "calc.n_rails": "slats",
-  "calc.m_rail": "slat"
+  "calc.m_rail": "slat",
+  "calc.ask": "How much do you need? Calculate it yourself",
+  "calc.promo": "Not sure how much to buy? Calculate in a minute",
+  "calc.r_none": "No allowance"
 }

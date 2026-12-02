@@ -142,7 +142,19 @@
         }).join('') + '</tbody></table>' + (withPh ? '<p class="bk-note">' + esc(L.tap_row) + '</p>' : '');
     } else vb.innerHTML = '';
     var u = $('m-url'); u.hidden = !it.url; if (it.url) u.href = it.url;
+    var cq = calcQuery(it), mc = $('m-calc');
+    if (mc) { mc.hidden = !cq; if (cq) mc.href = CFG.calc + '?' + cq; }
     modal.classList.add('open'); document.body.style.overflow = 'hidden'; $('m-x').focus();
+  }
+  /* «Сколько нужно? Рассчитать самостоятельно» — калькулятор сразу с этим материалом */
+  function calcQuery(it){
+    var sp = {}; (it.specs || []).forEach(function(r){ sp[r[0]] = r[1]; });
+    var s = CFG.slug;
+    if (s === 'delux' || s === 'bambuk') return 't=wall&m=' + s;
+    if (s === 'artfloor') return 't=floor&m=' + (/^600/.test(String(sp.size || '')) ? 'herr' : 'straight');
+    if (s === 'ideal') return /Плинтус|Plintus|Skirting/i.test(it.cat) ? 't=trim&k=plinth&l=2.2&b=IDEAL' : '';
+    if (s === 'primedecor') return 't=trim&k=' + (/Молдинг/i.test(it.cat) ? 'molding' : 'cornice') + '&l=2&b=PRIME%20DECOR';
+    return '';
   }
   /* варианты товара с фото (цвета дверей, глухая/остеклённая): кружки или кнопки, клик меняет фото */
   function opts(it){
