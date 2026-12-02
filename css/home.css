@@ -678,7 +678,6 @@ a.c-val:hover{text-decoration:underline;text-underline-offset:4px}
 .dhb-list .brand-card small i{font-style:normal}
 .dhb-list a.brand-card:hover{transform:translateY(-4px);box-shadow:0 26px 48px -20px rgba(0,0,0,.55)}
 .dhb-list a.brand-card:hover small{color:var(--ink);border-color:var(--ink)}
-.dp-sub{margin-top:16px;font-size:13px;color:var(--muted)}
 @media (max-width:760px){
   .dhero{min-height:420px;padding-bottom:60px}
   .dplates{margin-top:-96px}
