@@ -1,0 +1,347 @@
+<!doctype html>
+<!-- Калькулятор материалов — тестовая страница: не в меню и не в sitemap. -->
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{page.title}}</title>
+<meta name="description" content="{{page.desc}}">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="{{canonical}}">
+{{alternates}}
+<link rel="stylesheet" href="/css/home.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/img/icon/favicon-96.png">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<style>
+.cx{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:start}
+.cx-step{margin-bottom:44px}
+.cx-st{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.cx-st i{font-style:normal;font-family:var(--serif);font-size:15px;width:34px;height:34px;border:1px solid var(--ink);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.cx-st h2{font-size:clamp(22px,2vw,28px)}
+.cx-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cx-cards.cx-four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cx-cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cx-card{position:relative;display:block;text-align:left;font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);padding:0;cursor:pointer;overflow:hidden;transition:border-color .2s,box-shadow .2s,transform .2s}
+.cx-card:hover{transform:translateY(-2px);box-shadow:0 14px 30px -20px rgba(0,0,0,.4)}
+.cx-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--soft)}
+.cx-card span{display:block;padding:12px 14px 2px;font-family:var(--serif);font-size:18px}
+.cx-card small{display:block;padding:0 14px 14px;font-size:12.5px;color:var(--muted)}
+.cx-card.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.cx-card.on::after{content:"✓";position:absolute;top:10px;right:10px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:14px;display:flex;align-items:center;justify-content:center}
+.cx-seg{display:inline-flex;border:1px solid var(--line);background:#fff;margin-bottom:20px}
+.cx-seg button{font:inherit;font-size:13px;letter-spacing:.06em;padding:9px 16px;border:0;background:none;color:var(--muted);cursor:pointer}
+.cx-seg button.on{background:var(--ink);color:#fff}
+.cx-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cx-num{background:#fff;border:1px solid var(--line);padding:12px 14px}
+.cx-num label{display:block;font-size:12.5px;color:var(--muted);margin-bottom:6px}
+.cx-num div{display:flex;align-items:center;gap:6px}
+.cx-num input{flex:1;min-width:0;font-family:var(--serif);font-size:24px;color:var(--ink);border:0;background:none;padding:0;text-align:center;width:100%}
+.cx-num input:focus{outline:none}
+.cx-num button{flex:0 0 auto;width:32px;height:32px;border:1px solid var(--line);background:var(--bg);font-size:18px;line-height:1;cursor:pointer;color:var(--ink)}
+.cx-num button:hover{border-color:var(--ink)}
+.cx-note{font-size:12.5px;color:var(--muted);margin-top:12px}
+.cx-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px}
+.cx-chips em{font-size:12.5px;color:var(--muted);margin-right:4px}
+.cx-chip{font:inherit;font-size:13px;padding:8px 14px;border:1px solid var(--line);background:#fff;color:var(--text);cursor:pointer}
+.cx-chip.on{border-color:var(--ink);background:var(--ink);color:#fff}
+.cx-cards.two .cx-card img{aspect-ratio:16/10}
+.cx-card svg{display:block;width:100%;height:auto;aspect-ratio:4/3}
+.cx-res{position:sticky;top:100px}
+.cx-plan{background:#fff;border:1px solid var(--line);border-bottom:0;padding:10px}
+.cx-plan svg{display:block;width:100%;height:auto}
+.cx-out{background:var(--ink);color:#fff;padding:28px 28px 24px}
+.cx-out .eyebrow{color:rgba(255,255,255,.6);margin-bottom:6px}
+.cx-big{font-family:var(--serif);font-size:clamp(56px,6vw,84px);line-height:1}
+.cx-big small{font-family:var(--sans);font-size:17px;letter-spacing:.04em;margin-left:10px;color:rgba(255,255,255,.8)}
+.cx-what{margin-top:8px;font-size:15px;color:rgba(255,255,255,.85);min-height:1.4em}
+.cx-lines{margin:18px 0 16px;border-top:1px solid rgba(255,255,255,.18)}
+.cx-lines div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:14px}
+.cx-lines b{font-weight:400;white-space:nowrap}
+.cx-plus{font-family:var(--serif);font-size:26px;line-height:1.2;margin-top:10px}.cx-plus small{font-family:var(--sans);font-size:14px;color:rgba(255,255,255,.75);margin-left:6px}
+.cx-warn{font-size:13px;color:#f0d9b5;margin-bottom:12px}
+.cx-hint{font-size:12.5px;color:rgba(255,255,255,.65);margin-bottom:18px}
+.cx-btns{display:flex;flex-wrap:wrap;gap:10px}
+.cx-out .btn{background:#fff;color:var(--ink);border-color:#fff}
+.cx-out .btn:hover{background:transparent;color:#fff}
+.cx-out .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.cx-out .btn.ghost:hover{border-color:#fff}
+[hidden]{display:none!important}
+.cx-bar{display:none}
+@media (max-width:980px){.cx-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:var(--ink);color:#fff;font:inherit;border:0;text-align:left;transition:transform .25s}
+.cx-bar b{font-family:var(--serif);font-size:30px;font-weight:400;line-height:1}.cx-bar small{font-size:14px;margin-left:6px;color:rgba(255,255,255,.8)}.cx-bar i{font-style:normal;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.cx-bar.off{transform:translateY(110%)}}
+@media (max-width:980px){.cx{grid-template-columns:1fr}.cx-res{position:static}}
+@media (max-width:600px){.cx-cards{gap:8px}.cx-cards.cx-four{grid-template-columns:1fr 1fr}.cx-card span{font-size:15px;padding:10px 10px 2px}.cx-card small{padding:0 10px 10px;font-size:11.5px}.cx-card.on::after{width:20px;height:20px;font-size:11px;top:6px;right:6px}.cx-nums{grid-template-columns:1fr 1fr}.cx-out{padding:22px}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+{{site_header}}
+
+<main id="main">
+  <section class="section">
+    <div class="wrap">
+      <p class="crumbs"><a href="/{{lang}}/">{{legal.back}}</a><span>/</span>{{calc.title}}</p>
+      <div class="head">
+        <p class="eyebrow">{{calc.eyebrow}}</p>
+        <h1>{{!calc.h1}}</h1>
+        <p class="sub">{{calc.sub}}</p>
+      </div>
+
+      <div class="cx" id="calc"
+           data-u-m2="{{calc.u_m2}}" data-u-m="{{calc.u_m}}" data-u-pcs="{{calc.u_pcs}}"
+           data-l-len="{{calc.len}}" data-l-wall="{{calc.len_wall}}"
+           data-n-wall="{{calc.n_panels}}" data-n-floor="{{calc.n_boards}}" data-n-trim="{{calc.n_pieces}}"
+           data-a-wall="{{calc.area_wall}}" data-a-floor="{{calc.area_floor}}" data-a-trim="{{calc.len_trim}}"
+           data-copied="{{calc.copied}}" data-n-rails="{{calc.n_rails}}" data-m-rail="{{calc.m_rail}}">
+        <div>
+          <!-- 1. что отделываем -->
+          <div class="cx-step">
+            <div class="cx-st"><i>1</i><h2>{{calc.s1}}</h2></div>
+            <div class="cx-cards">
+              <button type="button" class="cx-card on" data-tab="wall"><img src="/img/delux/room/012-2.jpg" alt="" loading="lazy"><span>{{calc.w_wall}}</span><small>{{calc.w_wall_d}}</small></button>
+              <button type="button" class="cx-card" data-tab="floor"><img src="/img/artfloor/room/h1101.jpg" alt="" loading="lazy"><span>{{calc.w_floor}}</span><small>{{calc.w_floor_d}}</small></button>
+              <button type="button" class="cx-card" data-tab="trim"><img src="/img/photos/foto-10-plinth@640.jpg" alt="" loading="lazy"><span>{{calc.w_trim}}</span><small>{{calc.w_trim_d}}</small></button>
+            </div>
+          </div>
+
+          <!-- 2. размеры -->
+          <div class="cx-step">
+            <div class="cx-st"><i>2</i><h2>{{calc.s2}}</h2></div>
+            <div class="cx-seg" data-only="wall trim">
+              <button type="button" class="on" data-mode="room">{{calc.mode_room}}</button>
+              <button type="button" data-mode="one">{{calc.mode_wall}}</button>
+            </div>
+            <div class="cx-nums">
+              <div class="cx-num"><label for="cL" data-lbl-len>{{calc.len}}</label><div><button type="button" data-step="cL|-0.1" aria-label="−">−</button><input id="cL" inputmode="decimal" value="5"><button type="button" data-step="cL|0.1" aria-label="+">+</button></div></div>
+              <div class="cx-num" data-room-only><label for="cW">{{calc.wid}}</label><div><button type="button" data-step="cW|-0.1" aria-label="−">−</button><input id="cW" inputmode="decimal" value="4"><button type="button" data-step="cW|0.1" aria-label="+">+</button></div></div>
+              <div class="cx-num" data-only="wall"><label for="cH">{{calc.hgt}}</label><div><button type="button" data-step="cH|-0.1" aria-label="−">−</button><input id="cH" inputmode="decimal" value="2.7"><button type="button" data-step="cH|0.1" aria-label="+">+</button></div></div>
+              <div class="cx-num" data-only="wall trim"><label for="cD">{{calc.doors}}</label><div><button type="button" data-step="cD|-1" aria-label="−">−</button><input id="cD" inputmode="numeric" value="1"><button type="button" data-step="cD|1" aria-label="+">+</button></div></div>
+              <div class="cx-num" data-only="wall"><label for="cO">{{calc.windows}}</label><div><button type="button" data-step="cO|-1" aria-label="−">−</button><input id="cO" inputmode="numeric" value="1"><button type="button" data-step="cO|1" aria-label="+">+</button></div></div>
+            </div>
+            <p class="cx-note" data-only="wall trim">{{calc.open_note}}</p>
+          </div>
+
+          <!-- 3. материал -->
+          <div class="cx-step">
+            <div class="cx-st"><i>3</i><h2>{{calc.s3}}</h2></div>
+            <div class="cx-cards two" data-only="wall">
+              <button type="button" class="cx-card on" data-mat="wall|0.69|2.8|10|DELUX"><img src="/img/delux/room/002.jpg" alt="" loading="lazy"><span>DELUX</span><small>{{calc.m_panel}} 2800 × 690 {{calc.u_mm}}</small></button>
+              <button type="button" class="cx-card" data-mat="wall|1.22|2.9|10|BAMBOO PANELS"><img src="/img/bambuk/room/104.jpg" alt="" loading="lazy"><span>BAMBOO PANELS</span><small>{{calc.m_sheet}} 2900 × 1220 {{calc.u_mm}}</small></button>
+            </div>
+            <div class="cx-cards two" data-only="floor">
+              <button type="button" class="cx-card on" data-mat="floor|0.199|1.228|7|ART FLOOR"><img src="/img/photos/foto-17-floor@640.jpg" alt="" loading="lazy" style="object-position:50% 85%"><span>{{calc.m_straight}}</span><small>ART FLOOR · 1228 × 199 {{calc.u_mm}}</small></button>
+              <button type="button" class="cx-card" data-mat="floor|0.1|0.6|10|ART FLOOR"><img src="/img/artfloor/room/h1102.jpg" alt="" loading="lazy" style="object-position:50% 80%"><span>{{calc.m_herr}}</span><small>ART FLOOR · 600 × 100 {{calc.u_mm}}</small></button>
+            </div>
+            <div data-only="trim">
+              <div class="cx-cards">
+                <button type="button" class="cx-card on" data-kind="plinth"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#f3ece4"/><rect y="72" width="120" height="18" fill="#e2d7ca"/><rect y="63" width="120" height="9" fill="#0c0c0d"/></svg><span>{{calc.k_plinth}}</span><small>{{calc.k_plinth_d}}</small></button>
+                <button type="button" class="cx-card" data-kind="cornice"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#f3ece4"/><rect width="120" height="14" fill="#fff"/><path d="M0 14h120v7c-22 0-30 5-36 11H0z" fill="#0c0c0d"/></svg><span>{{calc.k_cornice}}</span><small>{{calc.k_cornice_d}}</small></button>
+                <button type="button" class="cx-card" data-kind="molding"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#f3ece4"/><rect y="42" width="120" height="5" fill="#0c0c0d"/><rect y="72" width="120" height="18" fill="#e2d7ca"/></svg><span>{{calc.k_molding}}</span><small>{{calc.k_molding_d}}</small></button>
+              </div>
+              <div class="cx-chips">
+                <em>{{calc.piece}}:</em>
+                <button type="button" class="cx-chip on" data-piece="2" data-brand="PRIME DECOR">PRIME DECOR · 2 {{calc.u_m}}</button>
+                <button type="button" class="cx-chip" data-piece="2.2" data-brand="IDEAL">IDEAL · 2,2 {{calc.u_m}}</button>
+                <button type="button" class="cx-chip" data-piece="2.4" data-brand="TRIMLINE">TRIMLINE · 2,4 {{calc.u_m}}</button>
+                <button type="button" class="cx-chip" data-piece="custom" data-brand="">{{calc.pc_custom}}</button>
+              </div>
+              <div class="cx-nums" id="tCustomWrap" hidden style="margin-top:14px"><div class="cx-num"><label for="tCustom">{{calc.custom}}</label><div><button type="button" data-step="tCustom|-0.1" aria-label="−">−</button><input id="tCustom" inputmode="decimal" value="3"><button type="button" data-step="tCustom|0.1" aria-label="+">+</button></div></div></div>
+            </div>
+            <div class="cx-chips">
+              <em>{{calc.reserve}}:</em>
+              <button type="button" class="cx-chip" data-r="5">5%</button><button type="button" class="cx-chip" data-r="7">7%</button><button type="button" class="cx-chip on" data-r="10">10%</button><button type="button" class="cx-chip" data-r="15">15%</button>
+            </div>
+          </div>
+
+          <!-- 4. декоративные рейки (только для стен) -->
+          <div class="cx-step" data-only="wall">
+            <div class="cx-st"><i>4</i><h2>{{calc.s4}}</h2></div>
+            <div class="cx-cards cx-four">
+              <button type="button" class="cx-card on" data-dec="0"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#efe3d3"/><line x1="24" y1="0" x2="24" y2="90" stroke="#c9ad86" stroke-width="1"/><line x1="48" y1="0" x2="48" y2="90" stroke="#c9ad86" stroke-width="1"/><line x1="72" y1="0" x2="72" y2="90" stroke="#c9ad86" stroke-width="1"/><line x1="96" y1="0" x2="96" y2="90" stroke="#c9ad86" stroke-width="1"/></svg><span>{{calc.d_none}}</span><small>{{calc.d_none_d}}</small></button>
+              <button type="button" class="cx-card" data-dec="1"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#efe3d3"/><rect x="22" y="0" width="7" height="90" fill="#a8875e"/><rect x="51" y="0" width="7" height="90" fill="#a8875e"/><rect x="80" y="0" width="7" height="90" fill="#a8875e"/><rect x="109" y="0" width="7" height="90" fill="#a8875e"/></svg><span>{{calc.d_each}}</span><small>{{calc.d_each_d}}</small></button>
+              <button type="button" class="cx-card" data-dec="2"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#efe3d3"/><line x1="24" y1="0" x2="24" y2="90" stroke="#c9ad86" stroke-width="1"/><line x1="79" y1="0" x2="79" y2="90" stroke="#c9ad86" stroke-width="1"/><rect x="48" y="0" width="7" height="90" fill="#a8875e"/><rect x="103" y="0" width="7" height="90" fill="#a8875e"/></svg><span>{{calc.d_two}}</span><small>{{calc.d_two_d}}</small></button>
+              <button type="button" class="cx-card" data-dec="zone"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#efe3d3"/><line x1="24" y1="0" x2="24" y2="90" stroke="#c9ad86" stroke-width="1"/><line x1="48" y1="0" x2="48" y2="90" stroke="#c9ad86" stroke-width="1"/><rect x="66" y="0" width="54" height="90" fill="#b89a72"/><line x1="72" y1="0" x2="72" y2="90" stroke="#8d6f4a" stroke-width="1.6"/><line x1="78" y1="0" x2="78" y2="90" stroke="#8d6f4a" stroke-width="1.6"/><line x1="84" y1="0" x2="84" y2="90" stroke="#8d6f4a" stroke-width="1.6"/><line x1="90" y1="0" x2="90" y2="90" stroke="#8d6f4a" stroke-width="1.6"/><line x1="96" y1="0" x2="96" y2="90" stroke="#8d6f4a" stroke-width="1.6"/><line x1="102" y1="0" x2="102" y2="90" stroke="#8d6f4a" stroke-width="1.6"/><line x1="108" y1="0" x2="108" y2="90" stroke="#8d6f4a" stroke-width="1.6"/><line x1="114" y1="0" x2="114" y2="90" stroke="#8d6f4a" stroke-width="1.6"/></svg><span>{{calc.d_zone}}</span><small>{{calc.d_zone_d}}</small></button>
+            </div>
+            <div class="cx-nums" id="zWrap" hidden style="margin-top:14px"><div class="cx-num"><label for="cZ">{{calc.zone}}</label><div><button type="button" data-step="cZ|-0.1" aria-label="−">−</button><input id="cZ" inputmode="decimal" value="1.5"><button type="button" data-step="cZ|0.1" aria-label="+">+</button></div></div></div>
+            <p class="cx-note">{{calc.d_note}}</p>
+          </div>
+        </div>
+
+        <!-- справа: схема комнаты + итог -->
+        <aside class="cx-res" aria-live="polite">
+          <div class="cx-plan"><svg id="plan" viewBox="0 0 400 260" role="img" aria-label="{{calc.plan}}"></svg></div>
+          <div class="cx-out">
+            <p class="eyebrow">{{calc.r_need}}</p>
+            <p class="cx-big"><span id="rN">—</span><small id="rU"></small></p>
+            <p class="cx-what" id="rWhat"></p>
+            <p class="cx-plus" id="rPlus" hidden>+ <span id="rRails"></span><small id="rRailsU"></small></p>
+            <div class="cx-lines">
+              <div><span id="rBaseL"></span><b id="rBase">—</b></div>
+              <div><span>{{calc.r_withres}} <span id="rPct"></span></span><b id="rRes">—</b></div>
+              <div id="rCornRow"><span>{{calc.r_corners}}</span><b id="rCorn">—</b></div>
+            </div>
+            <p class="cx-warn" id="rWarn" hidden>{{calc.warn_tall}}</p>
+            <p class="cx-hint">{{calc.hint}}</p>
+            <div class="cx-btns">
+              <a class="btn btn-sm" href="/{{lang}}/#contacts">{{calc.send}}</a>
+              <button type="button" class="btn btn-sm ghost" id="rCopy">{{calc.copy}}</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <button type="button" class="cx-bar" id="cxBar"><span><b id="bN">—</b><small id="bU"></small></span><i>{{calc.r_need}} ↓</i></button>
+    </div>
+  </section>
+</main>
+
+{{site_footer}}
+
+<script src="/js/site.js" defer></script>
+<script>
+(function(){
+  var root=document.getElementById('calc'),d=root.dataset,tab='wall',mode='room',kind='plinth',piece='2',brand='PRIME DECOR',R=10,dec='0';
+  var RAIL={'DELUX':[0.144,2.8],'BAMBOO PANELS':[0.145,2.9]};
+  var mat={wall:[0.69,2.8,'DELUX'],floor:[0.199,1.228,'ART FLOOR']};
+  var $=function(id){return document.getElementById(id)};
+  var num=function(id){var v=parseFloat(String($(id).value).replace(',','.'));return isFinite(v)&&v>0?v:0};
+  var loc=document.documentElement.lang==='en'?'en-US':'ru-RU';
+  var fmt=function(v,dp){return v.toLocaleString(loc,{maximumFractionDigits:dp})};
+  var summary='';
+
+  function sel(list,el){list.forEach(function(b){b.classList.toggle('on',b===el)})}
+  function setR(v){R=v;root.querySelectorAll('[data-r]').forEach(function(b){b.classList.toggle('on',+b.dataset.r===v)})}
+
+  function show(){
+    root.querySelectorAll('[data-tab]').forEach(function(b){b.classList.toggle('on',b.dataset.tab===tab)});
+    root.querySelectorAll('[data-only]').forEach(function(el){el.hidden=el.dataset.only.split(' ').indexOf(tab)<0});
+    root.querySelectorAll('[data-mode]').forEach(function(b){b.classList.toggle('on',b.dataset.mode===mode)});
+    var one=tab!=='floor'&&mode==='one';
+    root.querySelectorAll('[data-room-only]').forEach(function(el){el.hidden=one});
+    root.querySelector('[data-lbl-len]').textContent=one?d.lWall:d.lLen;
+    $('zWrap').hidden=!(tab==='wall'&&dec==='zone');
+    $('tCustomWrap').hidden=!(tab==='trim'&&piece==='custom');
+    calc();
+  }
+
+  function calc(){
+    var L=num('cL'),W=num('cW'),H=num('cH'),D=Math.round(num('cD')),O=Math.round(num('cO')),r=R/100;
+    var rails=0,one=tab!=='floor'&&mode==='one',P=one?L:2*(L+W),n=0,base=0,res='',unit='',corn=null,warn=false,name='',bu=d.uM2;
+    if(tab==='wall'){
+      var w=mat.wall[0],len=mat.wall[1];name=mat.wall[2];
+      base=Math.max(0,P*H-D*0.9*2.0-O*1.2*1.4);
+      var rl=RAIL[name],rw=rl[0],hh=Math.min(H,rl[1]),rows=Math.ceil(H/rl[1]),pArea=base;
+      rails=0;
+      if(dec==='1'||dec==='2'){var fr=rw/(+dec*w+rw);pArea=base*(1-fr);rails=Math.ceil(base*fr*(1+r)/(rw*hh))}
+      else if(dec==='zone'){var Z=Math.min(num('cZ'),P);rails=Math.ceil(Z/rw)*rows;pArea=Math.max(0,base-Z*H)}
+      var cover=w*Math.min(H,len);n=cover?Math.ceil(pArea*(1+r)/cover):0;warn=H>len;
+      res=fmt(base*(1+r),1)+' '+d.uM2;unit=d.nWall;
+    }else if(tab==='floor'){
+      var ba=mat.floor[0]*mat.floor[1];name=mat.floor[2];base=L*W;
+      n=ba?Math.ceil(base*(1+r)/ba):0;res=fmt(base*(1+r),1)+' '+d.uM2;unit=d.nFloor;
+    }else{
+      var pc=piece==='custom'?num('tCustom'):+piece;name=piece==='custom'?'':brand;bu=d.uM;
+      base=Math.max(0,P-(kind==='plinth'?D*0.9:0));
+      n=pc?Math.ceil(base*(1+r)/pc):0;res=fmt(base*(1+r),1)+' '+d.uM;unit=d.nTrim;corn=one?0:4;
+    }
+    var bl=tab==='wall'?d.aWall:tab==='floor'?d.aFloor:d.aTrim;
+    $('rN').textContent=n?fmt(n,0):'—';$('rU').textContent=n?unit:'';
+    $('rWhat').textContent=name;$('bN').textContent=$('rN').textContent;$('bU').textContent=(n?unit:'')+(name?' · '+name:'');
+    $('rBaseL').textContent=bl;$('rBase').textContent=fmt(base,1)+' '+bu;
+    $('rPct').textContent='('+R+'%)';$('rRes').textContent=res;
+    $('rCornRow').hidden=corn===null;if(corn!==null)$('rCorn').textContent=corn+' '+d.uPcs;
+    $('rWarn').hidden=!warn;
+    var showR=tab==='wall'&&rails>0;$('rPlus').hidden=!showR;
+    if(showR){$('rRails').textContent=fmt(rails,0);$('rRailsU').textContent=d.nRails+' · '+d.mRail+' '+Math.round(RAIL[name][1]*1000)+' × '+Math.round(RAIL[name][0]*1000)}
+    if(showR)$('bU').textContent+=' + '+fmt(rails,0)+' '+d.nRails;
+    var dims=one?fmt(L,2):fmt(L,2)+' × '+fmt(W,2);if(tab==='wall')dims+=' × '+fmt(H,2);
+    summary=(name?name+' — ':'')+(n?fmt(n,0)+' '+unit:'—')+(tab==='wall'&&rails?' + '+fmt(rails,0)+' '+d.nRails:'')+'; '+bl+' '+fmt(base,1)+' '+bu+'; +'+R+'%; '+dims+' '+d.uM;
+    draw(L,W,H,D,O,one);
+  }
+
+  /* изометрическая схема комнаты: подсвечено то, что считаем */
+  function draw(L,W,H,D,O,one){
+    var c=Math.cos(Math.PI/6),s=Math.sin(Math.PI/6);
+    L=Math.min(Math.max(L,0.5),30);W=one?0:Math.min(Math.max(W,0.5),30);
+    H=tab==='floor'?0.9:Math.min(Math.max(H,1),6);
+    var P=function(x,y,z){return [(x-y)*c,(x+y)*s-z]};
+    var pts=[P(0,0,0),P(L,0,0),P(L,W,0),P(0,W,0),P(0,0,H),P(L,0,H),P(0,W,H)];
+    var xs=pts.map(function(p){return p[0]}),ys=pts.map(function(p){return p[1]});
+    var x0=Math.min.apply(0,xs),x1=Math.max.apply(0,xs),y0=Math.min.apply(0,ys),y1=Math.max.apply(0,ys);
+    var k=Math.min(330/(x1-x0),190/(y1-y0)),ox=200-(x0+x1)/2*k,oy=128-(y0+y1)/2*k;
+    var X=function(a){var p=P(a[0],a[1],a[2]);return [ox+p[0]*k,oy+p[1]*k]};
+    var f=function(v){return v.toFixed(1)};
+    var poly=function(a,fill,st){return '<polygon points="'+a.map(function(p){var q=X(p);return f(q[0])+','+f(q[1])}).join(' ')+'" fill="'+fill+'" stroke="'+(st||'#cbbfb1')+'" stroke-width="1"/>'};
+    var line=function(a,b,st,w,dash){var p=X(a),q=X(b);return '<line x1="'+f(p[0])+'" y1="'+f(p[1])+'" x2="'+f(q[0])+'" y2="'+f(q[1])+'" stroke="'+st+'" stroke-width="'+w+'"'+(dash?' stroke-dasharray="'+dash+'"':'')+' stroke-linecap="round"/>'};
+    var lbl=function(a,t,an,dx,dy){var p=X(a);return '<text x="'+f(p[0]+dx)+'" y="'+f(p[1]+dy)+'" font-size="12.5" font-family="Helvetica,Arial,sans-serif" fill="#3f362f" text-anchor="'+an+'" paint-order="stroke" stroke="#fff" stroke-width="3">'+t+'</text>'};
+    var hiW=tab==='wall',hiF=tab==='floor',acc='#b08a5a',out='',i;
+    out+=poly([[0,0,0],[L,0,0],[L,W,0],[0,W,0]],hiF?'#e8d7c0':'#efe8df');
+    if(hiF){var bw=mat.floor[0]*(mat.floor[1]<1?3:1),nn=Math.min(60,Math.floor(W/bw));for(i=1;i<=nn;i++)out+=line([0,i*bw,0],[L,i*bw,0],'#cdb38f',0.8)}
+    out+=poly([[0,0,0],[L,0,0],[L,0,H],[0,0,H]],hiW?'#efe3d3':'#f7f2ec');
+    if(!one)out+=poly([[0,0,0],[0,W,0],[0,W,H],[0,0,H]],hiW?'#e9dbc8':'#f2ece4');
+    if(hiW){
+      var pw=mat.wall[0],rw2=RAIL[mat.wall[2]][0],zoneW=dec==='zone'?Math.min(num('cZ'),L):0;
+      /* стена A вдоль x, стена B вдоль y; рейка — тёмная полоса */
+      var strip=function(onA,a,b,fill){return onA?poly([[a,0,0],[b,0,0],[b,0,H],[a,0,H]],fill,'none'):poly([[0,a,0],[0,b,0],[0,b,H],[0,a,H]],fill,'none')};
+      var vl=function(onA,t,col,wd){return onA?line([t,0,0],[t,0,H],col,wd):line([0,t,0],[0,t,H],col,wd)};
+      [[true,L],[false,W]].forEach(function(wa){
+        var onA=wa[0],len2=wa[1],t=0,c2=0,lim=onA?L-zoneW:len2;if(!onA&&one)return;
+        while(t<lim&&c2<200){c2++;
+          if(dec==='1'||dec==='2'){t+=pw*(+dec);if(t>=lim)break;out+=strip(onA,t,Math.min(t+rw2,lim),'#a8875e');t+=rw2}
+          else{t+=pw;if(t>=lim)break;out+=vl(onA,t,'#c9ad86',0.8)}
+        }
+        if(onA&&zoneW>0){out+=strip(true,L-zoneW,L,'#b89a72');for(var zt=L-zoneW+rw2;zt<L&&c2<400;zt+=rw2,c2++)out+=vl(true,zt,'#8d6f4a',0.9)}
+      });
+      if(H>mat.wall[1]){out+=line([0,0,mat.wall[1]],[L,0,mat.wall[1]],acc,1.4,'4 3');if(!one)out+=line([0,0,mat.wall[1]],[0,W,mat.wall[1]],acc,1.4,'4 3')}
+    }
+    var doors=[];
+    if(tab!=='floor'){
+      var dh=Math.min(2,H*0.8);
+      for(i=0;i<Math.min(D,3);i++){var dx=0.4+i*1.3;if(dx+0.9<=L){doors.push([dx,dx+0.9]);out+=poly([[dx,0,0],[dx+0.9,0,0],[dx+0.9,0,dh],[dx,0,dh]],'#fff','#9d8f80')}}
+      if(tab==='wall'&&H>1.6){var wt=Math.min(2.3,H-0.2);
+        for(i=0;i<Math.min(O,3);i++){
+          if(!one){var wy=0.5+i*1.6;if(wy+1.2<=W)out+=poly([[0,wy,0.9],[0,wy+1.2,0.9],[0,wy+1.2,wt],[0,wy,wt]],'#dfe9ee','#9d8f80')}
+          else{var wx=L-1.6-i*1.6;if(wx>0.4+doors.length*1.3)out+=poly([[wx,0,0.9],[wx+1.2,0,0.9],[wx+1.2,0,wt],[wx,0,wt]],'#dfe9ee','#9d8f80')}
+        }}
+    }
+    if(tab==='trim'){
+      var z=kind==='plinth'?0.05:kind==='cornice'?H-0.05:H*0.38,tw=kind==='molding'?2.5:4.5,x=0;
+      if(kind==='plinth'){doors.forEach(function(cu){out+=line([x,0,z],[cu[0],0,z],'#0c0c0d',tw);x=cu[1]})}
+      out+=line([x,0,z],[L,0,z],'#0c0c0d',tw);
+      if(!one){out+=line([0,0,z],[0,W,z],'#0c0c0d',tw);out+=line([L,0,0],[L,W,0],'#0c0c0d',tw*0.5,'5 4');out+=line([0,W,0],[L,W,0],'#0c0c0d',tw*0.5,'5 4')}
+    }
+    out+=lbl([L/2,0,0],fmt(L,2)+' '+d.uM,'middle',14,22);
+    if(!one)out+=lbl([0,W/2,0],fmt(W,2)+' '+d.uM,'end',-12,20);
+    if(tab!=='floor')out+=lbl([L,0,H/2],fmt(H,2)+' '+d.uM,'start',8,4);
+    $('plan').innerHTML=out;
+  }
+
+  root.addEventListener('click',function(e){
+    var g=function(sel){return e.target.closest(sel)};
+    var t=g('[data-tab]'),m=g('[data-mode]'),ma=g('[data-mat]'),kd=g('[data-kind]'),pc=g('[data-piece]'),rr=g('[data-r]'),st=g('[data-step]');
+    if(t){tab=t.dataset.tab;setR(tab==='floor'?(mat.floor[1]<1?10:7):10);show()}
+    else if(m){mode=m.dataset.mode;show()}
+    else if(ma){var v=ma.dataset.mat.split('|');mat[v[0]]=[+v[1],+v[2],v[4]];setR(+v[3]);sel(root.querySelectorAll('[data-mat^="'+v[0]+'|"]'),ma);calc()}
+    else if(kd){kind=kd.dataset.kind;sel(root.querySelectorAll('[data-kind]'),kd);calc()}
+    else if(pc){piece=pc.dataset.piece;brand=pc.dataset.brand;sel(root.querySelectorAll('[data-piece]'),pc);show()}
+    else if(rr){setR(+rr.dataset.r);calc()}
+    else if(g('[data-dec]')){var dd=g('[data-dec]');dec=dd.dataset.dec;sel(root.querySelectorAll('[data-dec]'),dd);show()}
+    else if(st){var q=st.dataset.step.split('|'),inp=$(q[0]),step=+q[1],v2=Math.max(0,(parseFloat(String(inp.value).replace(',','.'))||0)+step);
+      inp.value=Math.abs(step)<1?Math.round(v2*10)/10:Math.round(v2);calc()}
+  });
+  root.addEventListener('input',calc);
+  $('rCopy').addEventListener('click',function(){
+    var b=this,t0=b.textContent;
+    try{navigator.clipboard.writeText(summary+' — galery.uz').then(function(){b.textContent=d.copied;setTimeout(function(){b.textContent=t0},1600)},function(){})}catch(e){}
+  });
+  var res=document.querySelector('.cx-res'),bar=$('cxBar');
+  bar.addEventListener('click',function(){res.scrollIntoView({behavior:'smooth',block:'start'})});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(en){bar.classList.toggle('off',en[0].isIntersecting)}).observe(res);
+  show();
+})();
+</script>
+</body>
+</html>
