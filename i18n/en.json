@@ -370,5 +370,6 @@
   "con.tg_note": "The fastest way to reach us",
   "tg.ask": "Ask on Telegram",
   "tg.hello": "Hello! I'm interested in",
-  "calc.tg": "Send on Telegram"
+  "calc.tg": "Send on Telegram",
+  "con.tg_val": "Message on Telegram"
 }
