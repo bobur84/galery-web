@@ -194,7 +194,6 @@
   "bc.err": "The catalogue could not be loaded. Refresh the page or give us a call.",
   "bc.search_type": "Search: type or size",
   "bc.search_model": "Search: model",
-  "bc.maker": "Manufacturer’s page",
   "bc.n_items": "{n} items",
   "bc.n_sizes": "{n} sizes",
   "bc.tap_row": "Click an item to see its photo.",
