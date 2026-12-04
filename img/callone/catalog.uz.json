@@ -487,36 +487,6 @@
    "q": "l1p16-a l1p16a callone газовый котел котёл qozon boiler 16"
   },
   {
-   "code": "L1P16-U",
-   "cat": "Gaz qozonlar",
-   "sub": "Gaz qozonlar",
-   "desc": "CALLONE L1P16-U devorga osiladigan gaz qozoni — 16 kVt, bir konturli. Mo‘ri komplektda.",
-   "specs": [
-    [
-     "model",
-     "L1P16-U"
-    ],
-    [
-     "group",
-     "Gaz qozonlar"
-    ],
-    [
-     "power",
-     "16",
-     "kw"
-    ],
-    [
-     "circuit",
-     "bir konturli"
-    ],
-    [
-     "flue",
-     "komplektda"
-    ]
-   ],
-   "q": "l1p16-u l1p16u callone газовый котел котёл qozon boiler 16"
-  },
-  {
    "code": "L1P18-A",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
@@ -579,66 +549,6 @@
     ]
    ],
    "q": "l1p24-a l1p24a callone газовый котел котёл qozon boiler 24"
-  },
-  {
-   "code": "L1P24-G",
-   "cat": "Gaz qozonlar",
-   "sub": "Gaz qozonlar",
-   "desc": "CALLONE L1P24-G devorga osiladigan gaz qozoni — 24 kVt, bir konturli. Mo‘ri komplektda.",
-   "specs": [
-    [
-     "model",
-     "L1P24-G"
-    ],
-    [
-     "group",
-     "Gaz qozonlar"
-    ],
-    [
-     "power",
-     "24",
-     "kw"
-    ],
-    [
-     "circuit",
-     "bir konturli"
-    ],
-    [
-     "flue",
-     "komplektda"
-    ]
-   ],
-   "q": "l1p24-g l1p24g callone газовый котел котёл qozon boiler 24"
-  },
-  {
-   "code": "L1P24-U",
-   "cat": "Gaz qozonlar",
-   "sub": "Gaz qozonlar",
-   "desc": "CALLONE L1P24-U devorga osiladigan gaz qozoni — 24 kVt, bir konturli. Mo‘ri komplektda.",
-   "specs": [
-    [
-     "model",
-     "L1P24-U"
-    ],
-    [
-     "group",
-     "Gaz qozonlar"
-    ],
-    [
-     "power",
-     "24",
-     "kw"
-    ],
-    [
-     "circuit",
-     "bir konturli"
-    ],
-    [
-     "flue",
-     "komplektda"
-    ]
-   ],
-   "q": "l1p24-u l1p24u callone газовый котел котёл qozon boiler 24"
   },
   {
    "code": "L1P40-G",

@@ -487,36 +487,6 @@
    "q": "l1p16-a l1p16a callone газовый котел котёл qozon boiler 16"
   },
   {
-   "code": "L1P16-U",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE L1P16-U wall-hung gas boiler — 16 kW, single-circuit. Flue included.",
-   "specs": [
-    [
-     "model",
-     "L1P16-U"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "16",
-     "kw"
-    ],
-    [
-     "circuit",
-     "single-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "l1p16-u l1p16u callone газовый котел котёл qozon boiler 16"
-  },
-  {
    "code": "L1P18-A",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
@@ -579,66 +549,6 @@
     ]
    ],
    "q": "l1p24-a l1p24a callone газовый котел котёл qozon boiler 24"
-  },
-  {
-   "code": "L1P24-G",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE L1P24-G wall-hung gas boiler — 24 kW, single-circuit. Flue included.",
-   "specs": [
-    [
-     "model",
-     "L1P24-G"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "24",
-     "kw"
-    ],
-    [
-     "circuit",
-     "single-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "l1p24-g l1p24g callone газовый котел котёл qozon boiler 24"
-  },
-  {
-   "code": "L1P24-U",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE L1P24-U wall-hung gas boiler — 24 kW, single-circuit. Flue included.",
-   "specs": [
-    [
-     "model",
-     "L1P24-U"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "24",
-     "kw"
-    ],
-    [
-     "circuit",
-     "single-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "l1p24-u l1p24u callone газовый котел котёл qozon boiler 24"
   },
   {
    "code": "L1P40-G",
