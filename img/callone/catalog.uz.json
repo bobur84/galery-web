@@ -95,6 +95,8 @@
    "code": "EB-6A",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-6A elektr qozoni — 6 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -702,96 +704,6 @@
     ]
    ],
    "q": "l1p45-g l1p45g callone газовый котел котёл qozon boiler 45"
-  },
-  {
-   "code": "L1P50-U",
-   "cat": "Gaz qozonlar",
-   "sub": "Gaz qozonlar",
-   "desc": "CALLONE L1P50-U devorga osiladigan gaz qozoni — 50 kVt, bir konturli. Mo‘ri komplektda.",
-   "specs": [
-    [
-     "model",
-     "L1P50-U"
-    ],
-    [
-     "group",
-     "Gaz qozonlar"
-    ],
-    [
-     "power",
-     "50",
-     "kw"
-    ],
-    [
-     "circuit",
-     "bir konturli"
-    ],
-    [
-     "flue",
-     "komplektda"
-    ]
-   ],
-   "q": "l1p50-u l1p50u callone газовый котел котёл qozon boiler 50"
-  },
-  {
-   "code": "LL1GQ65",
-   "cat": "Gaz qozonlar",
-   "sub": "Gaz qozonlar",
-   "desc": "CALLONE LL1GQ65 devorga osiladigan gaz qozoni — 65 kVt, ikki konturli, kondensatsion. Mo‘ri komplektda.",
-   "specs": [
-    [
-     "model",
-     "LL1GQ65"
-    ],
-    [
-     "group",
-     "Gaz qozonlar"
-    ],
-    [
-     "power",
-     "65",
-     "kw"
-    ],
-    [
-     "circuit",
-     "ikki konturli"
-    ],
-    [
-     "flue",
-     "komplektda"
-    ]
-   ],
-   "q": "ll1gq65 ll1gq65 callone газовый котел котёл qozon boiler 65"
-  },
-  {
-   "code": "LL1GQ65-C",
-   "cat": "Gaz qozonlar",
-   "sub": "Gaz qozonlar",
-   "desc": "CALLONE LL1GQ65-C devorga osiladigan gaz qozoni — 65 kVt, bir konturli. Mo‘ri komplektda.",
-   "specs": [
-    [
-     "model",
-     "LL1GQ65-C"
-    ],
-    [
-     "group",
-     "Gaz qozonlar"
-    ],
-    [
-     "power",
-     "65",
-     "kw"
-    ],
-    [
-     "circuit",
-     "bir konturli"
-    ],
-    [
-     "flue",
-     "komplektda"
-    ]
-   ],
-   "q": "ll1gq65-c ll1gq65c callone газовый котел котёл qozon boiler 65"
   },
   {
    "code": "FL-34N",

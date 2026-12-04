@@ -95,6 +95,8 @@
    "code": "EB-6A",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-6A electric boiler — 6 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -702,96 +704,6 @@
     ]
    ],
    "q": "l1p45-g l1p45g callone газовый котел котёл qozon boiler 45"
-  },
-  {
-   "code": "L1P50-U",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE L1P50-U wall-hung gas boiler — 50 kW, single-circuit. Flue included.",
-   "specs": [
-    [
-     "model",
-     "L1P50-U"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "50",
-     "kw"
-    ],
-    [
-     "circuit",
-     "single-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "l1p50-u l1p50u callone газовый котел котёл qozon boiler 50"
-  },
-  {
-   "code": "LL1GQ65",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE LL1GQ65 wall-hung gas boiler — 65 kW, double-circuit, condensing. Flue included.",
-   "specs": [
-    [
-     "model",
-     "LL1GQ65"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "65",
-     "kw"
-    ],
-    [
-     "circuit",
-     "double-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "ll1gq65 ll1gq65 callone газовый котел котёл qozon boiler 65"
-  },
-  {
-   "code": "LL1GQ65-C",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE LL1GQ65-C wall-hung gas boiler — 65 kW, single-circuit. Flue included.",
-   "specs": [
-    [
-     "model",
-     "LL1GQ65-C"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "65",
-     "kw"
-    ],
-    [
-     "circuit",
-     "single-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "ll1gq65-c ll1gq65c callone газовый котел котёл qozon boiler 65"
   },
   {
    "code": "FL-34N",
