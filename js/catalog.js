@@ -141,7 +141,6 @@
             '<td class="' + (r['in'] ? 'in' : 'out') + '">' + esc(stockTxt(r['in'])) + '</td></tr>';
         }).join('') + '</tbody></table>' + (withPh ? '<p class="bk-note">' + esc(L.tap_row) + '</p>' : '');
     } else vb.innerHTML = '';
-    var u = $('m-url'); u.hidden = !it.url; if (it.url) u.href = it.url;
     var cq = calcQuery(it), mc = $('m-calc');
     if (mc) { mc.hidden = !cq; if (cq) mc.href = CFG.calc + '?' + cq; }
     var tg = $('m-tg');
