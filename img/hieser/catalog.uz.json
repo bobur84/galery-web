@@ -10,6 +10,8 @@
    "code": "18H",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/hieser/hieser-h.jpg",
+   "fit": true,
    "desc": "HIESER 18H devorga osiladigan gaz qozoni — 18 kVt, ikki konturli. Mo‘ri komplektda.",
    "specs": [
     [
@@ -40,6 +42,8 @@
    "code": "24H",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/hieser/hieser-h.jpg",
+   "fit": true,
    "desc": "HIESER 24H devorga osiladigan gaz qozoni — 24 kVt, ikki konturli. Mo‘ri komplektda.",
    "specs": [
     [
@@ -70,6 +74,8 @@
    "code": "32H",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/hieser/hieser-h.jpg",
+   "fit": true,
    "desc": "HIESER 32H devorga osiladigan gaz qozoni — 32 kVt, ikki konturli. Mo‘ri komplektda.",
    "specs": [
     [
@@ -100,6 +106,8 @@
    "code": "36H",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/hieser/hieser-h.jpg",
+   "fit": true,
    "desc": "HIESER 36H devorga osiladigan gaz qozoni — 36 kVt, bir konturli, boyler chiqishi. Mo‘ri komplektda.",
    "specs": [
     [
@@ -130,6 +138,8 @@
    "code": "L16",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/hieser/hieser-l.jpg",
+   "fit": true,
    "desc": "HIESER L16 devorga osiladigan gaz qozoni — 16 kVt, ikki konturli. Mo‘ri komplektda.",
    "specs": [
     [
@@ -160,6 +170,8 @@
    "code": "L24",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/hieser/hieser-l.jpg",
+   "fit": true,
    "desc": "HIESER L24 devorga osiladigan gaz qozoni — 24 kVt, ikki konturli. Mo‘ri komplektda.",
    "specs": [
     [
@@ -190,6 +202,8 @@
    "code": "L28",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/hieser/hieser-l.jpg",
+   "fit": true,
    "desc": "HIESER L28 devorga osiladigan gaz qozoni — 28 kVt, ikki konturli. Mo‘ri komplektda.",
    "specs": [
     [
@@ -220,6 +234,8 @@
    "code": "S28",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/hieser/hieser-s.jpg",
+   "fit": true,
    "desc": "HIESER S28 devorga osiladigan gaz qozoni — 28 kVt, bir konturli, boyler chiqishi, kondensatsion. Mo‘ri komplektda.",
    "specs": [
     [
@@ -250,6 +266,8 @@
    "code": "S36",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/hieser/hieser-s.jpg",
+   "fit": true,
    "desc": "HIESER S36 devorga osiladigan gaz qozoni — 36 kVt, bir konturli, boyler chiqishi, kondensatsion. Mo‘ri komplektda.",
    "specs": [
     [
@@ -280,6 +298,8 @@
    "code": "EB6",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/hieser/hieser-eb.jpg",
+   "fit": true,
    "desc": "HIESER EB6 elektr qozoni — 6 kVt, bir konturli, boyler chiqishi. Gazsiz isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -306,6 +326,8 @@
    "code": "EB10",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/hieser/hieser-eb.jpg",
+   "fit": true,
    "desc": "HIESER EB10 elektr qozoni — 10 kVt, bir konturli, boyler chiqishi. Gazsiz isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [

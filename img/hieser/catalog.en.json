@@ -10,6 +10,8 @@
    "code": "18H",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/hieser/hieser-h.jpg",
+   "fit": true,
    "desc": "HIESER 18H wall-hung gas boiler — 18 kW, double-circuit. Flue included.",
    "specs": [
     [
@@ -40,6 +42,8 @@
    "code": "24H",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/hieser/hieser-h.jpg",
+   "fit": true,
    "desc": "HIESER 24H wall-hung gas boiler — 24 kW, double-circuit. Flue included.",
    "specs": [
     [
@@ -70,6 +74,8 @@
    "code": "32H",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/hieser/hieser-h.jpg",
+   "fit": true,
    "desc": "HIESER 32H wall-hung gas boiler — 32 kW, double-circuit. Flue included.",
    "specs": [
     [
@@ -100,6 +106,8 @@
    "code": "36H",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/hieser/hieser-h.jpg",
+   "fit": true,
    "desc": "HIESER 36H wall-hung gas boiler — 36 kW, single-circuit, hot-water cylinder outlet. Flue included.",
    "specs": [
     [
@@ -130,6 +138,8 @@
    "code": "L16",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/hieser/hieser-l.jpg",
+   "fit": true,
    "desc": "HIESER L16 wall-hung gas boiler — 16 kW, double-circuit. Flue included.",
    "specs": [
     [
@@ -160,6 +170,8 @@
    "code": "L24",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/hieser/hieser-l.jpg",
+   "fit": true,
    "desc": "HIESER L24 wall-hung gas boiler — 24 kW, double-circuit. Flue included.",
    "specs": [
     [
@@ -190,6 +202,8 @@
    "code": "L28",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/hieser/hieser-l.jpg",
+   "fit": true,
    "desc": "HIESER L28 wall-hung gas boiler — 28 kW, double-circuit. Flue included.",
    "specs": [
     [
@@ -220,6 +234,8 @@
    "code": "S28",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/hieser/hieser-s.jpg",
+   "fit": true,
    "desc": "HIESER S28 wall-hung gas boiler — 28 kW, single-circuit, hot-water cylinder outlet, condensing. Flue included.",
    "specs": [
     [
@@ -250,6 +266,8 @@
    "code": "S36",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/hieser/hieser-s.jpg",
+   "fit": true,
    "desc": "HIESER S36 wall-hung gas boiler — 36 kW, single-circuit, hot-water cylinder outlet, condensing. Flue included.",
    "specs": [
     [
@@ -280,6 +298,8 @@
    "code": "EB6",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/hieser/hieser-eb.jpg",
+   "fit": true,
    "desc": "HIESER EB6 electric boiler — 6 kW, single-circuit, hot-water cylinder outlet. Heating without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -306,6 +326,8 @@
    "code": "EB10",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/hieser/hieser-eb.jpg",
+   "fit": true,
    "desc": "HIESER EB10 electric boiler — 10 kW, single-circuit, hot-water cylinder outlet. Heating without gas: compact, quiet, no flue needed.",
    "specs": [
     [

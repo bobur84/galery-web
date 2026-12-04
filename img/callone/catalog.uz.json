@@ -11,6 +11,8 @@
    "code": "EB-4V",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-4V elektr qozoni — 4 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -37,6 +39,8 @@
    "code": "EB-6L",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-l.jpg",
+   "fit": true,
    "desc": "CALLONE EB-6L elektr qozoni — 6 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -63,6 +67,8 @@
    "code": "EB-6V",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-6V elektr qozoni — 6 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -115,6 +121,8 @@
    "code": "EB-8L",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-l.jpg",
+   "fit": true,
    "desc": "CALLONE EB-8L elektr qozoni — 8 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -141,6 +149,8 @@
    "code": "EB-8V",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-8V elektr qozoni — 8 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -167,6 +177,8 @@
    "code": "EB-10L",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-l.jpg",
+   "fit": true,
    "desc": "CALLONE EB-10L elektr qozoni — 10 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -193,6 +205,8 @@
    "code": "EB-10V",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-10V elektr qozoni — 10 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -219,6 +233,8 @@
    "code": "EB-12L",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-l.jpg",
+   "fit": true,
    "desc": "CALLONE EB-12L elektr qozoni — 12 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -245,6 +261,8 @@
    "code": "EB-12V",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-12V elektr qozoni — 12 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -271,6 +289,8 @@
    "code": "EB-16V",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-16V elektr qozoni — 16 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -297,6 +317,8 @@
    "code": "EB-18V",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-18V elektr qozoni — 18 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -323,6 +345,8 @@
    "code": "EB-20V",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-20V elektr qozoni — 20 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -349,6 +373,8 @@
    "code": "EB-24L",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-l.jpg",
+   "fit": true,
    "desc": "CALLONE EB-24L elektr qozoni — 24 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -375,6 +401,8 @@
    "code": "EB-24V",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-24V elektr qozoni — 24 kVt, bir konturli, boyler chiqishi bilan. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -401,6 +429,8 @@
    "code": "EB-24BV",
    "cat": "Elektr qozonlar",
    "sub": "Elektr qozonlar",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-24BV elektr qozoni — 24 kVt, ikki konturli. Gazsiz uy yoki kvartirani isitish uchun: ixcham, shovqinsiz, mo‘ri kerak emas.",
    "specs": [
     [
@@ -427,6 +457,8 @@
    "code": "L1P16-A",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/callone/callone-l1p.jpg",
+   "fit": true,
    "desc": "CALLONE L1P16-A devorga osiladigan gaz qozoni — 16 kVt, bir konturli. Mo‘ri komplektda.",
    "specs": [
     [
@@ -487,6 +519,8 @@
    "code": "L1P18-A",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/callone/callone-l1p.jpg",
+   "fit": true,
    "desc": "CALLONE L1P18-A devorga osiladigan gaz qozoni — 18 kVt, bir konturli. Mo‘ri komplektda.",
    "specs": [
     [
@@ -517,6 +551,8 @@
    "code": "L1P24-A",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/callone/callone-l1p.jpg",
+   "fit": true,
    "desc": "CALLONE L1P24-A devorga osiladigan gaz qozoni — 24 kVt, bir konturli. Mo‘ri komplektda.",
    "specs": [
     [
@@ -607,6 +643,8 @@
    "code": "L1P40-G",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/callone/callone-l1p.jpg",
+   "fit": true,
    "desc": "CALLONE L1P40-G devorga osiladigan gaz qozoni — 40 kVt, bir konturli. Mo‘ri komplektda.",
    "specs": [
     [
@@ -637,6 +675,8 @@
    "code": "L1P45-G",
    "cat": "Gaz qozonlar",
    "sub": "Gaz qozonlar",
+   "photo": "/img/callone/callone-l1p.jpg",
+   "fit": true,
    "desc": "CALLONE L1P45-G devorga osiladigan gaz qozoni — 45 kVt, bir konturli. Mo‘ri komplektda.",
    "specs": [
     [
