@@ -217,11 +217,11 @@ CATALOGS = [
     {"slug": "unicadoors", "name": "UNICADOORS", "dir": 4, "search": "bc.search_model",
      "feed": "/img/unicadoors/catalog.{lang}.json",
      "stats": [("all", "bc.s_models"), ("groups", "bc.s_colls"), ("vars", "bc.s_vers")]},
-    # Котлы и фанкойлы CALLONE: список моделей на сайте (img/callone/), фото пока нет.
+    # Котлы CALLONE: список моделей на сайте (img/callone/), фото — из прайса.
     {"slug": "callone", "name": "CALLONE", "dir": 3, "search": "bc.search_model",
      "feed": "/img/callone/catalog.{lang}.json",
-     "stats": [("all", "bc.s_models"), ("groups", "bc.s_colls_c"), ("=4–65 {{unit.kw}}", "bc.s_power")]},
-    # Котлы HIESER: список моделей на сайте (img/hieser/), фото пока нет.
+     "stats": [("all", "bc.s_models"), ("groups", "bc.s_colls_c"), ("=4–45 {{unit.kw}}", "bc.s_power")]},
+    # Котлы HIESER: список моделей на сайте (img/hieser/), фото — из прайса.
     {"slug": "hieser", "name": "HIESER", "dir": 3, "search": "bc.search_model",
      "feed": "/img/hieser/catalog.{lang}.json",
      "stats": [("all", "bc.s_models"), ("groups", "bc.s_colls_c"), ("=6–36 {{unit.kw}}", "bc.s_power")]},

@@ -3,14 +3,15 @@
  "mosaic": false,
  "groups": [
   "Electric boilers",
-  "Gas boilers",
-  "Fan coils"
+  "Gas boilers"
  ],
  "items": [
   {
    "code": "EB-4V",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-4V electric boiler — 4 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -37,6 +38,8 @@
    "code": "EB-6L",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-l.jpg",
+   "fit": true,
    "desc": "CALLONE EB-6L electric boiler — 6 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -63,6 +66,8 @@
    "code": "EB-6V",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-6V electric boiler — 6 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -89,6 +94,8 @@
    "code": "EB-6A",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-6A electric boiler — 6 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -115,6 +122,8 @@
    "code": "EB-8L",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-l.jpg",
+   "fit": true,
    "desc": "CALLONE EB-8L electric boiler — 8 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -141,6 +150,8 @@
    "code": "EB-8V",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-8V electric boiler — 8 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -167,6 +178,8 @@
    "code": "EB-10L",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-l.jpg",
+   "fit": true,
    "desc": "CALLONE EB-10L electric boiler — 10 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -193,6 +206,8 @@
    "code": "EB-10V",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-10V electric boiler — 10 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -219,6 +234,8 @@
    "code": "EB-12L",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-l.jpg",
+   "fit": true,
    "desc": "CALLONE EB-12L electric boiler — 12 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -245,6 +262,8 @@
    "code": "EB-12V",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-12V electric boiler — 12 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -271,6 +290,8 @@
    "code": "EB-16V",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-16V electric boiler — 16 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -297,6 +318,8 @@
    "code": "EB-18V",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-18V electric boiler — 18 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -323,6 +346,8 @@
    "code": "EB-20V",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-20V electric boiler — 20 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -349,6 +374,8 @@
    "code": "EB-24L",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-l.jpg",
+   "fit": true,
    "desc": "CALLONE EB-24L electric boiler — 24 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -375,6 +402,8 @@
    "code": "EB-24V",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-24V electric boiler — 24 kW, single-circuit, with a hot-water cylinder outlet. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -401,6 +430,8 @@
    "code": "EB-24BV",
    "cat": "Electric boilers",
    "sub": "Electric boilers",
+   "photo": "/img/callone/callone-eb-v.jpg",
+   "fit": true,
    "desc": "CALLONE EB-24BV electric boiler — 24 kW, double-circuit. Heats a house or flat without gas: compact, quiet, no flue needed.",
    "specs": [
     [
@@ -427,6 +458,8 @@
    "code": "L1P16-A",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/callone/callone-l1p.jpg",
+   "fit": true,
    "desc": "CALLONE L1P16-A wall-hung gas boiler — 16 kW, single-circuit. Flue included.",
    "specs": [
     [
@@ -454,39 +487,11 @@
    "q": "l1p16-a l1p16a callone газовый котел котёл qozon boiler 16"
   },
   {
-   "code": "L1P16-U",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE L1P16-U wall-hung gas boiler — 16 kW, single-circuit. Flue included.",
-   "specs": [
-    [
-     "model",
-     "L1P16-U"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "16",
-     "kw"
-    ],
-    [
-     "circuit",
-     "single-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "l1p16-u l1p16u callone газовый котел котёл qozon boiler 16"
-  },
-  {
    "code": "L1P18-A",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/callone/callone-l1p.jpg",
+   "fit": true,
    "desc": "CALLONE L1P18-A wall-hung gas boiler — 18 kW, single-circuit. Flue included.",
    "specs": [
     [
@@ -517,6 +522,8 @@
    "code": "L1P24-A",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/callone/callone-l1p.jpg",
+   "fit": true,
    "desc": "CALLONE L1P24-A wall-hung gas boiler — 24 kW, single-circuit. Flue included.",
    "specs": [
     [
@@ -544,69 +551,11 @@
    "q": "l1p24-a l1p24a callone газовый котел котёл qozon boiler 24"
   },
   {
-   "code": "L1P24-G",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE L1P24-G wall-hung gas boiler — 24 kW, single-circuit. Flue included.",
-   "specs": [
-    [
-     "model",
-     "L1P24-G"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "24",
-     "kw"
-    ],
-    [
-     "circuit",
-     "single-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "l1p24-g l1p24g callone газовый котел котёл qozon boiler 24"
-  },
-  {
-   "code": "L1P24-U",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE L1P24-U wall-hung gas boiler — 24 kW, single-circuit. Flue included.",
-   "specs": [
-    [
-     "model",
-     "L1P24-U"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "24",
-     "kw"
-    ],
-    [
-     "circuit",
-     "single-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "l1p24-u l1p24u callone газовый котел котёл qozon boiler 24"
-  },
-  {
    "code": "L1P40-G",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/callone/callone-l1p.jpg",
+   "fit": true,
    "desc": "CALLONE L1P40-G wall-hung gas boiler — 40 kW, single-circuit. Flue included.",
    "specs": [
     [
@@ -637,6 +586,8 @@
    "code": "L1P45-G",
    "cat": "Gas boilers",
    "sub": "Gas boilers",
+   "photo": "/img/callone/callone-l1p.jpg",
+   "fit": true,
    "desc": "CALLONE L1P45-G wall-hung gas boiler — 45 kW, single-circuit. Flue included.",
    "specs": [
     [
@@ -662,329 +613,6 @@
     ]
    ],
    "q": "l1p45-g l1p45g callone газовый котел котёл qozon boiler 45"
-  },
-  {
-   "code": "L1P50-U",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE L1P50-U wall-hung gas boiler — 50 kW, single-circuit. Flue included.",
-   "specs": [
-    [
-     "model",
-     "L1P50-U"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "50",
-     "kw"
-    ],
-    [
-     "circuit",
-     "single-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "l1p50-u l1p50u callone газовый котел котёл qozon boiler 50"
-  },
-  {
-   "code": "LL1GQ65",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE LL1GQ65 wall-hung gas boiler — 65 kW, double-circuit, condensing. Flue included.",
-   "specs": [
-    [
-     "model",
-     "LL1GQ65"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "65",
-     "kw"
-    ],
-    [
-     "circuit",
-     "double-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "ll1gq65 ll1gq65 callone газовый котел котёл qozon boiler 65"
-  },
-  {
-   "code": "LL1GQ65-C",
-   "cat": "Gas boilers",
-   "sub": "Gas boilers",
-   "desc": "CALLONE LL1GQ65-C wall-hung gas boiler — 65 kW, single-circuit. Flue included.",
-   "specs": [
-    [
-     "model",
-     "LL1GQ65-C"
-    ],
-    [
-     "group",
-     "Gas boilers"
-    ],
-    [
-     "power",
-     "65",
-     "kw"
-    ],
-    [
-     "circuit",
-     "single-circuit"
-    ],
-    [
-     "flue",
-     "included"
-    ]
-   ],
-   "q": "ll1gq65-c ll1gq65c callone газовый котел котёл qozon boiler 65"
-  },
-  {
-   "code": "FL-34N",
-   "cat": "Fan coils",
-   "sub": "Fan coils",
-   "desc": "CALLONE FL-34N floor fan coil — 1.8 kW, 220 V / 50 Hz. Heats and cools the room from a boiler or chiller.",
-   "specs": [
-    [
-     "model",
-     "FL-34N"
-    ],
-    [
-     "group",
-     "Fan coils"
-    ],
-    [
-     "power",
-     "1.8",
-     "kw"
-    ],
-    [
-     "volt",
-     "220 V / 50 Hz"
-    ]
-   ],
-   "q": "fl-34n fl34n callone fancoil фанкойл fankoyl 1,8"
-  },
-  {
-   "code": "FL-51N",
-   "cat": "Fan coils",
-   "sub": "Fan coils",
-   "desc": "CALLONE FL-51N floor fan coil — 2.7 kW, 220 V / 50 Hz. Heats and cools the room from a boiler or chiller.",
-   "specs": [
-    [
-     "model",
-     "FL-51N"
-    ],
-    [
-     "group",
-     "Fan coils"
-    ],
-    [
-     "power",
-     "2.7",
-     "kw"
-    ],
-    [
-     "volt",
-     "220 V / 50 Hz"
-    ]
-   ],
-   "q": "fl-51n fl51n callone fancoil фанкойл fankoyl 2,7"
-  },
-  {
-   "code": "FL-85N",
-   "cat": "Fan coils",
-   "sub": "Fan coils",
-   "desc": "CALLONE FL-85N floor fan coil — 4.5 kW, 220 V / 50 Hz. Heats and cools the room from a boiler or chiller.",
-   "specs": [
-    [
-     "model",
-     "FL-85N"
-    ],
-    [
-     "group",
-     "Fan coils"
-    ],
-    [
-     "power",
-     "4.5",
-     "kw"
-    ],
-    [
-     "volt",
-     "220 V / 50 Hz"
-    ]
-   ],
-   "q": "fl-85n fl85n callone fancoil фанкойл fankoyl 4,5"
-  },
-  {
-   "code": "FL-34N Slim",
-   "cat": "Fan coils",
-   "sub": "Ventara Slim · 190 mm",
-   "desc": "CALLONE Ventara Slim FL-34N slim fan coil — 1.8 kW, only 190 mm deep, 220 V / 50 Hz. Heats and cools a room from a boiler or chiller; fits neatly under a window.",
-   "specs": [
-    [
-     "model",
-     "FL-34N Slim"
-    ],
-    [
-     "group",
-     "Fan coils"
-    ],
-    [
-     "power",
-     "1.8",
-     "kw"
-    ],
-    [
-     "depth",
-     "190",
-     "mm"
-    ],
-    [
-     "volt",
-     "220 V / 50 Hz"
-    ]
-   ],
-   "q": "fl-34n slim fl34n slim callone вентара слим ventara slim fancoil фанкойл fankoyl 1,8"
-  },
-  {
-   "code": "FL-51N Slim",
-   "cat": "Fan coils",
-   "sub": "Ventara Slim · 190 mm",
-   "desc": "CALLONE Ventara Slim FL-51N slim fan coil — 2.7 kW, only 190 mm deep, 220 V / 50 Hz. Heats and cools a room from a boiler or chiller; fits neatly under a window.",
-   "specs": [
-    [
-     "model",
-     "FL-51N Slim"
-    ],
-    [
-     "group",
-     "Fan coils"
-    ],
-    [
-     "power",
-     "2.7",
-     "kw"
-    ],
-    [
-     "depth",
-     "190",
-     "mm"
-    ],
-    [
-     "volt",
-     "220 V / 50 Hz"
-    ]
-   ],
-   "q": "fl-51n slim fl51n slim callone вентара слим ventara slim fancoil фанкойл fankoyl 2,7"
-  },
-  {
-   "code": "FL-68N Slim",
-   "cat": "Fan coils",
-   "sub": "Ventara Slim · 190 mm",
-   "desc": "CALLONE Ventara Slim FL-68N slim fan coil — 3.5 kW, only 190 mm deep, 220 V / 50 Hz. Heats and cools a room from a boiler or chiller; fits neatly under a window.",
-   "specs": [
-    [
-     "model",
-     "FL-68N Slim"
-    ],
-    [
-     "group",
-     "Fan coils"
-    ],
-    [
-     "power",
-     "3.5",
-     "kw"
-    ],
-    [
-     "depth",
-     "190",
-     "mm"
-    ],
-    [
-     "volt",
-     "220 V / 50 Hz"
-    ]
-   ],
-   "q": "fl-68n slim fl68n slim callone вентара слим ventara slim fancoil фанкойл fankoyl 3,5"
-  },
-  {
-   "code": "M2 Slim",
-   "cat": "Fan coils",
-   "sub": "Ventara Slim · 140 mm",
-   "desc": "CALLONE Ventara Slim M2 slim fan coil — 1.6 kW, only 140 mm deep, 220 V / 50 Hz. Heats and cools a room from a boiler or chiller; fits neatly under a window.",
-   "specs": [
-    [
-     "model",
-     "M2 Slim"
-    ],
-    [
-     "group",
-     "Fan coils"
-    ],
-    [
-     "power",
-     "1.6",
-     "kw"
-    ],
-    [
-     "depth",
-     "140",
-     "mm"
-    ],
-    [
-     "volt",
-     "220 V / 50 Hz"
-    ]
-   ],
-   "q": "m2 slim m2 slim callone вентара слим ventara slim fancoil фанкойл fankoyl 1,6"
-  },
-  {
-   "code": "M3 Slim",
-   "cat": "Fan coils",
-   "sub": "Ventara Slim · 140 mm",
-   "desc": "CALLONE Ventara Slim M3 slim fan coil — 2.7 kW, only 140 mm deep, 220 V / 50 Hz. Heats and cools a room from a boiler or chiller; fits neatly under a window.",
-   "specs": [
-    [
-     "model",
-     "M3 Slim"
-    ],
-    [
-     "group",
-     "Fan coils"
-    ],
-    [
-     "power",
-     "2.7",
-     "kw"
-    ],
-    [
-     "depth",
-     "140",
-     "mm"
-    ],
-    [
-     "volt",
-     "220 V / 50 Hz"
-    ]
-   ],
-   "q": "m3 slim m3 slim callone вентара слим ventara slim fancoil фанкойл fankoyl 2,7"
   }
  ]
 }
