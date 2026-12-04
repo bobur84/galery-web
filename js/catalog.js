@@ -144,8 +144,13 @@
     var u = $('m-url'); u.hidden = !it.url; if (it.url) u.href = it.url;
     var cq = calcQuery(it), mc = $('m-calc');
     if (mc) { mc.hidden = !cq; if (cq) mc.href = CFG.calc + '?' + cq; }
+    var tg = $('m-tg');
+    if (tg) tg.href = tgLink(tg, tg.dataset.hello + ' ' + CFG.name + ' ' + tr(it.code) + (subTxt(it) ? ' — ' + subTxt(it) : '') + '\n' +
+      location.origin + location.pathname + '?open=' + encodeURIComponent(it.code));
     modal.classList.add('open'); document.body.style.overflow = 'hidden'; $('m-x').focus();
   }
+  /* «Спросить в Telegram»: чат с менеджером и готовым текстом про этот товар */
+  function tgLink(a, text){ return a.href.split('?')[0] + '?text=' + encodeURIComponent(text); }
   /* «Сколько нужно? Рассчитать самостоятельно» — калькулятор сразу с этим материалом */
   function calcQuery(it){
     var sp = {}; (it.specs || []).forEach(function(r){ sp[r[0]] = r[1]; });

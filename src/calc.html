@@ -188,6 +188,7 @@
             <p class="cx-hint">{{calc.hint}}</p>
             <div class="cx-btns">
               <a class="btn btn-sm" href="/{{lang}}/#contacts">{{calc.send}}</a>
+              <a class="btn btn-sm" id="rTg" href="https://t.me/{{co.tg}}" target="_blank" rel="noopener" data-hello="{{tg.hello}}">{{calc.tg}}</a>
               <button type="button" class="btn btn-sm ghost" id="rCopy">{{calc.copy}}</button>
             </div>
           </div>
@@ -259,6 +260,7 @@
     if(showR)$('bU').textContent+=' + '+fmt(rails,0)+' '+d.nRails;
     var dims=one?fmt(L,2):fmt(L,2)+' × '+fmt(W,2);if(tab==='wall')dims+=' × '+fmt(H,2);
     summary=(name?name+' — ':'')+(n?fmt(n,0)+' '+unit:'—')+(tab==='wall'&&rails?' + '+fmt(rails,0)+' '+d.nRails:'')+'; '+bl+' '+fmt(base,1)+' '+bu+'; +'+R+'%; '+dims+' '+d.uM;
+    var tgA=$('rTg');tgA.href=tgA.href.split('?')[0]+'?text='+encodeURIComponent(tgA.dataset.hello+' '+summary+'\n'+location.href.split('?')[0]);
     draw(L,W,H,D,O,one);
   }
 

@@ -365,5 +365,11 @@
   "calc.n_rails": "slats",
   "calc.m_rail": "slat",
   "calc.ask": "How much do you need? Calculate it yourself",
-  "calc.r_none": "No allowance"
+  "calc.r_none": "No allowance",
+  "con.tg_lbl": "Telegram",
+  "con.tg_note": "The fastest way to reach us",
+  "tg.ask": "Ask on Telegram",
+  "tg.hello": "Hello! I'm interested in",
+  "calc.tg": "Send on Telegram",
+  "con.tg_val": "Message on Telegram"
 }

@@ -365,5 +365,11 @@
   "calc.n_rails": "reyka",
   "calc.m_rail": "reyka",
   "calc.ask": "Qancha kerak? O‘zingiz hisoblang",
-  "calc.r_none": "Zaxirasiz"
+  "calc.r_none": "Zaxirasiz",
+  "con.tg_lbl": "Telegram",
+  "con.tg_note": "Eng tez aloqa usuli",
+  "tg.ask": "Telegram orqali so‘rash",
+  "tg.hello": "Assalomu alaykum! Qiziqtiradi:",
+  "calc.tg": "Telegram’ga yuborish",
+  "con.tg_val": "Telegram’da yozish"
 }

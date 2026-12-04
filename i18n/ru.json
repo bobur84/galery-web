@@ -365,5 +365,11 @@
   "calc.n_rails": "реек",
   "calc.m_rail": "рейка",
   "calc.ask": "Сколько нужно? Рассчитать самостоятельно",
-  "calc.r_none": "Без запаса"
+  "calc.r_none": "Без запаса",
+  "con.tg_lbl": "Telegram",
+  "con.tg_note": "Самый быстрый способ связаться",
+  "tg.ask": "Спросить в Telegram",
+  "tg.hello": "Здравствуйте! Интересует",
+  "calc.tg": "Отправить в Telegram",
+  "con.tg_val": "Написать в Telegram"
 }
