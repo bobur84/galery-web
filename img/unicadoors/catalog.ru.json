@@ -11,7 +11,7 @@
    "cat": "Эмаль",
    "sub": "Эмаль · глухая / остеклённая",
    "photo": "/img/unicadoors/emal-malika-dg.jpg",
-   "fit": true,
+   "fit": "w",
    "opts": [
     {
      "t": "Глухая",
@@ -45,7 +45,7 @@
    "cat": "Эмаль",
    "sub": "Эмаль · глухая / остеклённая",
    "photo": "/img/unicadoors/emal-prima-dg.jpg",
-   "fit": true,
+   "fit": "w",
    "opts": [
     {
      "t": "Глухая",
@@ -113,7 +113,7 @@
    "cat": "Эмаль",
    "sub": "Эмаль · глухая / остеклённая",
    "photo": "/img/unicadoors/emal-h-8-dg.jpg",
-   "fit": true,
+   "fit": "w",
    "opts": [
     {
      "t": "Глухая",
@@ -147,7 +147,7 @@
    "cat": "Эмаль",
    "sub": "Эмаль · глухая / остеклённая",
    "photo": "/img/unicadoors/emal-kalibri-3_baget-dg.jpg",
-   "fit": true,
+   "fit": "w",
    "opts": [
     {
      "t": "Глухая",
@@ -181,7 +181,7 @@
    "cat": "Эмаль",
    "sub": "Эмаль · глухая / остеклённая",
    "photo": "/img/unicadoors/emal-madrid-2-dg.jpg",
-   "fit": true,
+   "fit": "w",
    "opts": [
     {
      "t": "Глухая",
@@ -215,7 +215,7 @@
    "cat": "Эмаль",
    "sub": "Эмаль · глухая / остеклённая",
    "photo": "/img/unicadoors/emal-madrid-3-dg.jpg",
-   "fit": true,
+   "fit": "w",
    "opts": [
     {
      "t": "Глухая",
@@ -249,7 +249,7 @@
    "cat": "Эмаль",
    "sub": "Эмаль · глухая / остеклённая",
    "photo": "/img/unicadoors/emal-madrid-2_line-dg.jpg",
-   "fit": true,
+   "fit": "w",
    "opts": [
     {
      "t": "Глухая",
@@ -283,7 +283,7 @@
    "cat": "Эмаль",
    "sub": "Эмаль · глухая / остеклённая",
    "photo": "/img/unicadoors/emal-madrid-3_line-dg.jpg",
-   "fit": true,
+   "fit": "w",
    "opts": [
     {
      "t": "Глухая",
@@ -737,7 +737,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 цвет",
    "photo": "/img/unicadoors/l10-al.jpg",
-   "fit": true,
+   "fit": "w",
    "opt_label": "o_color",
    "desc": "Межкомнатная дверь L10 AL из коллекции a-La Doors: современный лаконичный дизайн, ровные линии и прочное покрытие. 1 цвет в каталоге — выберите оттенок под пол и стены.",
    "specs": [
@@ -761,7 +761,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 цвет",
    "photo": "/img/unicadoors/l11.jpg",
-   "fit": true,
+   "fit": "w",
    "opts": [
     {
      "t": "Основной вариант",
@@ -796,7 +796,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 цвет",
    "photo": "/img/unicadoors/l12.jpg",
-   "fit": true,
+   "fit": "w",
    "opts": [
     {
      "t": "Основной вариант",
