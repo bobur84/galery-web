@@ -11,7 +11,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-malika-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -43,17 +43,21 @@
   {
    "code": "Prima",
    "cat": "Enamel",
-   "sub": "Enamel · glazed",
-   "photo": "/img/unicadoors/emal-prima-do.jpg",
-   "fit": "w",
+   "sub": "Enamel · solid / glazed",
+   "photo": "/img/unicadoors/emal-prima-dg.jpg",
+   "fit": true,
    "opts": [
+    {
+     "t": "Solid",
+     "ph": "/img/unicadoors/emal-prima-dg.jpg"
+    },
     {
      "t": "Glazed",
      "ph": "/img/unicadoors/emal-prima-do.jpg"
     }
    ],
    "opt_label": "o_type",
-   "desc": "UNICADOORS Prima interior door in enamel: a smooth matte finish, classic panels and fine detailing. This model comes glazed.",
+   "desc": "UNICADOORS Prima interior door in enamel: a smooth matte finish, classic panels and fine detailing. Available solid and glazed.",
    "specs": [
     [
      "model",
@@ -68,7 +72,7 @@
      "UNICADOORS"
     ]
    ],
-   "q": "prima prima enamel emal эмаль unicadoors dg do"
+   "q": "prima prima enamel emal эмаль unicadoors dg do глухая koʻr solid"
   },
   {
    "code": "H-2",
@@ -109,7 +113,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-h-8-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -143,7 +147,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-kalibri-3_baget-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -177,7 +181,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-madrid-2-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -211,7 +215,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-madrid-3-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -245,7 +249,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-madrid-2_line-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -279,7 +283,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-madrid-3_line-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -733,7 +737,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 colour",
    "photo": "/img/unicadoors/l10-al.jpg",
-   "fit": "w",
+   "fit": true,
    "opt_label": "o_color",
    "desc": "L10 AL interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 1 colour available — pick the shade to match your floor and walls.",
    "specs": [
@@ -757,7 +761,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 colour",
    "photo": "/img/unicadoors/l11.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Main version",
@@ -792,7 +796,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 colour",
    "photo": "/img/unicadoors/l12.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Main version",
