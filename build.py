@@ -266,8 +266,8 @@ PAGES = [
     {"slug": "3d",      "template": "showroom.html", "doc": None},
     # Каталог бренда TRIMLINE — образец оформления для всех каталогов брендов.
     {"slug": "trimline", "template": "brand.html", "doc": None},
-    # ТЕСТ: калькулятор материалов — не в меню и не в sitemap (noindex).
-    {"slug": "kalkulyator", "template": "calc.html", "doc": None, "test": True},
+    # Калькулятор материалов: ссылки из каталогов брендов и из подвала.
+    {"slug": "kalkulyator", "template": "calc.html", "doc": None},
 ] + [
     {"slug": c["slug"], "template": "catalog.html", "doc": None, "catalog": c}
     for c in CATALOGS
