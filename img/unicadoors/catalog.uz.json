@@ -43,17 +43,21 @@
   {
    "code": "Prima",
    "cat": "Emal",
-   "sub": "Emal · oynali",
-   "photo": "/img/unicadoors/emal-prima-do.jpg",
+   "sub": "Emal · koʻr / oynali",
+   "photo": "/img/unicadoors/emal-prima-dg.jpg",
    "fit": "w",
    "opts": [
+    {
+     "t": "Koʻr (oynasiz)",
+     "ph": "/img/unicadoors/emal-prima-dg.jpg"
+    },
     {
      "t": "Oynali",
      "ph": "/img/unicadoors/emal-prima-do.jpg"
     }
    ],
    "opt_label": "o_type",
-   "desc": "UNICADOORS Prima ichki eshigi, emal qoplamali: silliq matoviy yuza, klassik filyonka va nozik detallar. Model oynali variantda.",
+   "desc": "UNICADOORS Prima ichki eshigi, emal qoplamali: silliq matoviy yuza, klassik filyonka va nozik detallar. Koʻr va oynali variantlari bor.",
    "specs": [
     [
      "model",
@@ -68,7 +72,7 @@
      "UNICADOORS"
     ]
    ],
-   "q": "prima prima emal emal эмаль unicadoors dg do"
+   "q": "prima prima emal emal эмаль unicadoors dg do глухая koʻr solid"
   },
   {
    "code": "H-2",

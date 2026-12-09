@@ -43,17 +43,21 @@
   {
    "code": "Прима",
    "cat": "Эмаль",
-   "sub": "Эмаль · остеклённая",
-   "photo": "/img/unicadoors/emal-prima-do.jpg",
+   "sub": "Эмаль · глухая / остеклённая",
+   "photo": "/img/unicadoors/emal-prima-dg.jpg",
    "fit": "w",
    "opts": [
+    {
+     "t": "Глухая",
+     "ph": "/img/unicadoors/emal-prima-dg.jpg"
+    },
     {
      "t": "Остеклённая",
      "ph": "/img/unicadoors/emal-prima-do.jpg"
     }
    ],
    "opt_label": "o_type",
-   "desc": "Межкомнатная дверь Прима UNICADOORS в эмали: гладкое матовое покрытие, классическая филёнка и аккуратные детали. Модель в остеклённой версии.",
+   "desc": "Межкомнатная дверь Прима UNICADOORS в эмали: гладкое матовое покрытие, классическая филёнка и аккуратные детали. Есть глухая и остеклённая версия.",
    "specs": [
     [
      "model",
@@ -68,7 +72,7 @@
      "UNICADOORS"
     ]
    ],
-   "q": "прима prima эмаль emal эмаль unicadoors dg do"
+   "q": "прима prima эмаль emal эмаль unicadoors dg do глухая koʻr solid"
   },
   {
    "code": "H-2",

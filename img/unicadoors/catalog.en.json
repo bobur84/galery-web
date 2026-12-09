@@ -43,17 +43,21 @@
   {
    "code": "Prima",
    "cat": "Enamel",
-   "sub": "Enamel · glazed",
-   "photo": "/img/unicadoors/emal-prima-do.jpg",
+   "sub": "Enamel · solid / glazed",
+   "photo": "/img/unicadoors/emal-prima-dg.jpg",
    "fit": "w",
    "opts": [
+    {
+     "t": "Solid",
+     "ph": "/img/unicadoors/emal-prima-dg.jpg"
+    },
     {
      "t": "Glazed",
      "ph": "/img/unicadoors/emal-prima-do.jpg"
     }
    ],
    "opt_label": "o_type",
-   "desc": "UNICADOORS Prima interior door in enamel: a smooth matte finish, classic panels and fine detailing. This model comes glazed.",
+   "desc": "UNICADOORS Prima interior door in enamel: a smooth matte finish, classic panels and fine detailing. Available solid and glazed.",
    "specs": [
     [
      "model",
@@ -68,7 +72,7 @@
      "UNICADOORS"
     ]
    ],
-   "q": "prima prima enamel emal эмаль unicadoors dg do"
+   "q": "prima prima enamel emal эмаль unicadoors dg do глухая koʻr solid"
   },
   {
    "code": "H-2",
