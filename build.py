@@ -266,8 +266,8 @@ PAGES = [
     {"slug": "3d",      "template": "showroom.html", "doc": None},
     # Каталог бренда TRIMLINE — образец оформления для всех каталогов брендов.
     {"slug": "trimline", "template": "brand.html", "doc": None},
-    # ТЕСТ: калькулятор материалов — не в меню и не в sitemap (noindex).
-    {"slug": "kalkulyator", "template": "calc.html", "doc": None, "test": True},
+    # Калькулятор материалов: ссылки из каталогов брендов и из подвала.
+    {"slug": "kalkulyator", "template": "calc.html", "doc": None},
 ] + [
     {"slug": c["slug"], "template": "catalog.html", "doc": None, "catalog": c}
     for c in CATALOGS
@@ -660,6 +660,20 @@ def main():
     shutil.copytree(HERE / "js", out / "js")
     if (HERE / "img").is_dir():                     # фото из photos.json
         shutil.copytree(HERE / "img", out / "img")
+        # версия фото в каталогах: заменённое фото с тем же именем браузер
+        # иначе берёт из кэша и показывает старое
+        img_ver = {}
+        def with_ver(m):
+            src = m.group(1)
+            f = HERE / src.lstrip("/")
+            if not f.is_file():
+                return m.group(0)
+            if src not in img_ver:
+                img_ver[src] = hashlib.md5(f.read_bytes()).hexdigest()[:8]
+            return '"%s?v=%s"' % (src, img_ver[src])
+        for cat in (out / "img").glob("*/catalog.*.json"):
+            text = cat.read_text(encoding="utf-8")
+            cat.write_text(re.sub(r'"(/img/[^"?]+\.(?:jpg|jpeg|png|webp))"', with_ver, text), encoding="utf-8")
     # 3D-модели изделий (Trimline) для страницы /<язык>/3d/.
     if (HERE / "models").is_dir():
         shutil.copytree(HERE / "models", out / "models")
