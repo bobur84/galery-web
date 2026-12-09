@@ -11,7 +11,7 @@
    "cat": "Emal",
    "sub": "Emal · koʻr / oynali",
    "photo": "/img/unicadoors/emal-malika-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Koʻr (oynasiz)",
@@ -45,7 +45,7 @@
    "cat": "Emal",
    "sub": "Emal · oynali",
    "photo": "/img/unicadoors/emal-prima-do.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Oynali",
@@ -75,7 +75,7 @@
    "cat": "Emal",
    "sub": "Emal · koʻr / oynali",
    "photo": "/img/unicadoors/emal-h-2-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Koʻr (oynasiz)",
@@ -109,7 +109,7 @@
    "cat": "Emal",
    "sub": "Emal · koʻr / oynali",
    "photo": "/img/unicadoors/emal-h-8-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Koʻr (oynasiz)",
@@ -143,7 +143,7 @@
    "cat": "Emal",
    "sub": "Emal · koʻr / oynali",
    "photo": "/img/unicadoors/emal-kalibri-3_baget-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Koʻr (oynasiz)",
@@ -177,7 +177,7 @@
    "cat": "Emal",
    "sub": "Emal · koʻr / oynali",
    "photo": "/img/unicadoors/emal-madrid-2-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Koʻr (oynasiz)",
@@ -211,7 +211,7 @@
    "cat": "Emal",
    "sub": "Emal · koʻr / oynali",
    "photo": "/img/unicadoors/emal-madrid-3-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Koʻr (oynasiz)",
@@ -245,7 +245,7 @@
    "cat": "Emal",
    "sub": "Emal · koʻr / oynali",
    "photo": "/img/unicadoors/emal-madrid-2_line-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Koʻr (oynasiz)",
@@ -279,7 +279,7 @@
    "cat": "Emal",
    "sub": "Emal · koʻr / oynali",
    "photo": "/img/unicadoors/emal-madrid-3_line-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Koʻr (oynasiz)",
@@ -313,7 +313,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 ta rang",
    "photo": "/img/unicadoors/l1.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Asosiy variant",
@@ -383,7 +383,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 ta rang",
    "photo": "/img/unicadoors/l2.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Asosiy variant",
@@ -453,7 +453,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 ta rang",
    "photo": "/img/unicadoors/l3.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Asosiy variant",
@@ -523,7 +523,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 ta rang",
    "photo": "/img/unicadoors/l4.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Asosiy variant",
@@ -593,7 +593,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 ta rang",
    "photo": "/img/unicadoors/l8.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Asosiy variant",
@@ -663,7 +663,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 ta rang",
    "photo": "/img/unicadoors/l10-satin-seryy.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Kulrang satin",
@@ -733,7 +733,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 ta rang",
    "photo": "/img/unicadoors/l10-al.jpg",
-   "fit": "w",
+   "fit": true,
    "opt_label": "o_color",
    "desc": "a-La Doors kolleksiyasidan L10 AL ichki eshigi: zamonaviy ixcham dizayn, tekis chiziqlar va mustahkam qoplama. Katalogda 1 ta rang — pol va devorlarga mos tusni tanlang.",
    "specs": [
@@ -757,7 +757,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 ta rang",
    "photo": "/img/unicadoors/l11.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Asosiy variant",
@@ -792,7 +792,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 ta rang",
    "photo": "/img/unicadoors/l12.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Asosiy variant",
@@ -827,7 +827,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 ta rang",
    "photo": "/img/unicadoors/l14.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Asosiy variant",
@@ -897,7 +897,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 ta rang",
    "photo": "/img/unicadoors/l15.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Asosiy variant",

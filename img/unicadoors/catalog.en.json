@@ -11,7 +11,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-malika-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -45,7 +45,7 @@
    "cat": "Enamel",
    "sub": "Enamel · glazed",
    "photo": "/img/unicadoors/emal-prima-do.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Glazed",
@@ -75,7 +75,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-h-2-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -109,7 +109,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-h-8-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -143,7 +143,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-kalibri-3_baget-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -177,7 +177,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-madrid-2-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -211,7 +211,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-madrid-3-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -245,7 +245,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-madrid-2_line-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -279,7 +279,7 @@
    "cat": "Enamel",
    "sub": "Enamel · solid / glazed",
    "photo": "/img/unicadoors/emal-madrid-3_line-dg.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Solid",
@@ -313,7 +313,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 colours",
    "photo": "/img/unicadoors/l1.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Main version",
@@ -383,7 +383,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 colours",
    "photo": "/img/unicadoors/l2.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Main version",
@@ -453,7 +453,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 colours",
    "photo": "/img/unicadoors/l3.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Main version",
@@ -523,7 +523,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 colours",
    "photo": "/img/unicadoors/l4.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Main version",
@@ -593,7 +593,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 colours",
    "photo": "/img/unicadoors/l8.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Main version",
@@ -663,7 +663,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 colours",
    "photo": "/img/unicadoors/l10-satin-seryy.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Grey satin",
@@ -733,7 +733,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 colour",
    "photo": "/img/unicadoors/l10-al.jpg",
-   "fit": "w",
+   "fit": true,
    "opt_label": "o_color",
    "desc": "L10 AL interior door from the a-La Doors collection: a modern, minimal design with clean lines and a durable finish. 1 colour available — pick the shade to match your floor and walls.",
    "specs": [
@@ -757,7 +757,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 colour",
    "photo": "/img/unicadoors/l11.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Main version",
@@ -792,7 +792,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 1 colour",
    "photo": "/img/unicadoors/l12.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Main version",
@@ -827,7 +827,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 colours",
    "photo": "/img/unicadoors/l14.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Main version",
@@ -897,7 +897,7 @@
    "cat": "a-La Doors",
    "sub": "a-La Doors · 8 colours",
    "photo": "/img/unicadoors/l15.jpg",
-   "fit": "w",
+   "fit": true,
    "opts": [
     {
      "t": "Main version",
