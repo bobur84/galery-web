@@ -55,6 +55,7 @@
 
 <!-- 4) ОКНО ТОВАРА -->
 <div class="bk-modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-t">
+  <div class="bc-frame">
   <div class="bk-box">
     <button class="bk-x" id="m-x" aria-label="{{bk.close}}">×</button>
     <div class="bk-pics">
@@ -76,12 +77,14 @@
       <a class="bc-calc" id="m-calc" href="#" hidden>{{calc.ask}} <i aria-hidden="true">→</i></a>
       <p class="bk-note">{{cb.note}}</p>
     </div>
-    <!-- интерьер с этим декором: отдельный блок ниже; кнопка внизу окна подсказывает листать -->
-    <button type="button" class="bc-roomhint" id="m-room-hint" hidden></button>
+    <!-- интерьер с этим декором: отдельный блок ниже -->
     <section class="bc-roomsec" id="m-room" hidden>
       <p class="eyebrow" id="m-room-t"></p>
       <img id="m-room-img" alt="" loading="lazy">
     </section>
+  </div>
+  <!-- полоса-подсказка под окном: ничего не закрывает -->
+  <button type="button" class="bc-roomhint" id="m-room-hint" hidden></button>
   </div>
 </div>
 
