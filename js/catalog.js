@@ -124,7 +124,7 @@
       $('m-room-img').src = it.room; $('m-room-img').alt = tr(it.code) + ' — ' + L.room;
       $('m-room-t').textContent = L.room + ' · ' + tr(it.code);
       rh.innerHTML = '<span class="rh-t">' + esc(L.room_hint).replace('{name}', '<em>' + esc(tr(it.code)) + '</em>') + '</span>'
-        + '<span class="rh-a"><b>↓</b><b>↓</b><b>↓</b></span><span class="rh-s">' + esc(L.room_more) + '</span>';
+        + '<span class="rh-a" aria-hidden="true"><b>↓</b><b>↓</b><b>↓</b></span>';
       rh.classList.remove('gone');
     }
     modal.querySelector('.bk-box').scrollTop = 0;
