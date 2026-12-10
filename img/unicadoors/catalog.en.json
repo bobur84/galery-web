@@ -38,7 +38,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "malika malika enamel emal эмаль unicadoors dg do"
+   "q": "malika malika enamel emal эмаль unicadoors dg do",
+   "room": "/img/unicadoors/room/malika.jpg"
   },
   {
    "code": "Prima",
@@ -72,7 +73,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "prima prima enamel emal эмаль unicadoors dg do глухая koʻr solid"
+   "q": "prima prima enamel emal эмаль unicadoors dg do глухая koʻr solid",
+   "room": "/img/unicadoors/room/prima.jpg"
   },
   {
    "code": "H-2",
@@ -106,7 +108,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "h-2 h-2 enamel emal эмаль unicadoors dg do"
+   "q": "h-2 h-2 enamel emal эмаль unicadoors dg do",
+   "room": "/img/unicadoors/room/h-2.jpg"
   },
   {
    "code": "H-8",
@@ -140,7 +143,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "h-8 h-8 enamel emal эмаль unicadoors dg do"
+   "q": "h-8 h-8 enamel emal эмаль unicadoors dg do",
+   "room": "/img/unicadoors/room/h-8.jpg"
   },
   {
    "code": "Kalibri-3 Baget",
@@ -174,7 +178,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "kalibri-3 baget kalibri-3_baget enamel emal эмаль unicadoors dg do"
+   "q": "kalibri-3 baget kalibri-3_baget enamel emal эмаль unicadoors dg do",
+   "room": "/img/unicadoors/room/kalibri-3-baget.jpg"
   },
   {
    "code": "Madrid-2",
@@ -208,7 +213,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "madrid-2 madrid-2 enamel emal эмаль unicadoors dg do"
+   "q": "madrid-2 madrid-2 enamel emal эмаль unicadoors dg do",
+   "room": "/img/unicadoors/room/madrid-2.jpg"
   },
   {
    "code": "Madrid-3",
@@ -242,7 +248,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "madrid-3 madrid-3 enamel emal эмаль unicadoors dg do"
+   "q": "madrid-3 madrid-3 enamel emal эмаль unicadoors dg do",
+   "room": "/img/unicadoors/room/madrid-3.jpg"
   },
   {
    "code": "Madrid-2 Line",
@@ -276,7 +283,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "madrid-2 line madrid-2_line enamel emal эмаль unicadoors dg do"
+   "q": "madrid-2 line madrid-2_line enamel emal эмаль unicadoors dg do",
+   "room": "/img/unicadoors/room/madrid-2-line.jpg"
   },
   {
    "code": "Madrid-3 Line",
@@ -310,7 +318,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "madrid-3 line madrid-3_line enamel emal эмаль unicadoors dg do"
+   "q": "madrid-3 line madrid-3_line enamel emal эмаль unicadoors dg do",
+   "room": "/img/unicadoors/room/madrid-3-line.jpg"
   },
   {
    "code": "L1",
@@ -380,7 +389,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "l1 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+   "q": "l1 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut",
+   "room": "/img/unicadoors/room/l1.jpg"
   },
   {
    "code": "L2",
@@ -450,7 +460,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "l2 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+   "q": "l2 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut",
+   "room": "/img/unicadoors/room/l2.jpg"
   },
   {
    "code": "L3",
@@ -520,7 +531,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "l3 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+   "q": "l3 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut",
+   "room": "/img/unicadoors/room/l3.jpg"
   },
   {
    "code": "L4",
@@ -590,7 +602,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "l4 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+   "q": "l4 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut",
+   "room": "/img/unicadoors/room/l4.jpg"
   },
   {
    "code": "L8",
@@ -660,7 +673,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "l8 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+   "q": "l8 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut",
+   "room": "/img/unicadoors/room/l8.jpg"
   },
   {
    "code": "L10",
@@ -730,7 +744,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "l10 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+   "q": "l10 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut",
+   "room": "/img/unicadoors/room/l10.jpg"
   },
   {
    "code": "L10 AL",
@@ -754,7 +769,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "l10 al a-la doors ala la doors unicadoors "
+   "q": "l10 al a-la doors ala la doors unicadoors ",
+   "room": "/img/unicadoors/room/l10-al.jpg"
   },
   {
    "code": "L11",
@@ -789,7 +805,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "l11 a-la doors ala la doors unicadoors grey satin"
+   "q": "l11 a-la doors ala la doors unicadoors grey satin",
+   "room": "/img/unicadoors/room/l11.jpg"
   },
   {
    "code": "L12",
@@ -824,7 +841,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "l12 a-la doors ala la doors unicadoors white satin, diamond insert grey satin"
+   "q": "l12 a-la doors ala la doors unicadoors white satin, diamond insert grey satin",
+   "room": "/img/unicadoors/room/l12.jpg"
   },
   {
    "code": "L14",
@@ -894,7 +912,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "l14 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+   "q": "l14 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut",
+   "room": "/img/unicadoors/room/l14.jpg"
   },
   {
    "code": "L15",
@@ -964,7 +983,8 @@
      "UNICADOORS"
     ]
    ],
-   "q": "l15 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut"
+   "q": "l15 a-la doors ala la doors unicadoors white satin grey satin white melinga cream larch french oak grey larch cappuccino oak macadamia walnut",
+   "room": "/img/unicadoors/room/l15.jpg"
   }
  ],
  "n_vars": 94
